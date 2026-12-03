@@ -1,0 +1,16 @@
+{
+ "notes": "Rockpalast 1981 TV broadcast, 4:3 pillarboxed. Lead vocal by p1 in both sung passages (0-52 s, 218-285 s), framed in close-up singing most of that time. 52-218 s instrumental. Possible backing vocals from others cannot be separated from the single vocal stem. Positions from audience view, from wide shots at 31 s and 193 s.",
+ "performers": [
+  {"id": "p1", "desc": "long grey-brown hair, full grey beard, glasses, black t-shirt, red/brown electric guitar", "instrument": "guitar", "stage_position": "left", "is_vocalist": true},
+  {"id": "p2", "desc": "short brown hair, dark shirt, electric guitar, own mic", "instrument": "guitar", "stage_position": "center", "is_vocalist": false},
+  {"id": "p3", "desc": "short light-brown hair, glasses, checked/plaid shirt, jeans, bass", "instrument": "bass", "stage_position": "right", "is_vocalist": false},
+  {"id": "p4", "desc": "brown hair and beard, light purple t-shirt, organ/piano with mic", "instrument": "keyboard", "stage_position": "rear", "is_vocalist": false},
+  {"id": "p5", "desc": "drummer, dark curly hair, blue/white sports shirt", "instrument": "drums", "stage_position": "rear", "is_vocalist": false},
+  {"id": "p6", "desc": "drummer, grey hair, dark shirt, red wristband", "instrument": "drums", "stage_position": "rear", "is_vocalist": false}
+ ],
+ "rules": [
+  {"start": 0, "end": 53, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.8, "evidence": "audio+visual", "notes": "p1 close-ups singing 4-28 s and 37-46 s"}]},
+  {"start": 216, "end": 286, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.8, "evidence": "audio+visual", "notes": "p1 at mic singing 217-227 s and in close-up 238-284 s"}]}
+ ],
+ "default": {"person": "unknown", "label": "sing", "role": "unknown", "on_screen": "unknown", "confidence": 0.25, "evidence": "audio", "notes": "weak vocal-stem activity, not attributed"}
+}

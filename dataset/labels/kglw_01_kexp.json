@@ -1,0 +1,760 @@
+{
+  "schema_version": "1.0",
+  "clip_id": "kglw_01_kexp",
+  "video": {
+    "file": "videos/kglw_01_kexp.mp4",
+    "duration_s": 300.01,
+    "fps": 23.976,
+    "width": 1280,
+    "height": 720
+  },
+  "generator": {
+    "kind": "ai",
+    "name": "autolabel-v0",
+    "models": [
+      "htdemucs (demucs 4, vocal stem separation, CUDA)",
+      "PySceneDetect ContentDetector (shots)",
+      "claude-opus-5-5 (visual attribution from 3 s frame contact sheets)"
+    ],
+    "created_at": "2026-12-03T18:17:59Z",
+    "params": {
+      "vad": "RMS energy on Demucs vocal stem with hysteresis",
+      "ref_percentile": 99.5,
+      "on_db_below_ref": 20.0,
+      "off_db_below_ref": 27.0,
+      "abs_floor_dbfs": -48.0,
+      "median_smooth_s": 0.3,
+      "merge_gap_s": 0.5,
+      "min_seg_s": 0.3,
+      "min_band_ratio": 0.5,
+      "ref_db": -19.3,
+      "shot_detector": {
+        "threshold": 27.0,
+        "min_scene_len_frames": 8
+      },
+      "frame_sample_every_s": 3.0,
+      "weak_audio_db": -17.0,
+      "weak_audio_conf_factor": 0.85,
+      "attribution_notes": "KEXP studio session. Opens with radio host intro (speech), song 'Ice V' with lead vocal mostly by curly-haired man in grey fleece; red-shirt man takes a verse ~79-95 s. Stage positions in the studio are not clearly established from the frames, so most are unknown.",
+      "scripts": "tools/autolabel/{prep,segment,build}.py"
+    }
+  },
+  "performers": [
+    {
+      "id": "p1",
+      "desc": "curly brown hair, light grey fleece pullover, teal/white electric guitar, own mic",
+      "instrument": "guitar",
+      "stage_position": "center",
+      "is_vocalist": true
+    },
+    {
+      "id": "p2",
+      "desc": "dark shoulder-length hair, moustache, red shirt; sings at mic, also plays alto sax and keyboard",
+      "instrument": "saxophone/keyboard",
+      "stage_position": "unknown",
+      "is_vocalist": true
+    },
+    {
+      "id": "p3",
+      "desc": "curly hair, moustache, royal-blue t-shirt, dark guitar with patterned strap, own mic",
+      "instrument": "guitar",
+      "stage_position": "unknown",
+      "is_vocalist": true
+    },
+    {
+      "id": "p4",
+      "desc": "blond hair, black t-shirt with green print, tan/sunburst offset guitar",
+      "instrument": "guitar",
+      "stage_position": "unknown",
+      "is_vocalist": true
+    },
+    {
+      "id": "p5",
+      "desc": "bearded man, dark denim shirt, red bass",
+      "instrument": "bass",
+      "stage_position": "unknown",
+      "is_vocalist": false
+    },
+    {
+      "id": "p6",
+      "desc": "drummer, cream t-shirt, dark hair",
+      "instrument": "drums",
+      "stage_position": "rear",
+      "is_vocalist": false
+    },
+    {
+      "id": "p7",
+      "desc": "radio host, woman with long brown hair and headphones (not a band member)",
+      "instrument": "none",
+      "stage_position": "unknown",
+      "is_vocalist": false
+    }
+  ],
+  "shots": [
+    {
+      "start": 0.0,
+      "end": 7.5
+    },
+    {
+      "start": 7.5,
+      "end": 7.9
+    },
+    {
+      "start": 7.9,
+      "end": 12.4
+    },
+    {
+      "start": 12.4,
+      "end": 15.6
+    },
+    {
+      "start": 15.6,
+      "end": 17.0
+    },
+    {
+      "start": 17.0,
+      "end": 19.5
+    },
+    {
+      "start": 19.5,
+      "end": 21.9
+    },
+    {
+      "start": 21.9,
+      "end": 25.0
+    },
+    {
+      "start": 25.0,
+      "end": 26.4
+    },
+    {
+      "start": 26.4,
+      "end": 42.0
+    },
+    {
+      "start": 42.0,
+      "end": 43.5
+    },
+    {
+      "start": 43.5,
+      "end": 45.5
+    },
+    {
+      "start": 45.5,
+      "end": 46.3
+    },
+    {
+      "start": 46.3,
+      "end": 47.7
+    },
+    {
+      "start": 47.7,
+      "end": 50.6
+    },
+    {
+      "start": 50.6,
+      "end": 51.9
+    },
+    {
+      "start": 51.9,
+      "end": 55.6
+    },
+    {
+      "start": 55.6,
+      "end": 58.3
+    },
+    {
+      "start": 58.3,
+      "end": 60.7
+    },
+    {
+      "start": 60.7,
+      "end": 67.1
+    },
+    {
+      "start": 67.1,
+      "end": 68.7
+    },
+    {
+      "start": 68.7,
+      "end": 71.2
+    },
+    {
+      "start": 71.2,
+      "end": 77.3
+    },
+    {
+      "start": 77.3,
+      "end": 79.7
+    },
+    {
+      "start": 79.7,
+      "end": 80.7
+    },
+    {
+      "start": 80.7,
+      "end": 84.1
+    },
+    {
+      "start": 84.1,
+      "end": 85.0
+    },
+    {
+      "start": 85.0,
+      "end": 86.3
+    },
+    {
+      "start": 86.3,
+      "end": 90.5
+    },
+    {
+      "start": 90.5,
+      "end": 92.7
+    },
+    {
+      "start": 92.7,
+      "end": 94.8
+    },
+    {
+      "start": 94.8,
+      "end": 111.4
+    },
+    {
+      "start": 111.4,
+      "end": 114.5
+    },
+    {
+      "start": 114.5,
+      "end": 116.8
+    },
+    {
+      "start": 116.8,
+      "end": 118.3
+    },
+    {
+      "start": 118.3,
+      "end": 118.8
+    },
+    {
+      "start": 118.8,
+      "end": 119.5
+    },
+    {
+      "start": 119.5,
+      "end": 120.9
+    },
+    {
+      "start": 120.9,
+      "end": 124.8
+    },
+    {
+      "start": 124.8,
+      "end": 126.7
+    },
+    {
+      "start": 126.7,
+      "end": 127.4
+    },
+    {
+      "start": 127.4,
+      "end": 129.6
+    },
+    {
+      "start": 129.6,
+      "end": 131.8
+    },
+    {
+      "start": 131.8,
+      "end": 134.8
+    },
+    {
+      "start": 134.8,
+      "end": 138.4
+    },
+    {
+      "start": 138.4,
+      "end": 142.4
+    },
+    {
+      "start": 142.4,
+      "end": 145.8
+    },
+    {
+      "start": 145.8,
+      "end": 147.7
+    },
+    {
+      "start": 147.7,
+      "end": 149.4
+    },
+    {
+      "start": 149.4,
+      "end": 154.4
+    },
+    {
+      "start": 154.4,
+      "end": 155.6
+    },
+    {
+      "start": 155.6,
+      "end": 158.7
+    },
+    {
+      "start": 158.7,
+      "end": 162.4
+    },
+    {
+      "start": 162.4,
+      "end": 164.7
+    },
+    {
+      "start": 164.7,
+      "end": 168.5
+    },
+    {
+      "start": 168.5,
+      "end": 170.4
+    },
+    {
+      "start": 170.4,
+      "end": 170.9
+    },
+    {
+      "start": 170.9,
+      "end": 172.8
+    },
+    {
+      "start": 172.8,
+      "end": 176.2
+    },
+    {
+      "start": 176.2,
+      "end": 179.0
+    },
+    {
+      "start": 179.0,
+      "end": 181.1
+    },
+    {
+      "start": 181.1,
+      "end": 183.5
+    },
+    {
+      "start": 183.5,
+      "end": 185.6
+    },
+    {
+      "start": 185.6,
+      "end": 187.8
+    },
+    {
+      "start": 187.8,
+      "end": 189.9
+    },
+    {
+      "start": 189.9,
+      "end": 192.2
+    },
+    {
+      "start": 192.2,
+      "end": 194.3
+    },
+    {
+      "start": 194.3,
+      "end": 196.7
+    },
+    {
+      "start": 196.7,
+      "end": 198.5
+    },
+    {
+      "start": 198.5,
+      "end": 200.9
+    },
+    {
+      "start": 200.9,
+      "end": 203.2
+    },
+    {
+      "start": 203.2,
+      "end": 207.5
+    },
+    {
+      "start": 207.5,
+      "end": 208.6
+    },
+    {
+      "start": 208.6,
+      "end": 209.3
+    },
+    {
+      "start": 209.3,
+      "end": 209.7
+    },
+    {
+      "start": 209.7,
+      "end": 214.7
+    },
+    {
+      "start": 214.7,
+      "end": 216.3
+    },
+    {
+      "start": 216.3,
+      "end": 220.3
+    },
+    {
+      "start": 220.3,
+      "end": 223.8
+    },
+    {
+      "start": 223.8,
+      "end": 225.9
+    },
+    {
+      "start": 225.9,
+      "end": 227.1
+    },
+    {
+      "start": 227.1,
+      "end": 230.2
+    },
+    {
+      "start": 230.2,
+      "end": 231.6
+    },
+    {
+      "start": 231.6,
+      "end": 232.1
+    },
+    {
+      "start": 232.1,
+      "end": 232.7
+    },
+    {
+      "start": 232.7,
+      "end": 233.1
+    },
+    {
+      "start": 233.1,
+      "end": 235.0
+    },
+    {
+      "start": 235.0,
+      "end": 235.4
+    },
+    {
+      "start": 235.4,
+      "end": 239.0
+    },
+    {
+      "start": 239.0,
+      "end": 242.4
+    },
+    {
+      "start": 242.4,
+      "end": 246.9
+    },
+    {
+      "start": 246.9,
+      "end": 250.3
+    },
+    {
+      "start": 250.3,
+      "end": 255.5
+    },
+    {
+      "start": 255.5,
+      "end": 258.1
+    },
+    {
+      "start": 258.1,
+      "end": 259.3
+    },
+    {
+      "start": 259.3,
+      "end": 260.6
+    },
+    {
+      "start": 260.6,
+      "end": 266.5
+    },
+    {
+      "start": 266.5,
+      "end": 267.9
+    },
+    {
+      "start": 267.9,
+      "end": 271.8
+    },
+    {
+      "start": 271.8,
+      "end": 274.9
+    },
+    {
+      "start": 274.9,
+      "end": 277.2
+    },
+    {
+      "start": 277.2,
+      "end": 281.1
+    },
+    {
+      "start": 281.1,
+      "end": 283.2
+    },
+    {
+      "start": 283.2,
+      "end": 285.2
+    },
+    {
+      "start": 285.2,
+      "end": 287.8
+    },
+    {
+      "start": 287.8,
+      "end": 289.8
+    },
+    {
+      "start": 289.8,
+      "end": 291.3
+    },
+    {
+      "start": 291.3,
+      "end": 294.2
+    },
+    {
+      "start": 294.2,
+      "end": 295.0
+    },
+    {
+      "start": 295.0,
+      "end": 297.8
+    },
+    {
+      "start": 297.8,
+      "end": 298.1
+    },
+    {
+      "start": 298.1,
+      "end": 298.5
+    },
+    {
+      "start": 298.5,
+      "end": 299.7
+    },
+    {
+      "start": 299.7,
+      "end": 300.01
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "start": 0.2,
+      "end": 7.6,
+      "person": "p7",
+      "label": "speech",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "accepted",
+      "notes": "host intro, music stem silent"
+    },
+    {
+      "id": "s2",
+      "start": 27.1,
+      "end": 28.6,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.8,
+      "evidence": "audio+visual",
+      "review": "accepted",
+      "notes": "p1 framed singing at mic 28-41 s"
+    },
+    {
+      "id": "s3",
+      "start": 29.1,
+      "end": 30.6,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.8,
+      "evidence": "audio+visual",
+      "review": "accepted",
+      "notes": "p1 framed singing at mic 28-41 s"
+    },
+    {
+      "id": "s4",
+      "start": 31.2,
+      "end": 37.2,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.8,
+      "evidence": "audio+visual",
+      "review": "accepted",
+      "notes": "p1 framed singing at mic 28-41 s"
+    },
+    {
+      "id": "s5",
+      "start": 37.7,
+      "end": 39.3,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.8,
+      "evidence": "audio+visual",
+      "review": "accepted",
+      "notes": "p1 framed singing at mic 28-41 s"
+    },
+    {
+      "id": "s6",
+      "start": 39.9,
+      "end": 45.5,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.8,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic 28-41 s"
+    },
+    {
+      "start": 43.3,
+      "end": 45.5,
+      "person": "p2",
+      "label": "sing",
+      "role": "unknown",
+      "on_screen": "true",
+      "confidence": 0.45,
+      "evidence": "visual",
+      "notes": "p2 in close-up singing at his mic during the end of p1's line",
+      "id": "s16",
+      "review": "corrected"
+    },
+    {
+      "id": "s7",
+      "start": 47.8,
+      "end": 50.7,
+      "person": "p4",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "quieter vocal; p3 at mic with mouth open at 52-55 s, attribution uncertain"
+    },
+    {
+      "id": "s8",
+      "start": 52.0,
+      "end": 54.7,
+      "person": "p3",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.75,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "quieter vocal; p3 at mic with mouth open at 52-55 s, attribution uncertain"
+    },
+    {
+      "id": "s9",
+      "start": 56.8,
+      "end": 58.9,
+      "person": "p2",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "quieter vocal; p3 at mic with mouth open at 52-55 s, attribution uncertain"
+    },
+    {
+      "id": "s10",
+      "start": 60.8,
+      "end": 77.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "close-ups of p1 singing"
+    },
+    {
+      "id": "s11",
+      "start": 77.8,
+      "end": 78.2,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "rejected",
+      "notes": "close-ups of p1 singing"
+    },
+    {
+      "id": "s12",
+      "start": 77.8,
+      "end": 94.7,
+      "person": "p2",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.8,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p2 framed singing at mic 79-95 s"
+    },
+    {
+      "id": "s13",
+      "start": 95.5,
+      "end": 114.2,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.8,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 singing 97-110 s"
+    },
+    {
+      "id": "s14",
+      "start": 163.5,
+      "end": 163.8,
+      "person": "unknown",
+      "label": "sing",
+      "role": "unknown",
+      "on_screen": "unknown",
+      "confidence": 0.25,
+      "evidence": "audio",
+      "review": "rejected",
+      "notes": "short weak vocal-stem activity in instrumental section; may be a shout or bleed"
+    },
+    {
+      "id": "s15",
+      "start": 167.0,
+      "end": 168.0,
+      "person": "unknown",
+      "label": "sing",
+      "role": "unknown",
+      "on_screen": "unknown",
+      "confidence": 0.25,
+      "evidence": "audio",
+      "review": "rejected",
+      "notes": "short weak vocal-stem activity in instrumental section; may be a shout or bleed"
+    }
+  ]
+}

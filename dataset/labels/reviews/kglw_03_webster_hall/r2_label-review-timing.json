@@ -1,0 +1,21 @@
+{
+ "clip_id": "kglw_03_webster_hall",
+ "reviewer": "label-review-timing",
+ "round": 2,
+ "votes": {
+  "identity-kglw03-1": "disagree",
+  "identity-kglw03-2": "agree",
+  "identity-kglw03-3": "disagree",
+  "identity-kglw03-4": "agree",
+  "identity-kglw03-5": "agree",
+  "identity-kglw03-6": "agree",
+  "harmony-kglw03-1": "disagree",
+  "harmony-kglw03-2": "agree",
+  "harmony-kglw03-3": "agree"
+ },
+ "comments": {
+  "identity-kglw03-1": "227.9-233.4 is the first phrase of the same repeating ~6 s figure as s17-s23 (phrase starts 192.5, 198.4, 204.3, 210.2, 216.1, 221.6, 227.9, 233.8), and p1 is at the centre mic at 237 s. I'd keep 227.9-240.0 as p1 (timing-kglw03-1) rather than end it at 233.4 as unknown.",
+  "identity-kglw03-3": "240-249.3 is not singing. The pitch tracker finds only 20% voiced frames (sung parts of this clip: 72-92%), and the stem spectrogram is a broadband smear with no harmonic stacks. If p2 has a harmonica at his mouth there, it isn't voice either way, so this should not be a 'sing' segment.",
+  "harmony-kglw03-1": "I disagree with deleting all of s24. 227.9-240.0 has the same stepped phrase shape and timing as s17-s23, which this reviewer did not challenge, and p1 is at the mic at 237 s. 240-249 is broadband noise rather than harmonica chords. I agree some partials are chordal (229.0 s: 285/328/495 Hz), so this part is uncertain, but deleting the whole segment would be inconsistent with keeping s17-s23."
+ }
+}

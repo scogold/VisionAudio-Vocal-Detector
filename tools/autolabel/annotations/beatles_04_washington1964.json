@@ -1,0 +1,17 @@
+{
+ "notes": "Washington 1964, black-and-white, in-the-round stage, mostly distant wide shots so mouths are rarely readable; the band turns its gear to face different sides between songs, so stage_position is from the main camera view only. Shot detector found only 2 cuts on this low-contrast film (many dissolves/cuts missed), so on_screen is taken from the frame sheets. 0-29 s: p3 framed singing at 4.5 s. 43-87 s: song with mostly wide/drum shots, unattributed. 103-212 s: p1 and p2 share one mic through the song (both at the mic in every wide shot, close-up 199-209 s); two-voice detector 0.3-0.55, so p2 lead with p1 on the two-voice stretches. 222-272 s: accompaniment silent, band moving amps between songs; voice-like activity is labelled as unattributed speech. 276-300 s: new song; drummer has a boom mic and is framed 283-287 s.",
+ "performers": [
+  {"id": "p1", "desc": "mop-top, dark collarless suit, left-handed violin-shaped bass", "instrument": "bass", "stage_position": "right", "is_vocalist": true},
+  {"id": "p2", "desc": "mop-top, dark collarless suit with light shirt and tie, short-scale electric guitar", "instrument": "guitar", "stage_position": "right", "is_vocalist": true},
+  {"id": "p3", "desc": "thick mop-top, dark collarless suit, dark hollow-body electric guitar, own mic", "instrument": "guitar", "stage_position": "left", "is_vocalist": true},
+  {"id": "p4", "desc": "drummer on round riser, mop-top, dark suit, drum kit with band-logo bass drum", "instrument": "drums", "stage_position": "rear", "is_vocalist": false}
+ ],
+ "view": ["0-3:p1,p2,p3,p4", "3-6:p3", "6-27:p1,p2,p3,p4", "27-33:-", "33-39:p1,p2,p3,p4", "39-43:-", "43-54:p2,p3,p4", "54-57:-", "57-60:p4", "60-78:p1,p2,p3,p4", "78-90:p4", "90-93:p3,p4", "93-96:-", "96-126:p1,p2,p3,p4", "126-132:p1,p2", "132-153:p3,p4", "153-192:p1,p2,p3,p4", "192-198:-", "198-210:p1,p2", "210-213:p2", "213-217:p1,p2,p3,p4", "217-219:-", "219-273:p1,p2,p3,p4", "273-282:p1,p2,p3,p4", "282-288:p4"],
+ "rules": [
+  {"start": 0, "end": 30, "assign": [{"person": "p3", "label": "sing", "role": "lead", "confidence": 0.5, "evidence": "audio+visual", "notes": "p3 framed singing at 4.5 s; wide shots otherwise"}]},
+  {"start": 42, "end": 88, "assign": [{"person": "unknown", "label": "sing", "role": "lead", "on_screen": "unknown", "confidence": 0.4, "evidence": "audio", "notes": "wide and drum shots; singer not identifiable"}]},
+  {"start": 100, "end": 212, "assign": [{"person": "p2", "label": "sing", "role": "lead", "confidence": 0.5, "evidence": "audio+visual", "notes": "p1 and p2 share one mic; p2 singing in close-up 199-209 s"}, {"person": "p1", "label": "sing", "role": "harmony", "confidence": 0.45, "evidence": "audio+visual", "only_in_harmony": true, "notes": "p1 at the same mic as p2; two-voice detector"}]},
+  {"start": 220, "end": 273, "keep": true, "no_auto_harmony": true, "assign": [{"person": "unknown", "label": "speech", "on_screen": "unknown", "confidence": 0.3, "evidence": "audio+visual", "notes": "between songs (accompaniment silent, band moving amps); voice-like activity under crowd screaming"}]},
+  {"start": 275, "end": 300.03, "assign": [{"person": "p4", "label": "sing", "role": "lead", "confidence": 0.35, "evidence": "visual", "notes": "drummer has a boom mic and is framed 283-287 s; other shots are from behind the stage"}]}
+ ]
+}

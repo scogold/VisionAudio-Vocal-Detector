@@ -1,0 +1,131 @@
+{
+  "clip_id": "kglw_01_kexp",
+  "reviewer": "label-review-identity",
+  "round": 1,
+  "accept": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s8",
+    "s14",
+    "s15"
+  ],
+  "changes": [
+    {
+      "cid": "identity-kglw01-1",
+      "action": "modify",
+      "segment_id": "s9",
+      "set": {
+        "person": "p2",
+        "role": "unknown",
+        "on_screen": "partial",
+        "confidence": 0.5,
+        "notes": "p2 (red shirt, alto sax) singing at his mic 56.2-57.8 s, then cut to drummer"
+      },
+      "reason": "Wrong person: p3 is not in frame. The camera shows p2 singing at his mic, then cuts to the drummer.",
+      "evidence": [
+        "frames 56.2, 57.0, 57.8: p2 (red shirt, sax hanging) at mic, mouth open",
+        "frames 58.7, 59.5: drummer only; no p3 at any point in 56.8-58.9"
+      ]
+    },
+    {
+      "cid": "identity-kglw01-2",
+      "action": "modify",
+      "segment_id": "s7",
+      "set": {
+        "person": "unknown",
+        "role": "unknown",
+        "on_screen": "unknown",
+        "confidence": 0.3,
+        "notes": "p3 not visible; camera on bassist then p4 (blond, black tee) who leans into his mic at ~50.0-50.5 s; singer not determinable"
+      },
+      "reason": "p3 is never on screen 47.8-50.7 s, so the p3 attribution has no support. Shots show the bassist, then p4 playing and only reaching his mic at ~50 s. Better unknown than a confident wrong id.",
+      "evidence": [
+        "frames 46.5, 47.3: bassist (denim shirt, red bass)",
+        "frames 48.0, 48.6, 49.2, 49.5: p4 playing guitar, away from mic",
+        "frames 50.0, 50.5: p4 at his mic",
+        "no frame shows p3 (blue t-shirt)"
+      ]
+    },
+    {
+      "cid": "identity-kglw01-3",
+      "action": "add",
+      "segment": {
+        "start": 43.3,
+        "end": 45.5,
+        "person": "p2",
+        "label": "sing",
+        "role": "unknown",
+        "on_screen": "true",
+        "confidence": 0.45,
+        "evidence": "visual",
+        "notes": "p2 in close-up singing at his mic during the end of p1's line"
+      },
+      "reason": "p2 is shown in close-up singing at his mic during the last part of s6, so a second singer is present (or the line passed to p2).",
+      "evidence": [
+        "frames 43.5, 44.3, 45.0, 45.3: p2 close-up, mouth at mic and open"
+      ]
+    },
+    {
+      "cid": "identity-kglw01-4",
+      "action": "modify",
+      "segment_id": "s6",
+      "set": {
+        "on_screen": "partial"
+      },
+      "reason": "p1 is only in frame until ~41.5 s; then the drummer (42.0-42.7) and p2 close-ups (43.5-45.3).",
+      "evidence": [
+        "frame 41.0 p1; 42.0, 42.7 drummer; 43.5-45.3 p2"
+      ]
+    },
+    {
+      "cid": "identity-kglw01-5",
+      "action": "delete",
+      "segment_id": "s11",
+      "reason": "Wrong person: at 77.8-78.2 the camera is already on p2 singing at his mic. The 0.4 s fragment belongs to p2's verse (s12), which should start at 77.8.",
+      "evidence": [
+        "frame 78.0: p2 (red shirt, moustache) at mic, mouth open"
+      ]
+    },
+    {
+      "cid": "identity-kglw01-6",
+      "action": "modify",
+      "segment_id": "s12",
+      "set": {
+        "start": 77.8
+      },
+      "reason": "Take in the 77.8-78.2 fragment (s11), which is p2 starting his verse, not p1.",
+      "evidence": [
+        "frame 78.0: p2 singing at mic"
+      ]
+    },
+    {
+      "cid": "identity-kglw01-7",
+      "action": "modify",
+      "segment_id": "s10",
+      "set": {
+        "on_screen": "partial"
+      },
+      "reason": "The segment includes shots without p1 (guitar close-up of p4 / p3 shot), so p1 is not on screen for the whole segment.",
+      "evidence": [
+        "frame 68.9: close-up of p4's tan offset guitar, no p1",
+        "frame 114.0: p3 (blue t-shirt) only"
+      ]
+    },
+    {
+      "cid": "identity-kglw01-8",
+      "action": "modify",
+      "segment_id": "s13",
+      "set": {
+        "on_screen": "partial"
+      },
+      "reason": "The segment includes shots without p1 (guitar close-up of p4 / p3 shot), so p1 is not on screen for the whole segment.",
+      "evidence": [
+        "frame 68.9: close-up of p4's tan offset guitar, no p1",
+        "frame 114.0: p3 (blue t-shirt) only"
+      ]
+    }
+  ]
+}

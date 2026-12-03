@@ -1,0 +1,24 @@
+{
+ "notes": "Glastonbury 2017 tent stage. Video appears frozen on a single still of p1 for ~0-50 s while audio continues. Lead mostly p1; p2 (keys) joins at his own mic ~106-112 s and ~169-176 s (both framed with mouths open), and takes a lead line ~188-200 s. p4 sings ~271-283 s.",
+ "performers": [
+  {"id": "p1", "desc": "long curly light-brown hair, black t-shirt, yellow/cream electric guitar, centre mic", "instrument": "guitar", "stage_position": "center", "is_vocalist": true},
+  {"id": "p2", "desc": "long straight dark hair, navy long-sleeve shirt, Yamaha DX7 keyboard, own mic", "instrument": "keyboard", "stage_position": "left", "is_vocalist": true},
+  {"id": "p3", "desc": "short strawberry-blond hair and beard, cream shirt, white electric guitar", "instrument": "guitar", "stage_position": "left", "is_vocalist": false},
+  {"id": "p4", "desc": "short dark hair, dark jacket, red/sunburst semi-hollow guitar, own mic", "instrument": "guitar", "stage_position": "right", "is_vocalist": true},
+  {"id": "p5", "desc": "dark hair, white graphic t-shirt, bass", "instrument": "bass", "stage_position": "right", "is_vocalist": false},
+  {"id": "p6", "desc": "drummer, curly dark hair, red/purple t-shirt", "instrument": "drums", "stage_position": "rear", "is_vocalist": false},
+  {"id": "p7", "desc": "second drummer, long hair, glasses, beard, dark t-shirt", "instrument": "drums", "stage_position": "rear", "is_vocalist": false}
+ ],
+ "rules": [
+  {"start": 0, "end": 57, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "true", "confidence": 0.5, "evidence": "audio+visual", "notes": "video frozen on a still of p1; attribution from his role in rest of clip"}]},
+  {"start": 57, "end": 82, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.4, "evidence": "audio", "notes": "wide shots only; weak/quiet vocal"}]},
+  {"start": 82, "end": 161, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.7, "evidence": "audio+visual", "notes": "p1 framed singing 97-104 s, at mic 133-145 s"}]},
+  {"start": 104, "end": 114, "assign": [{"person": "p2", "label": "sing", "role": "harmony", "on_screen": "true", "confidence": 0.45, "evidence": "visual", "notes": "p2 at his mic with mouth open 106-112 s; single vocal stem cannot confirm two voices"}]},
+  {"start": 161, "end": 188, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.6, "evidence": "audio+visual", "notes": "p1 singing in close-up 169-176 s"}]},
+  {"start": 169, "end": 177, "assign": [{"person": "p2", "label": "sing", "role": "harmony", "on_screen": "true", "confidence": 0.5, "evidence": "visual", "notes": "p2 and p1 both at mics in same shot, both mouths open"}]},
+  {"start": 188, "end": 200, "assign": [{"person": "p2", "label": "sing", "role": "lead", "on_screen": "true", "confidence": 0.6, "evidence": "audio+visual", "notes": "p2 framed singing 190-199 s"}]},
+  {"start": 200, "end": 245, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.5, "evidence": "audio+visual", "notes": "p1 at mic 208-217 s, mouth not clearly open; wide shots after"}]},
+  {"start": 268, "end": 285, "assign": [{"person": "p4", "label": "sing", "role": "lead", "on_screen": "true", "confidence": 0.65, "evidence": "audio+visual", "notes": "p4 framed singing 280-284 s"}]}
+ ],
+ "default": {"person": "unknown", "label": "sing", "role": "unknown", "on_screen": "unknown", "confidence": 0.25, "evidence": "audio", "notes": "brief vocal-stem activity, not attributed"}
+}

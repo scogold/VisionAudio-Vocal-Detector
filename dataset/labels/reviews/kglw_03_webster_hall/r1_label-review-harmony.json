@@ -1,0 +1,36 @@
+{
+ "clip_id": "kglw_03_webster_hall",
+ "reviewer": "label-review-harmony",
+ "round": 1,
+ "accept": [],
+ "changes": [
+  {
+   "cid": "harmony-kglw03-1",
+   "action": "delete",
+   "segment_id": "s24",
+   "reason": "Harmonica, not voice: the stem shows pulsing block chords of 4-5 fixed pitches (~330/450/560/700/880 Hz) with tremolo, then broadband smear. p2 has a harmonica at his mouth.",
+   "evidence": [
+    "spectrograms 227.5-238.5 s and 238-250 s (spec_227.png, spec_238.png)",
+    "sheet frames 241.5-250.5 s: p2 with harmonica at mouth"
+   ]
+  },
+  {
+   "cid": "harmony-kglw03-2",
+   "action": "delete",
+   "segment_id": "s25",
+   "reason": "A harmonica trill (rapid alternation of chord tones), not voice.",
+   "evidence": [
+    "spectrogram 250.5-256.5 s (spec_250.png)"
+   ]
+  },
+  {
+   "cid": "harmony-kglw03-3",
+   "action": "delete",
+   "segment_id": "s26",
+   "reason": "Broadband noise at 700-1200 Hz with no harmonic series, so not a voice.",
+   "evidence": [
+    "spec_250.png 253.4-255.8 s"
+   ]
+  }
+ ]
+}

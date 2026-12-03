@@ -1,0 +1,18 @@
+{
+ "notes": "NPR Tiny Desk, acoustic bluegrass quintet, bright and clear. p1 sings lead on both songs (song 2 captioned 'My Alice' ~202 s). p3 (banjo) is seen singing next to p1 at ~7 s and ~94-98 s; the two-voice detector fires at 15-18 s and 95-97 s, so those are entered as p3 harmony. 145-199 s is talk/tuning between songs with accompaniment silent; p1 is framed talking/smiling at 163-167 s.",
+ "performers": [
+  {"id": "p1", "desc": "long reddish-brown hair, pink/blue plaid flannel shirt, acoustic guitar, centre mic", "instrument": "guitar", "stage_position": "center", "is_vocalist": true},
+  {"id": "p2", "desc": "short brown hair and beard, grey/white patterned short-sleeve shirt, mandolin", "instrument": "mandolin", "stage_position": "left", "is_vocalist": false},
+  {"id": "p3", "desc": "long dark hair and beard, black jacket over pink t-shirt, banjo", "instrument": "banjo", "stage_position": "right", "is_vocalist": true},
+  {"id": "p4", "desc": "dark hair, olive-green shirt, fiddle", "instrument": "fiddle", "stage_position": "right", "is_vocalist": false},
+  {"id": "p5", "desc": "beard, sunglasses, brown plaid cardigan, pearl necklace, upright bass", "instrument": "bass", "stage_position": "left", "is_vocalist": false}
+ ],
+ "view": ["0-9.8:p1,p2,p3", "9.8-18.1:p1,p2,p3,p4,p5", "18.1-41.3:p1,p2", "41.3-44.7:p5", "44.7-48.9:p3,p4", "48.9-55.6:p1,p2,p3,p4,p5", "55.6-60.4:p1,p3", "60.4-63:p4", "63-79.9:p3,p4", "79.9-86:p1,p2,p3,p4,p5", "86-98:p1,p2,p3", "98-103.1:p4", "103.1-112.2:p1,p2", "112.2-117.9:p1,p2,p3,p4,p5", "117.9-126.9:p1,p2", "126.9-132.3:p2,p5", "132.3-160.8:p1,p2,p3,p4,p5", "160.8-193.9:p1,p2", "193.9-207.3:p1,p2,p3,p4,p5", "207.3-215.2:p1", "215.2-218.5:p4", "218.5-234.3:p1", "234.3-242.7:p1,p2,p3,p4,p5", "242.7-247:p1,p2", "247-252:p3,p4", "252-258.6:p1,p2", "258.6-264.8:p5", "264.8-272.8:p4", "272.8-300.05:p1,p2"],
+ "rules": [
+  {"start": 0, "end": 141, "assign": [{"person": "p1", "label": "sing", "role": "lead", "confidence": 0.85, "evidence": "audio+visual", "notes": "p1 framed singing at centre mic"}]},
+  {"start": 14, "end": 18.1, "assign": [{"person": "p3", "label": "sing", "role": "harmony", "confidence": 0.55, "evidence": "audio+visual", "notes": "two-voice detector; p3 seen singing with p1 earlier in this chorus"}]},
+  {"start": 94, "end": 98.4, "assign": [{"person": "p3", "label": "sing", "role": "harmony", "confidence": 0.6, "evidence": "audio+visual", "notes": "p3 at mic with mouth open 94-98 s; two-voice detector agrees"}]},
+  {"start": 145, "end": 199, "no_auto_harmony": true, "assign": [{"person": "p1", "label": "speech", "confidence": 0.6, "evidence": "audio+visual", "notes": "talk between songs, accompaniment silent; p1 talking at 163-167 s, wide shots otherwise"}]},
+  {"start": 200, "end": 300.05, "assign": [{"person": "p1", "label": "sing", "role": "lead", "confidence": 0.85, "evidence": "audio+visual", "notes": "p1 framed singing 'My Alice'"}]}
+ ]
+}

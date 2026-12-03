@@ -1,0 +1,899 @@
+{
+  "schema_version": "1.0",
+  "clip_id": "kglw_02_rockpalast2018",
+  "video": {
+    "file": "videos/kglw_02_rockpalast2018.mp4",
+    "duration_s": 300.0,
+    "fps": 25.0,
+    "width": 1280,
+    "height": 720
+  },
+  "generator": {
+    "kind": "ai",
+    "name": "autolabel-v0",
+    "models": [
+      "htdemucs (demucs 4, vocal stem separation, CUDA)",
+      "PySceneDetect ContentDetector (shots)",
+      "claude-opus-5-5 (visual attribution from 3 s frame contact sheets)"
+    ],
+    "created_at": "2026-12-03T18:18:41Z",
+    "params": {
+      "vad": "RMS energy on Demucs vocal stem with hysteresis",
+      "ref_percentile": 99.5,
+      "on_db_below_ref": 20.0,
+      "off_db_below_ref": 27.0,
+      "abs_floor_dbfs": -48.0,
+      "median_smooth_s": 0.3,
+      "merge_gap_s": 0.5,
+      "min_seg_s": 0.3,
+      "min_band_ratio": 0.5,
+      "ref_db": -24.5,
+      "shot_detector": {
+        "threshold": 27.0,
+        "min_scene_len_frames": 8
+      },
+      "frame_sample_every_s": 3.0,
+      "weak_audio_db": -17.0,
+      "weak_audio_conf_factor": 0.85,
+      "attribution_notes": "Rockpalast festival 2018, outdoor. Lead vocals mostly by long-haired man in black Metallica tee (p1). p2 plays harmonica into a vocal mic; Demucs routes harmonica partly into the vocal stem, so stretches where p2 is seen on harmonica (~49-65 s, ~186-192 s) are low confidence. Songs captioned 'Cellophane' (~139 s), 'Alter Me I' (~178 s), 'Altered Beast I' (~196 s).",
+      "scripts": "tools/autolabel/{prep,segment,build}.py"
+    }
+  },
+  "performers": [
+    {
+      "id": "p1",
+      "desc": "long wavy light-brown hair, black Metallica t-shirt, black shorts, black electric guitar (yellow 12-string early)",
+      "instrument": "guitar",
+      "stage_position": "center",
+      "is_vocalist": true
+    },
+    {
+      "id": "p2",
+      "desc": "long dark hair, grey t-shirt, red wristband; harmonica and red keyboard, own mic",
+      "instrument": "harmonica/keyboard",
+      "stage_position": "left",
+      "is_vocalist": true
+    },
+    {
+      "id": "p3",
+      "desc": "curly dark hair, moustache, dark t-shirt, red/brown guitar, own mic",
+      "instrument": "guitar",
+      "stage_position": "right",
+      "is_vocalist": true
+    },
+    {
+      "id": "p4",
+      "desc": "short dark hair, black t-shirt, black/red guitar",
+      "instrument": "guitar",
+      "stage_position": "right",
+      "is_vocalist": false
+    },
+    {
+      "id": "p5",
+      "desc": "beard, short hair, black t-shirt with red graphic, red bass",
+      "instrument": "bass",
+      "stage_position": "right",
+      "is_vocalist": false
+    },
+    {
+      "id": "p6",
+      "desc": "drummer, curly hair, white ringer t-shirt",
+      "instrument": "drums",
+      "stage_position": "rear",
+      "is_vocalist": false
+    },
+    {
+      "id": "p7",
+      "desc": "second drummer, long hair, white t-shirt",
+      "instrument": "drums",
+      "stage_position": "rear",
+      "is_vocalist": false
+    }
+  ],
+  "shots": [
+    {
+      "start": 0.0,
+      "end": 1.2
+    },
+    {
+      "start": 1.2,
+      "end": 1.9
+    },
+    {
+      "start": 1.9,
+      "end": 2.7
+    },
+    {
+      "start": 2.7,
+      "end": 3.1
+    },
+    {
+      "start": 3.1,
+      "end": 4.8
+    },
+    {
+      "start": 4.8,
+      "end": 6.1
+    },
+    {
+      "start": 6.1,
+      "end": 8.2
+    },
+    {
+      "start": 8.2,
+      "end": 9.0
+    },
+    {
+      "start": 9.0,
+      "end": 9.4
+    },
+    {
+      "start": 9.4,
+      "end": 9.8
+    },
+    {
+      "start": 9.8,
+      "end": 11.3
+    },
+    {
+      "start": 11.3,
+      "end": 16.0
+    },
+    {
+      "start": 16.0,
+      "end": 18.4
+    },
+    {
+      "start": 18.4,
+      "end": 20.3
+    },
+    {
+      "start": 20.3,
+      "end": 26.6
+    },
+    {
+      "start": 26.6,
+      "end": 29.0
+    },
+    {
+      "start": 29.0,
+      "end": 32.8
+    },
+    {
+      "start": 32.8,
+      "end": 35.5
+    },
+    {
+      "start": 35.5,
+      "end": 38.2
+    },
+    {
+      "start": 38.2,
+      "end": 41.1
+    },
+    {
+      "start": 41.1,
+      "end": 42.6
+    },
+    {
+      "start": 42.6,
+      "end": 43.4
+    },
+    {
+      "start": 43.4,
+      "end": 45.9
+    },
+    {
+      "start": 45.9,
+      "end": 47.6
+    },
+    {
+      "start": 47.6,
+      "end": 48.5
+    },
+    {
+      "start": 48.5,
+      "end": 50.0
+    },
+    {
+      "start": 50.0,
+      "end": 52.9
+    },
+    {
+      "start": 52.9,
+      "end": 53.9
+    },
+    {
+      "start": 53.9,
+      "end": 54.8
+    },
+    {
+      "start": 54.8,
+      "end": 55.8
+    },
+    {
+      "start": 55.8,
+      "end": 56.2
+    },
+    {
+      "start": 56.2,
+      "end": 59.1
+    },
+    {
+      "start": 59.1,
+      "end": 63.7
+    },
+    {
+      "start": 63.7,
+      "end": 64.2
+    },
+    {
+      "start": 64.2,
+      "end": 65.4
+    },
+    {
+      "start": 65.4,
+      "end": 67.4
+    },
+    {
+      "start": 67.4,
+      "end": 74.5
+    },
+    {
+      "start": 74.5,
+      "end": 79.5
+    },
+    {
+      "start": 79.5,
+      "end": 82.0
+    },
+    {
+      "start": 82.0,
+      "end": 84.3
+    },
+    {
+      "start": 84.3,
+      "end": 87.6
+    },
+    {
+      "start": 87.6,
+      "end": 89.8
+    },
+    {
+      "start": 89.8,
+      "end": 92.9
+    },
+    {
+      "start": 92.9,
+      "end": 98.2
+    },
+    {
+      "start": 98.2,
+      "end": 98.6
+    },
+    {
+      "start": 98.6,
+      "end": 100.8
+    },
+    {
+      "start": 100.8,
+      "end": 104.0
+    },
+    {
+      "start": 104.0,
+      "end": 105.7
+    },
+    {
+      "start": 105.7,
+      "end": 109.0
+    },
+    {
+      "start": 109.0,
+      "end": 109.3
+    },
+    {
+      "start": 109.3,
+      "end": 109.9
+    },
+    {
+      "start": 109.9,
+      "end": 110.8
+    },
+    {
+      "start": 110.8,
+      "end": 115.8
+    },
+    {
+      "start": 115.8,
+      "end": 123.5
+    },
+    {
+      "start": 123.5,
+      "end": 124.5
+    },
+    {
+      "start": 124.5,
+      "end": 125.3
+    },
+    {
+      "start": 125.3,
+      "end": 126.0
+    },
+    {
+      "start": 126.0,
+      "end": 126.9
+    },
+    {
+      "start": 126.9,
+      "end": 127.6
+    },
+    {
+      "start": 127.6,
+      "end": 128.3
+    },
+    {
+      "start": 128.3,
+      "end": 128.7
+    },
+    {
+      "start": 128.7,
+      "end": 132.7
+    },
+    {
+      "start": 132.7,
+      "end": 135.6
+    },
+    {
+      "start": 135.6,
+      "end": 140.2
+    },
+    {
+      "start": 140.2,
+      "end": 143.5
+    },
+    {
+      "start": 143.5,
+      "end": 147.0
+    },
+    {
+      "start": 147.0,
+      "end": 148.2
+    },
+    {
+      "start": 148.2,
+      "end": 153.0
+    },
+    {
+      "start": 153.0,
+      "end": 157.7
+    },
+    {
+      "start": 157.7,
+      "end": 162.8
+    },
+    {
+      "start": 162.8,
+      "end": 167.4
+    },
+    {
+      "start": 167.4,
+      "end": 171.3
+    },
+    {
+      "start": 171.3,
+      "end": 174.4
+    },
+    {
+      "start": 174.4,
+      "end": 181.1
+    },
+    {
+      "start": 181.1,
+      "end": 184.9
+    },
+    {
+      "start": 184.9,
+      "end": 186.8
+    },
+    {
+      "start": 186.8,
+      "end": 189.5
+    },
+    {
+      "start": 189.5,
+      "end": 189.9
+    },
+    {
+      "start": 189.9,
+      "end": 191.9
+    },
+    {
+      "start": 191.9,
+      "end": 192.4
+    },
+    {
+      "start": 192.4,
+      "end": 194.0
+    },
+    {
+      "start": 194.0,
+      "end": 194.7
+    },
+    {
+      "start": 194.7,
+      "end": 200.0
+    },
+    {
+      "start": 200.0,
+      "end": 203.6
+    },
+    {
+      "start": 203.6,
+      "end": 205.4
+    },
+    {
+      "start": 205.4,
+      "end": 208.0
+    },
+    {
+      "start": 208.0,
+      "end": 211.6
+    },
+    {
+      "start": 211.6,
+      "end": 215.5
+    },
+    {
+      "start": 215.5,
+      "end": 219.5
+    },
+    {
+      "start": 219.5,
+      "end": 221.7
+    },
+    {
+      "start": 221.7,
+      "end": 223.6
+    },
+    {
+      "start": 223.6,
+      "end": 225.0
+    },
+    {
+      "start": 225.0,
+      "end": 227.0
+    },
+    {
+      "start": 227.0,
+      "end": 230.6
+    },
+    {
+      "start": 230.6,
+      "end": 241.1
+    },
+    {
+      "start": 241.1,
+      "end": 246.4
+    },
+    {
+      "start": 246.4,
+      "end": 248.9
+    },
+    {
+      "start": 248.9,
+      "end": 252.2
+    },
+    {
+      "start": 252.2,
+      "end": 252.9
+    },
+    {
+      "start": 252.9,
+      "end": 255.8
+    },
+    {
+      "start": 255.8,
+      "end": 257.8
+    },
+    {
+      "start": 257.8,
+      "end": 259.2
+    },
+    {
+      "start": 259.2,
+      "end": 264.0
+    },
+    {
+      "start": 264.0,
+      "end": 265.0
+    },
+    {
+      "start": 265.0,
+      "end": 268.9
+    },
+    {
+      "start": 268.9,
+      "end": 272.8
+    },
+    {
+      "start": 272.8,
+      "end": 275.5
+    },
+    {
+      "start": 275.5,
+      "end": 277.9
+    },
+    {
+      "start": 277.9,
+      "end": 281.1
+    },
+    {
+      "start": 281.1,
+      "end": 282.9
+    },
+    {
+      "start": 282.9,
+      "end": 285.7
+    },
+    {
+      "start": 285.7,
+      "end": 286.6
+    },
+    {
+      "start": 286.6,
+      "end": 288.1
+    },
+    {
+      "start": 288.1,
+      "end": 293.6
+    },
+    {
+      "start": 293.6,
+      "end": 295.8
+    },
+    {
+      "start": 295.8,
+      "end": 300.0
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "start": 0.0,
+      "end": 1.1,
+      "person": "unknown",
+      "label": "sing",
+      "role": "unknown",
+      "on_screen": "unknown",
+      "confidence": 0.3,
+      "evidence": "audio",
+      "review": "unreviewed",
+      "notes": "tail of previous song, blurry frames"
+    },
+    {
+      "id": "s2",
+      "start": 10.4,
+      "end": 26,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at 13-17 s"
+    },
+    {
+      "id": "s3",
+      "start": 26,
+      "end": 39.9,
+      "person": "p2",
+      "label": "sing",
+      "role": "unknown",
+      "on_screen": "partial",
+      "confidence": 0.45,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p2 leaning into mic with mouth open at 28 and 34 s; p1 also at a mic; attribution uncertain"
+    },
+    {
+      "id": "s4",
+      "start": 48.9,
+      "end": 69.8,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.4,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p2 seen playing harmonica at 49 and 64 s; vocal stem may contain harmonica"
+    },
+    {
+      "id": "s5",
+      "start": 72.7,
+      "end": 73.6,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.68,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 close-ups singing 73-86 s, 118 s"
+    },
+    {
+      "id": "s6",
+      "start": 75.0,
+      "end": 76.6,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.68,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 close-ups singing 73-86 s, 118 s"
+    },
+    {
+      "id": "s7",
+      "start": 78.8,
+      "end": 119.3,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.8,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 close-ups singing 73-86 s, 118 s"
+    },
+    {
+      "id": "s8",
+      "start": 127.0,
+      "end": 128.7,
+      "person": "unknown",
+      "label": "sing",
+      "role": "unknown",
+      "on_screen": "unknown",
+      "confidence": 0.3,
+      "evidence": "audio",
+      "review": "unreviewed",
+      "notes": "brief vocal-stem activity, not attributed"
+    },
+    {
+      "id": "s9",
+      "start": 135.9,
+      "end": 137.1,
+      "person": "unknown",
+      "label": "sing",
+      "role": "unknown",
+      "on_screen": "unknown",
+      "confidence": 0.3,
+      "evidence": "audio",
+      "review": "unreviewed",
+      "notes": "brief vocal-stem activity, not attributed"
+    },
+    {
+      "id": "s10",
+      "start": 173.5,
+      "end": 176.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.47,
+      "evidence": "audio",
+      "review": "unreviewed",
+      "notes": "mostly wide shots; p1 assumed from his role elsewhere in clip"
+    },
+    {
+      "id": "s11",
+      "start": 177.0,
+      "end": 185.3,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.55,
+      "evidence": "audio",
+      "review": "unreviewed",
+      "notes": "mostly wide shots; p1 assumed from his role elsewhere in clip"
+    },
+    {
+      "id": "s12",
+      "start": 186.9,
+      "end": 187.7,
+      "person": "unknown",
+      "label": "sing",
+      "role": "unknown",
+      "on_screen": "unknown",
+      "confidence": 0.26,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p2 seen on harmonica at 190 s; may be harmonica not voice"
+    },
+    {
+      "id": "s13",
+      "start": 192.6,
+      "end": 198.9,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.75,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at 214, 241-245, 262 s"
+    },
+    {
+      "id": "s14",
+      "start": 199.5,
+      "end": 202.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.75,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at 214, 241-245, 262 s"
+    },
+    {
+      "id": "s15",
+      "start": 207.8,
+      "end": 208.3,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.75,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at 214, 241-245, 262 s"
+    },
+    {
+      "id": "s16",
+      "start": 208.9,
+      "end": 220.3,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.75,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at 214, 241-245, 262 s"
+    },
+    {
+      "id": "s17",
+      "start": 221.3,
+      "end": 224.9,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.75,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at 214, 241-245, 262 s"
+    },
+    {
+      "id": "s18",
+      "start": 227.8,
+      "end": 234.8,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.75,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at 214, 241-245, 262 s"
+    },
+    {
+      "id": "s19",
+      "start": 235.4,
+      "end": 248.5,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.75,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at 214, 241-245, 262 s"
+    },
+    {
+      "id": "s20",
+      "start": 249.9,
+      "end": 256.2,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.75,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at 214, 241-245, 262 s"
+    },
+    {
+      "id": "s21",
+      "start": 256.7,
+      "end": 257.6,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.64,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at 214, 241-245, 262 s"
+    },
+    {
+      "id": "s22",
+      "start": 259.3,
+      "end": 261.7,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.75,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at 214, 241-245, 262 s"
+    },
+    {
+      "id": "s23",
+      "start": 262.3,
+      "end": 263.6,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.75,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at 214, 241-245, 262 s"
+    },
+    {
+      "id": "s24",
+      "start": 264.1,
+      "end": 266.2,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.75,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at 214, 241-245, 262 s"
+    },
+    {
+      "id": "s25",
+      "start": 272.3,
+      "end": 277.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.75,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at 214, 241-245, 262 s"
+    },
+    {
+      "id": "s26",
+      "start": 281.8,
+      "end": 282.9,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.75,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at 214, 241-245, 262 s"
+    }
+  ]
+}

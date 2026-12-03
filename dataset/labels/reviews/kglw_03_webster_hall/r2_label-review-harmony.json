@@ -1,0 +1,21 @@
+{
+ "clip_id": "kglw_03_webster_hall",
+ "reviewer": "label-review-harmony",
+ "round": 2,
+ "votes": {
+  "timing-kglw03-1": "agree",
+  "timing-kglw03-2": "agree",
+  "identity-kglw03-1": "disagree",
+  "identity-kglw03-2": "disagree",
+  "identity-kglw03-3": "disagree",
+  "identity-kglw03-4": "agree",
+  "identity-kglw03-5": "agree",
+  "identity-kglw03-6": "agree"
+ },
+ "comments": {
+  "timing-kglw03-1": "Agree. I withdraw the harmonica reading for 227.9-240: the phrase timing matches s17-s23 and p1 is framed at his mic at 233-239 s.",
+  "identity-kglw03-1": "Superseded by timing-kglw03-1. The repeated ~6 s phrase pattern (phrases start at 227.9 and 233.8 s) puts 227.9-240.0 s on p1. Ending s24 at 233.4 conflicts with that.",
+  "identity-kglw03-2": "Overlaps the p1 span in timing-kglw03-1 (227.9-240.0). If both pass, p1 has two overlapping sing segments.",
+  "identity-kglw03-3": "240-249 s is not voice: the stem shows broadband smear with no harmonic series (my spec_238.png, the timing reviewer agrees), and p2 is seen with a harmonica. Don't re-add it."
+ }
+}

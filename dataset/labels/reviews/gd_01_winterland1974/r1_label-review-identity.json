@@ -1,0 +1,352 @@
+{
+  "clip_id": "gd_01_winterland1974",
+  "reviewer": "label-review-identity",
+  "round": 1,
+  "accept": [
+    "s21"
+  ],
+  "changes": [
+    {
+      "cid": "identity-gd01-1",
+      "action": "modify",
+      "segment_id": "s29",
+      "set": {
+        "person": "p1",
+        "role": "lead",
+        "on_screen": "true",
+        "confidence": 0.7,
+        "evidence": "audio+visual",
+        "notes": "p1 (curly hair, beard, glasses) at his mic with mouth open singing 283-293 s; vocals return after the jam"
+      },
+      "reason": "Not bleed and not unattributable: p1 is in close-up at his mic visibly singing through this whole segment.",
+      "evidence": [
+        "frames 283.5, 284.4, 286.5, 288.4, 289.5, 292.4: p1 face at mic, mouth open, same mic rig as earlier verses",
+        "277.5-280.5 p1 walks back to mic just before the segment"
+      ]
+    },
+    {
+      "cid": "identity-gd01-2",
+      "action": "modify",
+      "segment_id": "s3",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "Whole segment is a close-up of a different, clean-shaven long-haired musician; p1 is not in frame.",
+      "evidence": [
+        "frames 13.5, 13.7, 15.9, 16.3, 16.7: close-up of a young beardless man with long light-brown hair looking down at his instrument; no p1"
+      ]
+    },
+    {
+      "cid": "identity-gd01-3",
+      "action": "modify",
+      "segment_id": "s4",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "Whole segment is a close-up of a different, clean-shaven long-haired musician; p1 is not in frame.",
+      "evidence": [
+        "frames 13.5, 13.7, 15.9, 16.3, 16.7: close-up of a young beardless man with long light-brown hair looking down at his instrument; no p1"
+      ]
+    },
+    {
+      "cid": "identity-gd01-4",
+      "action": "modify",
+      "segment_id": "s5",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "Shot 19.1-29.9 frames the bassist (white t-shirt, red strap) and a musician at left; p1 not visible.",
+      "evidence": [
+        "frames 19.5, 20.3, 22.5: bassist in white t-shirt with red strap centre, other musician at left; no dark-blue-shirted bearded p1"
+      ]
+    },
+    {
+      "cid": "identity-gd01-5",
+      "action": "modify",
+      "segment_id": "s12",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "Camera is on the drummer (moustache, dark shirt) for all of 91-107 s; p1 off screen.",
+      "evidence": [
+        "frames 91.5, 94.5, 97.5, 97.8, 100.1, 101.5, 102.9: drummer only"
+      ]
+    },
+    {
+      "cid": "identity-gd01-6",
+      "action": "modify",
+      "segment_id": "s13",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "Camera is on the drummer (moustache, dark shirt) for all of 91-107 s; p1 off screen.",
+      "evidence": [
+        "frames 91.5, 94.5, 97.5, 97.8, 100.1, 101.5, 102.9: drummer only"
+      ]
+    },
+    {
+      "cid": "identity-gd01-7",
+      "action": "modify",
+      "segment_id": "s14",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "Camera is on the drummer (moustache, dark shirt) for all of 91-107 s; p1 off screen.",
+      "evidence": [
+        "frames 91.5, 94.5, 97.5, 97.8, 100.1, 101.5, 102.9: drummer only"
+      ]
+    },
+    {
+      "cid": "identity-gd01-8",
+      "action": "modify",
+      "segment_id": "s18",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "Camera is under/behind the drum kit (stands, sneaker) and then the drummer for 129-140 s; p1 off screen.",
+      "evidence": [
+        "frames 130.0, 130.6, 131.2, 132.4, 133.5, 134.6, 136.6, 137.9, 139.1: drum hardware and drummer only"
+      ]
+    },
+    {
+      "cid": "identity-gd01-9",
+      "action": "modify",
+      "segment_id": "s19",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "Camera is under/behind the drum kit (stands, sneaker) and then the drummer for 129-140 s; p1 off screen.",
+      "evidence": [
+        "frames 130.0, 130.6, 131.2, 132.4, 133.5, 134.6, 136.6, 137.9, 139.1: drum hardware and drummer only"
+      ]
+    },
+    {
+      "cid": "identity-gd01-10",
+      "action": "modify",
+      "segment_id": "s20",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "Camera is under/behind the drum kit (stands, sneaker) and then the drummer for 129-140 s; p1 off screen.",
+      "evidence": [
+        "frames 130.0, 130.6, 131.2, 132.4, 133.5, 134.6, 136.6, 137.9, 139.1: drum hardware and drummer only"
+      ]
+    },
+    {
+      "cid": "identity-gd01-11",
+      "action": "modify",
+      "segment_id": "s26",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "Shot shows the two other guitarists (white t-shirt left, pink long-sleeve shirt right); p1 not visible.",
+      "evidence": [
+        "frames 181.5, 181.7, 182.2, 182.8: two guitarists, neither is p1 (p1 wears dark blue t-shirt, has big curly hair)"
+      ]
+    },
+    {
+      "cid": "identity-gd01-12",
+      "action": "modify",
+      "segment_id": "s1",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in close-up at his mic, mouth moving, for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames at segment start/mid/end (e.g. 1.2, 33.6, 39.3, 79.5, 85.5, 112.4, 120.2, 152.8, 185.6, 189.5) all show p1's face at the mic"
+      ]
+    },
+    {
+      "cid": "identity-gd01-13",
+      "action": "modify",
+      "segment_id": "s2",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in close-up at his mic, mouth moving, for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames at segment start/mid/end (e.g. 1.2, 33.6, 39.3, 79.5, 85.5, 112.4, 120.2, 152.8, 185.6, 189.5) all show p1's face at the mic"
+      ]
+    },
+    {
+      "cid": "identity-gd01-14",
+      "action": "modify",
+      "segment_id": "s6",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in close-up at his mic, mouth moving, for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames at segment start/mid/end (e.g. 1.2, 33.6, 39.3, 79.5, 85.5, 112.4, 120.2, 152.8, 185.6, 189.5) all show p1's face at the mic"
+      ]
+    },
+    {
+      "cid": "identity-gd01-15",
+      "action": "modify",
+      "segment_id": "s7",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in close-up at his mic, mouth moving, for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames at segment start/mid/end (e.g. 1.2, 33.6, 39.3, 79.5, 85.5, 112.4, 120.2, 152.8, 185.6, 189.5) all show p1's face at the mic"
+      ]
+    },
+    {
+      "cid": "identity-gd01-16",
+      "action": "modify",
+      "segment_id": "s10",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in close-up at his mic, mouth moving, for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames at segment start/mid/end (e.g. 1.2, 33.6, 39.3, 79.5, 85.5, 112.4, 120.2, 152.8, 185.6, 189.5) all show p1's face at the mic"
+      ]
+    },
+    {
+      "cid": "identity-gd01-17",
+      "action": "modify",
+      "segment_id": "s11",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in close-up at his mic, mouth moving, for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames at segment start/mid/end (e.g. 1.2, 33.6, 39.3, 79.5, 85.5, 112.4, 120.2, 152.8, 185.6, 189.5) all show p1's face at the mic"
+      ]
+    },
+    {
+      "cid": "identity-gd01-18",
+      "action": "modify",
+      "segment_id": "s15",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in close-up at his mic, mouth moving, for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames at segment start/mid/end (e.g. 1.2, 33.6, 39.3, 79.5, 85.5, 112.4, 120.2, 152.8, 185.6, 189.5) all show p1's face at the mic"
+      ]
+    },
+    {
+      "cid": "identity-gd01-19",
+      "action": "modify",
+      "segment_id": "s16",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in close-up at his mic, mouth moving, for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames at segment start/mid/end (e.g. 1.2, 33.6, 39.3, 79.5, 85.5, 112.4, 120.2, 152.8, 185.6, 189.5) all show p1's face at the mic"
+      ]
+    },
+    {
+      "cid": "identity-gd01-20",
+      "action": "modify",
+      "segment_id": "s17",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in close-up at his mic, mouth moving, for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames at segment start/mid/end (e.g. 1.2, 33.6, 39.3, 79.5, 85.5, 112.4, 120.2, 152.8, 185.6, 189.5) all show p1's face at the mic"
+      ]
+    },
+    {
+      "cid": "identity-gd01-21",
+      "action": "modify",
+      "segment_id": "s22",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in close-up at his mic, mouth moving, for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames at segment start/mid/end (e.g. 1.2, 33.6, 39.3, 79.5, 85.5, 112.4, 120.2, 152.8, 185.6, 189.5) all show p1's face at the mic"
+      ]
+    },
+    {
+      "cid": "identity-gd01-22",
+      "action": "modify",
+      "segment_id": "s27",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in close-up at his mic, mouth moving, for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames at segment start/mid/end (e.g. 1.2, 33.6, 39.3, 79.5, 85.5, 112.4, 120.2, 152.8, 185.6, 189.5) all show p1's face at the mic"
+      ]
+    },
+    {
+      "cid": "identity-gd01-23",
+      "action": "modify",
+      "segment_id": "s28",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in close-up at his mic, mouth moving, for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames at segment start/mid/end (e.g. 1.2, 33.6, 39.3, 79.5, 85.5, 112.4, 120.2, 152.8, 185.6, 189.5) all show p1's face at the mic"
+      ]
+    },
+    {
+      "cid": "identity-gd01-24",
+      "action": "modify",
+      "segment_id": "s8",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is fully in frame (shot from behind the stage, his back to camera, guitar visible) for the whole segment.",
+      "evidence": [
+        "frames 58.6, 61.5, 64.5, 67.5, 164.3, 167.0, 169.1, 170.8, 172.7: p1 from behind, curly hair, dark t-shirt, guitar"
+      ]
+    },
+    {
+      "cid": "identity-gd01-25",
+      "action": "modify",
+      "segment_id": "s9",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is fully in frame (shot from behind the stage, his back to camera, guitar visible) for the whole segment.",
+      "evidence": [
+        "frames 58.6, 61.5, 64.5, 67.5, 164.3, 167.0, 169.1, 170.8, 172.7: p1 from behind, curly hair, dark t-shirt, guitar"
+      ]
+    },
+    {
+      "cid": "identity-gd01-26",
+      "action": "modify",
+      "segment_id": "s23",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is fully in frame (shot from behind the stage, his back to camera, guitar visible) for the whole segment.",
+      "evidence": [
+        "frames 58.6, 61.5, 64.5, 67.5, 164.3, 167.0, 169.1, 170.8, 172.7: p1 from behind, curly hair, dark t-shirt, guitar"
+      ]
+    },
+    {
+      "cid": "identity-gd01-27",
+      "action": "modify",
+      "segment_id": "s24",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is fully in frame (shot from behind the stage, his back to camera, guitar visible) for the whole segment.",
+      "evidence": [
+        "frames 58.6, 61.5, 64.5, 67.5, 164.3, 167.0, 169.1, 170.8, 172.7: p1 from behind, curly hair, dark t-shirt, guitar"
+      ]
+    },
+    {
+      "cid": "identity-gd01-28",
+      "action": "modify",
+      "segment_id": "s25",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is fully in frame (shot from behind the stage, his back to camera, guitar visible) for the whole segment.",
+      "evidence": [
+        "frames 58.6, 61.5, 64.5, 67.5, 164.3, 167.0, 169.1, 170.8, 172.7: p1 from behind, curly hair, dark t-shirt, guitar"
+      ]
+    }
+  ]
+}

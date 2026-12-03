@@ -1,0 +1,54 @@
+{
+ "clip_id": "gd_01_winterland1974",
+ "reviewer": "label-review-harmony",
+ "round": 1,
+ "accept": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7",
+  "s8",
+  "s9",
+  "s10",
+  "s11",
+  "s12",
+  "s13",
+  "s14",
+  "s15",
+  "s16",
+  "s17",
+  "s18",
+  "s19",
+  "s20",
+  "s21",
+  "s22",
+  "s23",
+  "s24",
+  "s25",
+  "s26",
+  "s27",
+  "s28"
+ ],
+ "changes": [
+  {
+   "cid": "harmony-gd01-1",
+   "action": "modify",
+   "segment_id": "s29",
+   "set": {
+    "person": "p1",
+    "role": "lead",
+    "on_screen": "true",
+    "confidence": 0.6,
+    "evidence": "audio+visual"
+   },
+   "reason": "Not bleed: p1 is in close-up at his mic with mouth open, singing, through the whole segment. This is the vocal return after the jam.",
+   "evidence": [
+    "frames 284.8, 286, 289, 290.5 s (work/review/gd_01_winterland1974/harmony/tile_284.8.jpg): p1 mouth open at mic",
+    "vocal-stem spectrogram 283.5-293.5 s shows voiced harmonic stacks at 284-286 and 287.5-290 s"
+   ]
+  }
+ ]
+}

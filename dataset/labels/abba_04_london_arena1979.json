@@ -1,0 +1,1039 @@
+{
+ "schema_version": "1.0",
+ "clip_id": "abba_04_london_arena1979",
+ "video": {
+  "file": "videos/abba_04_london_arena1979.mp4",
+  "duration_s": 300.0,
+  "fps": 25.0,
+  "width": 960,
+  "height": 720
+ },
+ "generator": {
+  "kind": "ai",
+  "name": "autolabel-v1",
+  "models": [
+   "htdemucs (demucs 4, vocal stem separation, CUDA)",
+   "PySceneDetect ContentDetector (shots)",
+   "two-harmonic-series poly detector (adapted from review harmony_poly2.py)",
+   "autocorrelation voicing check",
+   "claude-opus-5-5 (visual attribution from 3 s frame contact sheets + dense frames at hand-offs)"
+  ],
+  "created_at": "2026-12-03T19:42:13Z",
+  "params": {
+   "vad": "RMS energy on Demucs vocal stem with hysteresis",
+   "ref_percentile": 99.5,
+   "on_db_below_ref": 20.0,
+   "off_db_below_ref": 27.0,
+   "abs_floor_dbfs": -48.0,
+   "median_smooth_s": 0.3,
+   "merge_gap_s": 0.5,
+   "min_seg_s": 0.3,
+   "min_band_ratio": 0.5,
+   "ref_db": -22.4,
+   "voicing_gate": {
+    "min_voiced": 0.35,
+    "max_flat": 0.95,
+    "flat_rule_only_below_voiced": 0.6
+   },
+   "harmony": {
+    "H_thr": 0.3,
+    "window_s": 1.0,
+    "auto_unknown_conf": 0.35
+   },
+   "on_screen": {
+    "rule": "share framed >=0.9 true, <=0.1 false, else partial",
+    "snap_to_shot_s": 1.5
+   },
+   "shot_detector": {
+    "threshold": 27.0,
+    "min_scene_len_frames": 8
+   },
+   "frame_sample_every_s": 3.0,
+   "weak_audio_db": -17.0,
+   "weak_audio_conf_factor": 0.85,
+   "stage_position": "audience view",
+   "dropped_by_voicing_gate_s": 0,
+   "attribution_notes": "1979 concert film, starts with a children's-choir rehearsal in an empty arena (0-108 s): instructions spoken by p4 (red shirt, hand mic), a woman choir director (curly hair) and p3 (grey shirt), alternating with the children singing. Speech/sing split there is by accompaniment level and frames, low confidence. 109-180 s: concert song with the children's choir on stage; p1 singing 130-142 s, p2 154-158 s, choir members' mouths moving 145-172 s (choir entered as a group performer, backing). 180-219 s: dark stage, p4 sings with hand mic (211 s). 247-294 s: p2 sings lead with hand mic in close-ups; p1 seen singing at 286-290 s. Two-voice detector 0.35-0.55 in many stretches; where no second singer is visible it is left as unknown.",
+   "scripts": "tools/autolabel/{prep,segment,analyze,build2}.py"
+  }
+ },
+ "performers": [
+  {
+   "id": "p1",
+   "desc": "woman, dark brown shoulder-length hair, white/blue diagonal-striped one-shoulder costume, hand mic",
+   "instrument": "none",
+   "stage_position": "center",
+   "is_vocalist": true
+  },
+  {
+   "id": "p2",
+   "desc": "woman, blonde feathered hair, white/purple diagonal-striped one-shoulder costume, white boots, hand mic",
+   "instrument": "none",
+   "stage_position": "center",
+   "is_vocalist": true
+  },
+  {
+   "id": "p3",
+   "desc": "man, long light-brown hair and beard, grey-green shirt (rehearsal) / white jacket with striped scarf, keyboards and piano with own mic",
+   "instrument": "keyboard",
+   "stage_position": "left",
+   "is_vocalist": true
+  },
+  {
+   "id": "p4",
+   "desc": "man, blond pageboy hair, red shirt (rehearsal) / white jumpsuit, guitar, hand mic",
+   "instrument": "guitar",
+   "stage_position": "right",
+   "is_vocalist": true
+  },
+  {
+   "id": "p5",
+   "desc": "children's choir (group of about 20 children in school uniforms / yellow waistcoats and orange neckerchiefs) at floor mics",
+   "instrument": "none",
+   "stage_position": "rear",
+   "is_vocalist": true
+  },
+  {
+   "id": "p6",
+   "desc": "choir director, woman with short curly light-brown hair, brown ribbed polo-neck sweater (rehearsal only)",
+   "instrument": "none",
+   "stage_position": "unknown",
+   "is_vocalist": false
+  }
+ ],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 4.9
+  },
+  {
+   "start": 4.9,
+   "end": 6.1
+  },
+  {
+   "start": 6.1,
+   "end": 19.6
+  },
+  {
+   "start": 19.6,
+   "end": 27.2
+  },
+  {
+   "start": 27.2,
+   "end": 29.0
+  },
+  {
+   "start": 29.0,
+   "end": 32.5
+  },
+  {
+   "start": 32.5,
+   "end": 34.0
+  },
+  {
+   "start": 34.0,
+   "end": 34.4
+  },
+  {
+   "start": 34.4,
+   "end": 38.0
+  },
+  {
+   "start": 38.0,
+   "end": 38.7
+  },
+  {
+   "start": 38.7,
+   "end": 39.3
+  },
+  {
+   "start": 39.3,
+   "end": 40.4
+  },
+  {
+   "start": 40.4,
+   "end": 46.4
+  },
+  {
+   "start": 46.4,
+   "end": 46.8
+  },
+  {
+   "start": 46.8,
+   "end": 48.0
+  },
+  {
+   "start": 48.0,
+   "end": 52.5
+  },
+  {
+   "start": 52.5,
+   "end": 55.6
+  },
+  {
+   "start": 55.6,
+   "end": 57.6
+  },
+  {
+   "start": 57.6,
+   "end": 61.9
+  },
+  {
+   "start": 61.9,
+   "end": 63.2
+  },
+  {
+   "start": 63.2,
+   "end": 65.6
+  },
+  {
+   "start": 65.6,
+   "end": 66.6
+  },
+  {
+   "start": 66.6,
+   "end": 72.7
+  },
+  {
+   "start": 72.7,
+   "end": 88.7
+  },
+  {
+   "start": 88.7,
+   "end": 89.1
+  },
+  {
+   "start": 89.1,
+   "end": 100.3
+  },
+  {
+   "start": 100.3,
+   "end": 104.3
+  },
+  {
+   "start": 104.3,
+   "end": 105.4
+  },
+  {
+   "start": 105.4,
+   "end": 107.2
+  },
+  {
+   "start": 107.2,
+   "end": 114.5
+  },
+  {
+   "start": 114.5,
+   "end": 117.7
+  },
+  {
+   "start": 117.7,
+   "end": 124.8
+  },
+  {
+   "start": 124.8,
+   "end": 127.9
+  },
+  {
+   "start": 127.9,
+   "end": 138.8
+  },
+  {
+   "start": 138.8,
+   "end": 150.8
+  },
+  {
+   "start": 150.8,
+   "end": 153.4
+  },
+  {
+   "start": 153.4,
+   "end": 157.7
+  },
+  {
+   "start": 157.7,
+   "end": 165.6
+  },
+  {
+   "start": 165.6,
+   "end": 173.0
+  },
+  {
+   "start": 173.0,
+   "end": 179.8
+  },
+  {
+   "start": 179.8,
+   "end": 183.2
+  },
+  {
+   "start": 183.2,
+   "end": 183.7
+  },
+  {
+   "start": 183.7,
+   "end": 186.0
+  },
+  {
+   "start": 186.0,
+   "end": 191.3
+  },
+  {
+   "start": 191.3,
+   "end": 193.0
+  },
+  {
+   "start": 193.0,
+   "end": 196.0
+  },
+  {
+   "start": 196.0,
+   "end": 196.3
+  },
+  {
+   "start": 196.3,
+   "end": 196.8
+  },
+  {
+   "start": 196.8,
+   "end": 197.6
+  },
+  {
+   "start": 197.6,
+   "end": 199.2
+  },
+  {
+   "start": 199.2,
+   "end": 199.8
+  },
+  {
+   "start": 199.8,
+   "end": 200.2
+  },
+  {
+   "start": 200.2,
+   "end": 201.9
+  },
+  {
+   "start": 201.9,
+   "end": 208.6
+  },
+  {
+   "start": 208.6,
+   "end": 214.3
+  },
+  {
+   "start": 214.3,
+   "end": 229.4
+  },
+  {
+   "start": 229.4,
+   "end": 229.9
+  },
+  {
+   "start": 229.9,
+   "end": 231.4
+  },
+  {
+   "start": 231.4,
+   "end": 232.0
+  },
+  {
+   "start": 232.0,
+   "end": 232.4
+  },
+  {
+   "start": 232.4,
+   "end": 233.6
+  },
+  {
+   "start": 233.6,
+   "end": 236.2
+  },
+  {
+   "start": 236.2,
+   "end": 239.6
+  },
+  {
+   "start": 239.6,
+   "end": 241.1
+  },
+  {
+   "start": 241.1,
+   "end": 245.7
+  },
+  {
+   "start": 245.7,
+   "end": 246.8
+  },
+  {
+   "start": 246.8,
+   "end": 248.0
+  },
+  {
+   "start": 248.0,
+   "end": 248.7
+  },
+  {
+   "start": 248.7,
+   "end": 249.5
+  },
+  {
+   "start": 249.5,
+   "end": 250.1
+  },
+  {
+   "start": 250.1,
+   "end": 251.1
+  },
+  {
+   "start": 251.1,
+   "end": 252.2
+  },
+  {
+   "start": 252.2,
+   "end": 253.0
+  },
+  {
+   "start": 253.0,
+   "end": 256.0
+  },
+  {
+   "start": 256.0,
+   "end": 258.8
+  },
+  {
+   "start": 258.8,
+   "end": 260.0
+  },
+  {
+   "start": 260.0,
+   "end": 260.9
+  },
+  {
+   "start": 260.9,
+   "end": 261.6
+  },
+  {
+   "start": 261.6,
+   "end": 266.2
+  },
+  {
+   "start": 266.2,
+   "end": 273.4
+  },
+  {
+   "start": 273.4,
+   "end": 277.4
+  },
+  {
+   "start": 277.4,
+   "end": 279.1
+  },
+  {
+   "start": 279.1,
+   "end": 279.7
+  },
+  {
+   "start": 279.7,
+   "end": 280.3
+  },
+  {
+   "start": 280.3,
+   "end": 280.8
+  },
+  {
+   "start": 280.8,
+   "end": 281.3
+  },
+  {
+   "start": 281.3,
+   "end": 282.0
+  },
+  {
+   "start": 282.0,
+   "end": 283.7
+  },
+  {
+   "start": 283.7,
+   "end": 284.8
+  },
+  {
+   "start": 284.8,
+   "end": 286.1
+  },
+  {
+   "start": 286.1,
+   "end": 290.9
+  },
+  {
+   "start": 290.9,
+   "end": 292.0
+  },
+  {
+   "start": 292.0,
+   "end": 293.1
+  },
+  {
+   "start": 293.1,
+   "end": 294.0
+  },
+  {
+   "start": 294.0,
+   "end": 294.4
+  },
+  {
+   "start": 294.4,
+   "end": 296.3
+  },
+  {
+   "start": 296.3,
+   "end": 298.4
+  },
+  {
+   "start": 298.4,
+   "end": 300.0
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "start": 0.0,
+   "end": 4.2,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.55,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 singing into hand mic at 1.5 s; H=0.06"
+  },
+  {
+   "id": "s2",
+   "start": 11.5,
+   "end": 12.4,
+   "person": "p4",
+   "label": "speech",
+   "on_screen": "true",
+   "confidence": 0.34,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "rehearsal; p4 addressing the children with a hand mic, accompaniment silent; H=0.14"
+  },
+  {
+   "id": "s3",
+   "start": 18.7,
+   "end": 32.0,
+   "person": "p4",
+   "label": "speech",
+   "on_screen": "partial",
+   "confidence": 0.4,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "rehearsal; p4 addressing the children with a hand mic, accompaniment silent; H=0.30"
+  },
+  {
+   "id": "s4",
+   "start": 33,
+   "end": 33.6,
+   "person": "p5",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.38,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "children singing at floor mics (two-voice detector 0.4-0.46); H=0.56"
+  },
+  {
+   "id": "s5",
+   "start": 33,
+   "end": 33.6,
+   "person": "unknown",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "unknown",
+   "confidence": 0.3,
+   "evidence": "audio",
+   "review": "unreviewed",
+   "notes": "two-voice detector H=0.43; second voice not visibly attributable; H=0.56"
+  },
+  {
+   "id": "s6",
+   "start": 34.4,
+   "end": 37.7,
+   "person": "p5",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.45,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "children singing at floor mics (two-voice detector 0.4-0.46); H=0.16"
+  },
+  {
+   "id": "s7",
+   "start": 34.4,
+   "end": 35.0,
+   "person": "unknown",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "unknown",
+   "confidence": 0.35,
+   "evidence": "audio",
+   "review": "unreviewed",
+   "notes": "two-voice detector H=0.43; second voice not visibly attributable; H=0.30"
+  },
+  {
+   "id": "s8",
+   "start": 39.1,
+   "end": 52,
+   "person": "p5",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.45,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "children singing at floor mics (two-voice detector 0.4-0.46); H=0.40"
+  },
+  {
+   "id": "s9",
+   "start": 42.0,
+   "end": 52,
+   "person": "unknown",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "unknown",
+   "confidence": 0.35,
+   "evidence": "audio",
+   "review": "unreviewed",
+   "notes": "two-voice detector H=0.46; second voice not visibly attributable; H=0.46"
+  },
+  {
+   "id": "s10",
+   "start": 52,
+   "end": 57.5,
+   "person": "p4",
+   "label": "speech",
+   "on_screen": "true",
+   "confidence": 0.35,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p4 at a mic, gesturing; probably instructions; H=0.49"
+  },
+  {
+   "id": "s11",
+   "start": 57.5,
+   "end": 61.8,
+   "person": "p6",
+   "label": "speech",
+   "on_screen": "true",
+   "confidence": 0.4,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "choir director talking; H=0.25"
+  },
+  {
+   "id": "s12",
+   "start": 62.9,
+   "end": 66.4,
+   "person": "p6",
+   "label": "speech",
+   "on_screen": "true",
+   "confidence": 0.34,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "choir director talking; H=0.13"
+  },
+  {
+   "id": "s13",
+   "start": 67.3,
+   "end": 72.5,
+   "person": "p6",
+   "label": "speech",
+   "on_screen": "true",
+   "confidence": 0.4,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "choir director talking; H=0.28"
+  },
+  {
+   "id": "s14",
+   "start": 72.5,
+   "end": 89,
+   "person": "p3",
+   "label": "speech",
+   "on_screen": "true",
+   "confidence": 0.35,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p3 talking to the children, looking at notes; H=0.33"
+  },
+  {
+   "id": "s15",
+   "start": 89,
+   "end": 97.0,
+   "person": "p5",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.5,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "children in yellow waistcoats singing at mics 91-98 s; H=0.23"
+  },
+  {
+   "id": "s16",
+   "start": 100.4,
+   "end": 108,
+   "person": "p4",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "partial",
+   "confidence": 0.4,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p4 singing into hand mic 100-104 s (rehearsal); H=0.33"
+  },
+  {
+   "id": "s17",
+   "start": 100.4,
+   "end": 107.0,
+   "person": "unknown",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "unknown",
+   "confidence": 0.35,
+   "evidence": "audio",
+   "review": "unreviewed",
+   "notes": "two-voice detector H=0.35; second voice not visibly attributable; H=0.34"
+  },
+  {
+   "id": "s18",
+   "start": 108,
+   "end": 124.5,
+   "person": "unknown",
+   "label": "sing",
+   "role": "unknown",
+   "on_screen": "unknown",
+   "confidence": 0.35,
+   "evidence": "audio",
+   "review": "unreviewed",
+   "notes": "dark shots of choir, guitarist and p3 at piano; singer unclear; H=0.08"
+  },
+  {
+   "id": "s19",
+   "start": 126.1,
+   "end": 128,
+   "person": "unknown",
+   "label": "sing",
+   "role": "unknown",
+   "on_screen": "unknown",
+   "confidence": 0.35,
+   "evidence": "audio",
+   "review": "unreviewed",
+   "notes": "dark shots of choir, guitarist and p3 at piano; singer unclear; H=0.13"
+  },
+  {
+   "id": "s20",
+   "start": 128,
+   "end": 138.9,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "partial",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 singing into hand mic 130 and 139 s; H=0.13"
+  },
+  {
+   "id": "s21",
+   "start": 139.5,
+   "end": 145,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "partial",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 singing into hand mic 130 and 139 s; H=0.17"
+  },
+  {
+   "id": "s22",
+   "start": 145,
+   "end": 178.4,
+   "person": "p5",
+   "label": "sing",
+   "role": "backing",
+   "on_screen": "partial",
+   "confidence": 0.45,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "children's choir singing in close-ups 145-172 s; H=0.16"
+  },
+  {
+   "id": "s23",
+   "start": 151.0,
+   "end": 153.0,
+   "person": "p2",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "false",
+   "confidence": 0.36,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p2 singing close-up 154-158 s; restricted to two-voice stretches; H=0.42"
+  },
+  {
+   "id": "s24",
+   "start": 159.0,
+   "end": 161.0,
+   "person": "p2",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "false",
+   "confidence": 0.36,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p2 singing close-up 154-158 s; restricted to two-voice stretches; H=0.35"
+  },
+  {
+   "id": "s25",
+   "start": 171.0,
+   "end": 173.0,
+   "person": "p2",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "false",
+   "confidence": 0.36,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p2 singing close-up 154-158 s; restricted to two-voice stretches; H=0.39"
+  },
+  {
+   "id": "s26",
+   "start": 180.0,
+   "end": 186.1,
+   "person": "unknown",
+   "label": "sing",
+   "role": "unknown",
+   "on_screen": "unknown",
+   "confidence": 0.26,
+   "evidence": "audio",
+   "review": "unreviewed",
+   "notes": "dark stage, singer not identifiable; H=0.42"
+  },
+  {
+   "id": "s27",
+   "start": 188.6,
+   "end": 190.0,
+   "person": "unknown",
+   "label": "sing",
+   "role": "unknown",
+   "on_screen": "unknown",
+   "confidence": 0.3,
+   "evidence": "audio",
+   "review": "unreviewed",
+   "notes": "dark stage, singer not identifiable; H=0.35"
+  },
+  {
+   "id": "s28",
+   "start": 191.3,
+   "end": 192.1,
+   "person": "unknown",
+   "label": "sing",
+   "role": "unknown",
+   "on_screen": "unknown",
+   "confidence": 0.26,
+   "evidence": "audio",
+   "review": "unreviewed",
+   "notes": "dark stage, singer not identifiable; H=0.20"
+  },
+  {
+   "id": "s29",
+   "start": 193.4,
+   "end": 194.7,
+   "person": "unknown",
+   "label": "sing",
+   "role": "unknown",
+   "on_screen": "unknown",
+   "confidence": 0.3,
+   "evidence": "audio",
+   "review": "unreviewed",
+   "notes": "dark stage, singer not identifiable; H=0.15"
+  },
+  {
+   "id": "s30",
+   "start": 196.8,
+   "end": 198.5,
+   "person": "unknown",
+   "label": "sing",
+   "role": "unknown",
+   "on_screen": "unknown",
+   "confidence": 0.3,
+   "evidence": "audio",
+   "review": "unreviewed",
+   "notes": "dark stage, singer not identifiable; H=0.35"
+  },
+  {
+   "id": "s31",
+   "start": 204.8,
+   "end": 208.6,
+   "person": "p4",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.5,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p4 singing into hand mic 205-212 s; H=0.29"
+  },
+  {
+   "id": "s32",
+   "start": 206.0,
+   "end": 208.6,
+   "person": "unknown",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "unknown",
+   "confidence": 0.35,
+   "evidence": "audio",
+   "review": "unreviewed",
+   "notes": "two-voice detector H=0.37; second voice not visibly attributable; H=0.27"
+  },
+  {
+   "id": "s33",
+   "start": 209.2,
+   "end": 218.8,
+   "person": "p4",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "partial",
+   "confidence": 0.5,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p4 singing into hand mic 205-212 s; H=0.36"
+  },
+  {
+   "id": "s34",
+   "start": 209.2,
+   "end": 211.0,
+   "person": "unknown",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "unknown",
+   "confidence": 0.35,
+   "evidence": "audio",
+   "review": "unreviewed",
+   "notes": "two-voice detector H=0.37; second voice not visibly attributable; H=0.47"
+  },
+  {
+   "id": "s35",
+   "start": 215.0,
+   "end": 218.8,
+   "person": "unknown",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "unknown",
+   "confidence": 0.35,
+   "evidence": "audio",
+   "review": "unreviewed",
+   "notes": "two-voice detector H=0.52; second voice not visibly attributable; H=0.43"
+  },
+  {
+   "id": "s36",
+   "start": 247.4,
+   "end": 269.7,
+   "person": "p2",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "partial",
+   "confidence": 0.8,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p2 close-ups singing with hand mic 247-283 s; H=0.27"
+  },
+  {
+   "id": "s37",
+   "start": 248.0,
+   "end": 253.0,
+   "person": "unknown",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "unknown",
+   "confidence": 0.35,
+   "evidence": "audio",
+   "review": "unreviewed",
+   "notes": "two-voice detector H=0.27; second voice not visibly attributable; H=0.27"
+  },
+  {
+   "id": "s38",
+   "start": 258.0,
+   "end": 264.0,
+   "person": "unknown",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "unknown",
+   "confidence": 0.35,
+   "evidence": "audio",
+   "review": "unreviewed",
+   "notes": "two-voice detector H=0.43; second voice not visibly attributable; H=0.43"
+  },
+  {
+   "id": "s39",
+   "start": 271.0,
+   "end": 285,
+   "person": "p2",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.8,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p2 close-ups singing with hand mic 247-283 s; H=0.26"
+  },
+  {
+   "id": "s40",
+   "start": 277.0,
+   "end": 279.0,
+   "person": "unknown",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "unknown",
+   "confidence": 0.35,
+   "evidence": "audio",
+   "review": "unreviewed",
+   "notes": "two-voice detector H=0.32; second voice not visibly attributable; H=0.31"
+  },
+  {
+   "id": "s41",
+   "start": 281.0,
+   "end": 293.0,
+   "person": "unknown",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "unknown",
+   "confidence": 0.35,
+   "evidence": "audio",
+   "review": "unreviewed",
+   "notes": "two-voice detector H=0.44; second voice not visibly attributable; H=0.44"
+  },
+  {
+   "id": "s42",
+   "start": 285,
+   "end": 294.1,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.55,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 singing into hand mic 286-290 s; H=0.39"
+  }
+ ]
+}

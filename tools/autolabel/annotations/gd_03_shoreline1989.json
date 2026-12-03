@@ -1,0 +1,19 @@
+{
+ "notes": "Shoreline 1989 daytime pro-shot, good visibility. 0-16 s p2 sings (tank top, framed with mouth open); 16-47 s and 96-197 s p1 lead in close-ups; 197-236 s p2 sings lead with p3 (keyboard) singing at his mic 215-241 s (multi-singer). 241-261 s attribution weak. Positions from wide shots (audience view).",
+ "performers": [
+  {"id": "p1", "desc": "long grey-white hair and beard, tinted glasses, dark grey t-shirt, electric guitar with blue strap", "instrument": "guitar", "stage_position": "center", "is_vocalist": true},
+  {"id": "p2", "desc": "dark hair in ponytail, dark tank top with blue design, light shorts, dark electric guitar", "instrument": "guitar", "stage_position": "left", "is_vocalist": true},
+  {"id": "p3", "desc": "brown hair and beard, light-blue shirt, keyboard/organ with own mic", "instrument": "keyboard", "stage_position": "rear", "is_vocalist": true},
+  {"id": "p4", "desc": "brown hair, floral/Hawaiian shirt, jeans, blue bass", "instrument": "bass", "stage_position": "right", "is_vocalist": false},
+  {"id": "p5", "desc": "drummer, dark hair, sunglasses, yellow shirt", "instrument": "drums", "stage_position": "rear", "is_vocalist": false}
+ ],
+ "rules": [
+  {"start": 0, "end": 15.9, "assign": [{"person": "p2", "label": "sing", "role": "lead", "on_screen": "true", "confidence": 0.7, "evidence": "audio+visual", "notes": "p2 framed singing at mic 1-14 s"}]},
+  {"start": 15.9, "end": 47, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "true", "confidence": 0.7, "evidence": "audio+visual", "notes": "p1 close-ups at mic, mouth open at 16 and 25-43 s"}]},
+  {"start": 94, "end": 197.5, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.8, "evidence": "audio+visual", "notes": "p1 singing at mic throughout (97-116, 121-140, 151-179, 193-197 s)"}]},
+  {"start": 197.5, "end": 236, "assign": [{"person": "p2", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.65, "evidence": "audio+visual", "notes": "p2 singing wide-mouthed 199-203 and 223-230 s"}]},
+  {"start": 215, "end": 242, "assign": [{"person": "p3", "label": "sing", "role": "harmony", "on_screen": "partial", "confidence": 0.5, "evidence": "visual", "notes": "p3 at his mic with mouth open 217-241 s; overlap with p2 inferred from video, not separable in the vocal stem"}]},
+  {"start": 242, "end": 262, "assign": [{"person": "unknown", "label": "sing", "role": "unknown", "on_screen": "unknown", "confidence": 0.4, "evidence": "audio", "notes": "strong vocal but shots from behind the bassist; possibly p3 and/or p1"}]}
+ ],
+ "default": {"person": "unknown", "label": "sing", "role": "unknown", "on_screen": "unknown", "confidence": 0.25, "evidence": "audio", "notes": "weak vocal-stem activity, not attributed"}
+}

@@ -1,0 +1,523 @@
+{
+  "clip_id": "gd_04_oakland1987",
+  "reviewer": "label-review-identity",
+  "round": 1,
+  "accept": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s20",
+    "s25",
+    "s31",
+    "s49",
+    "s50"
+  ],
+  "changes": [
+    {
+      "cid": "identity-gd04-1",
+      "action": "modify",
+      "segment_id": "s42",
+      "set": {
+        "person": "p2",
+        "on_screen": "true",
+        "confidence": 0.6,
+        "evidence": "audio+visual",
+        "notes": "p2 framed alone singing at his mic, mouth wide open; p1 not shown"
+      },
+      "reason": "Wrong person: the whole segment is a medium shot of p2 (lavender sleeveless hoodie) singing at his mic with mouth wide open; p1 is not in frame. The camera follows the vocal hand-offs in this song (p1 -> p2 -> p3), as it does at 125-140 s.",
+      "evidence": [
+        "frames 216.2, 217.5, 218.8: p2 at mic, mouth wide open, drummer behind; no p1",
+        "frames 219.7-224.3 immediately after: p3 close-up singing"
+      ]
+    },
+    {
+      "cid": "identity-gd04-2",
+      "action": "modify",
+      "segment_id": "s44",
+      "set": {
+        "role": "lead",
+        "confidence": 0.6,
+        "evidence": "audio+visual",
+        "notes": "p3 close-up singing at his mic 219.5-224.5 s; only visible singer"
+      },
+      "reason": "p3 is the visible singer for the whole segment (tight close-up, mouth moving at the mic); nothing shows p1 singing here, so p3 is the lead, not a harmony under an assumed p1.",
+      "evidence": [
+        "frames 219.7, 222.0, 224.3: p3 mouth open at his mic"
+      ]
+    },
+    {
+      "cid": "identity-gd04-3",
+      "action": "delete",
+      "segment_id": "s43",
+      "reason": "p1 is never on screen in 219.5-224.5 s and there is no evidence he sings; the vocal is p3's (see s44). Keeping s43 double-counts one voice as two singers.",
+      "evidence": [
+        "frames 219.7, 222.0, 224.3: only p3 (close-up) visible, singing"
+      ]
+    },
+    {
+      "cid": "identity-gd04-4",
+      "action": "modify",
+      "segment_id": "s27",
+      "set": {
+        "role": "lead",
+        "confidence": 0.6,
+        "evidence": "audio+visual",
+        "notes": "p3 close-up singing at his mic 129-138 s, eyes closed; featured verse"
+      },
+      "reason": "p3 is shown in a 10 s close-up singing with full mouth movement and eyes closed; p1 is not shown at all 129-138 s. This is p3 taking a verse, not harmony under an off-screen p1.",
+      "evidence": [
+        "frames 129.4, 130.7, 132.0, 133.0, 135.4, 137.7: p3 mouth moving at mic"
+      ]
+    },
+    {
+      "cid": "identity-gd04-5",
+      "action": "modify",
+      "segment_id": "s29",
+      "set": {
+        "role": "lead",
+        "confidence": 0.6,
+        "evidence": "audio+visual",
+        "notes": "p3 close-up singing at his mic 129-138 s, eyes closed; featured verse"
+      },
+      "reason": "p3 is shown in a 10 s close-up singing with full mouth movement and eyes closed; p1 is not shown at all 129-138 s. This is p3 taking a verse, not harmony under an off-screen p1.",
+      "evidence": [
+        "frames 129.4, 130.7, 132.0, 133.0, 135.4, 137.7: p3 mouth moving at mic"
+      ]
+    },
+    {
+      "cid": "identity-gd04-6",
+      "action": "delete",
+      "segment_id": "s26",
+      "reason": "These p1 segments were 'assumed continuing lead' with p1 off screen (labeler's own note). The only visible singer is p3, in close-up, and they duplicate p3's segments over identical times.",
+      "evidence": [
+        "frames 129.4-137.7: p3 close-up only, singing",
+        "annotation rule 125-141 s: 'camera on p2/p3; p1 assumed continuing lead'"
+      ]
+    },
+    {
+      "cid": "identity-gd04-7",
+      "action": "delete",
+      "segment_id": "s28",
+      "reason": "These p1 segments were 'assumed continuing lead' with p1 off screen (labeler's own note). The only visible singer is p3, in close-up, and they duplicate p3's segments over identical times.",
+      "evidence": [
+        "frames 129.4-137.7: p3 close-up only, singing",
+        "annotation rule 125-141 s: 'camera on p2/p3; p1 assumed continuing lead'"
+      ]
+    },
+    {
+      "cid": "identity-gd04-8",
+      "action": "modify",
+      "segment_id": "s24",
+      "set": {
+        "on_screen": "partial"
+      },
+      "reason": "p1 is on screen singing at the start of the segment (to ~126 s), then the camera cuts to p2, so it is partial, not false.",
+      "evidence": [
+        "frame 125.2: p1 close-up at mic, mouth open",
+        "frames 126.7, 128.1: p2 at mic"
+      ]
+    },
+    {
+      "cid": "identity-gd04-9",
+      "action": "add",
+      "segment": {
+        "start": 126.5,
+        "end": 128.3,
+        "person": "p2",
+        "label": "sing",
+        "role": "unknown",
+        "on_screen": "true",
+        "confidence": 0.45,
+        "evidence": "visual",
+        "notes": "p2 at his mic with mouth open between p1's and p3's lines"
+      },
+      "reason": "p2 is shown singing at his mic in this short shot.",
+      "evidence": [
+        "frames 126.7, 128.1, 128.2: p2 mouth open at mic"
+      ]
+    },
+    {
+      "cid": "identity-gd04-10",
+      "action": "add",
+      "segment": {
+        "start": 211.6,
+        "end": 215.0,
+        "person": "p2",
+        "label": "sing",
+        "role": "unknown",
+        "on_screen": "true",
+        "confidence": 0.45,
+        "evidence": "visual",
+        "notes": "p2 singing at his mic in the p1/p2 two-shot, just before his solo shot at 216 s"
+      },
+      "reason": "In the two-shot, p2 has his mouth open at the mic, leading into the p2 solo shot at 216 s.",
+      "evidence": [
+        "frames 211.8, 213.3: p2 mouth open at mic; p1 also at his mic"
+      ]
+    },
+    {
+      "cid": "identity-gd04-11",
+      "action": "modify",
+      "segment_id": "s51",
+      "set": {
+        "person": "p1",
+        "role": "lead",
+        "on_screen": "true",
+        "confidence": 0.65,
+        "evidence": "audio+visual",
+        "notes": "p1 at his mic singing 292.7-298.4 s"
+      },
+      "reason": "Attributable: p1 is shown at his mic with mouth open for the whole segment.",
+      "evidence": [
+        "frames 292.9, 295.5, 298.2: p1 at mic, mouth open, no other vocalist framed"
+      ]
+    },
+    {
+      "cid": "identity-gd04-12",
+      "action": "modify",
+      "segment_id": "s45",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "Camera is on p3 (looking down, away from his mic) for the whole segment; p1 not in frame.",
+      "evidence": [
+        "frames 225.4, 225.9, 226.4: p3 close-up only"
+      ]
+    },
+    {
+      "cid": "identity-gd04-13",
+      "action": "delete",
+      "segment_id": "s46",
+      "reason": "p3 is visibly NOT singing here: head down, mouth closed, turned away from the mic.",
+      "evidence": [
+        "frames 225.4, 225.9, 226.4: p3 looking down at keys, mic to his left, mouth closed"
+      ]
+    },
+    {
+      "cid": "identity-gd04-14",
+      "action": "modify",
+      "segment_id": "s48",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "Shot is a drummer (black t-shirt, wristband) hitting a gong; p1 not visible.",
+      "evidence": [
+        "frame 233.3: drummer only"
+      ]
+    },
+    {
+      "cid": "identity-gd04-15",
+      "action": "modify",
+      "segment_id": "s30",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "Two-shot with p1 at his mic in frame for the whole segment.",
+      "evidence": [
+        "frames 138.7, 139.3, 140.0: p1 at mic beside p2"
+      ]
+    },
+    {
+      "cid": "identity-gd04-16",
+      "action": "modify",
+      "segment_id": "s17",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 93.4-106.3, 111.9-123.1: p1 medium shot singing",
+        "172.6-185.6: p1 close-up",
+        "187.6-195.0: p1/p2 two-shot",
+        "198.2-210.3: p1 close-up",
+        "211.8-214.8: two-shot",
+        "229.3-230.1: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd04-17",
+      "action": "modify",
+      "segment_id": "s18",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 93.4-106.3, 111.9-123.1: p1 medium shot singing",
+        "172.6-185.6: p1 close-up",
+        "187.6-195.0: p1/p2 two-shot",
+        "198.2-210.3: p1 close-up",
+        "211.8-214.8: two-shot",
+        "229.3-230.1: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd04-18",
+      "action": "modify",
+      "segment_id": "s19",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 93.4-106.3, 111.9-123.1: p1 medium shot singing",
+        "172.6-185.6: p1 close-up",
+        "187.6-195.0: p1/p2 two-shot",
+        "198.2-210.3: p1 close-up",
+        "211.8-214.8: two-shot",
+        "229.3-230.1: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd04-19",
+      "action": "modify",
+      "segment_id": "s21",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 93.4-106.3, 111.9-123.1: p1 medium shot singing",
+        "172.6-185.6: p1 close-up",
+        "187.6-195.0: p1/p2 two-shot",
+        "198.2-210.3: p1 close-up",
+        "211.8-214.8: two-shot",
+        "229.3-230.1: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd04-20",
+      "action": "modify",
+      "segment_id": "s22",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 93.4-106.3, 111.9-123.1: p1 medium shot singing",
+        "172.6-185.6: p1 close-up",
+        "187.6-195.0: p1/p2 two-shot",
+        "198.2-210.3: p1 close-up",
+        "211.8-214.8: two-shot",
+        "229.3-230.1: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd04-21",
+      "action": "modify",
+      "segment_id": "s23",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 93.4-106.3, 111.9-123.1: p1 medium shot singing",
+        "172.6-185.6: p1 close-up",
+        "187.6-195.0: p1/p2 two-shot",
+        "198.2-210.3: p1 close-up",
+        "211.8-214.8: two-shot",
+        "229.3-230.1: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd04-22",
+      "action": "modify",
+      "segment_id": "s32",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 93.4-106.3, 111.9-123.1: p1 medium shot singing",
+        "172.6-185.6: p1 close-up",
+        "187.6-195.0: p1/p2 two-shot",
+        "198.2-210.3: p1 close-up",
+        "211.8-214.8: two-shot",
+        "229.3-230.1: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd04-23",
+      "action": "modify",
+      "segment_id": "s33",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 93.4-106.3, 111.9-123.1: p1 medium shot singing",
+        "172.6-185.6: p1 close-up",
+        "187.6-195.0: p1/p2 two-shot",
+        "198.2-210.3: p1 close-up",
+        "211.8-214.8: two-shot",
+        "229.3-230.1: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd04-24",
+      "action": "modify",
+      "segment_id": "s34",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 93.4-106.3, 111.9-123.1: p1 medium shot singing",
+        "172.6-185.6: p1 close-up",
+        "187.6-195.0: p1/p2 two-shot",
+        "198.2-210.3: p1 close-up",
+        "211.8-214.8: two-shot",
+        "229.3-230.1: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd04-25",
+      "action": "modify",
+      "segment_id": "s35",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 93.4-106.3, 111.9-123.1: p1 medium shot singing",
+        "172.6-185.6: p1 close-up",
+        "187.6-195.0: p1/p2 two-shot",
+        "198.2-210.3: p1 close-up",
+        "211.8-214.8: two-shot",
+        "229.3-230.1: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd04-26",
+      "action": "modify",
+      "segment_id": "s36",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 93.4-106.3, 111.9-123.1: p1 medium shot singing",
+        "172.6-185.6: p1 close-up",
+        "187.6-195.0: p1/p2 two-shot",
+        "198.2-210.3: p1 close-up",
+        "211.8-214.8: two-shot",
+        "229.3-230.1: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd04-27",
+      "action": "modify",
+      "segment_id": "s37",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 93.4-106.3, 111.9-123.1: p1 medium shot singing",
+        "172.6-185.6: p1 close-up",
+        "187.6-195.0: p1/p2 two-shot",
+        "198.2-210.3: p1 close-up",
+        "211.8-214.8: two-shot",
+        "229.3-230.1: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd04-28",
+      "action": "modify",
+      "segment_id": "s38",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 93.4-106.3, 111.9-123.1: p1 medium shot singing",
+        "172.6-185.6: p1 close-up",
+        "187.6-195.0: p1/p2 two-shot",
+        "198.2-210.3: p1 close-up",
+        "211.8-214.8: two-shot",
+        "229.3-230.1: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd04-29",
+      "action": "modify",
+      "segment_id": "s39",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 93.4-106.3, 111.9-123.1: p1 medium shot singing",
+        "172.6-185.6: p1 close-up",
+        "187.6-195.0: p1/p2 two-shot",
+        "198.2-210.3: p1 close-up",
+        "211.8-214.8: two-shot",
+        "229.3-230.1: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd04-30",
+      "action": "modify",
+      "segment_id": "s40",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 93.4-106.3, 111.9-123.1: p1 medium shot singing",
+        "172.6-185.6: p1 close-up",
+        "187.6-195.0: p1/p2 two-shot",
+        "198.2-210.3: p1 close-up",
+        "211.8-214.8: two-shot",
+        "229.3-230.1: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd04-31",
+      "action": "modify",
+      "segment_id": "s41",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 93.4-106.3, 111.9-123.1: p1 medium shot singing",
+        "172.6-185.6: p1 close-up",
+        "187.6-195.0: p1/p2 two-shot",
+        "198.2-210.3: p1 close-up",
+        "211.8-214.8: two-shot",
+        "229.3-230.1: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd04-32",
+      "action": "modify",
+      "segment_id": "s47",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 93.4-106.3, 111.9-123.1: p1 medium shot singing",
+        "172.6-185.6: p1 close-up",
+        "187.6-195.0: p1/p2 two-shot",
+        "198.2-210.3: p1 close-up",
+        "211.8-214.8: two-shot",
+        "229.3-230.1: p1 medium shot"
+      ]
+    }
+  ]
+}

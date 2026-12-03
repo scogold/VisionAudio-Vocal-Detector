@@ -1,0 +1,19 @@
+{
+  "clip_id": "gd_03_shoreline1989",
+  "reviewer": "label-review-identity",
+  "round": 2,
+  "votes": {
+    "harmony-gd03-1": "agree",
+    "harmony-gd03-2": "agree",
+    "harmony-gd03-3": "agree",
+    "harmony-gd03-4": "agree",
+    "harmony-gd03-5": "agree",
+    "harmony-gd03-6": "agree",
+    "identity-gd03-3": "disagree"
+  },
+  "comments": {
+    "harmony-gd03-3": "Overlaps my identity-gd03-3 (p2 146.0-147.7, same person and label). Prefer this wider, audio-backed one. If both pass, merge them rather than keep a same-person overlap.",
+    "harmony-gd03-2": "Minor: p3 is actually on screen at 242.0-242.3 s (brief close-up), so on_screen could be 'partial'.",
+    "identity-gd03-3": "Withdrawn: duplicates harmony-gd03-3 (p2 at 144.5-147.7 s), which is wider and backed by audio. Prefer theirs."
+  }
+}

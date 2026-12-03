@@ -1,0 +1,62 @@
+{
+ "clip_id": "kglw_02_rockpalast2018",
+ "reviewer": "label-review-harmony",
+ "round": 1,
+ "accept": [
+  "s2",
+  "s5",
+  "s6",
+  "s7",
+  "s13",
+  "s14",
+  "s15",
+  "s16",
+  "s17",
+  "s18",
+  "s19",
+  "s20",
+  "s21",
+  "s22",
+  "s23",
+  "s24",
+  "s25",
+  "s26"
+ ],
+ "changes": [
+  {
+   "cid": "harmony-kglw02-1",
+   "action": "modify",
+   "segment_id": "s3",
+   "set": {
+    "role": "lead",
+    "confidence": 0.65,
+    "evidence": "audio+visual"
+   },
+   "reason": "p2 sings this passage himself (harmonica not in hand). p1 is not at his mic, so p2 is the lead.",
+   "evidence": [
+    "frames 27.5, 33.5 s (work/review/kglw_02_rockpalast2018/harmony/tile_26.5.jpg): p2 at mic, mouth at mic, hands free",
+    "frame 36.5 s: p1 away from mic, mouth closed"
+   ]
+  },
+  {
+   "cid": "harmony-kglw02-2",
+   "action": "add",
+   "segment": {
+    "start": 177.0,
+    "end": 185.3,
+    "person": "p2",
+    "label": "sing",
+    "role": "unknown",
+    "on_screen": "partial",
+    "confidence": 0.4,
+    "evidence": "visual",
+    "notes": ""
+   },
+   "reason": "Second singer: p2 stands at the front-left mic with his face on it while p1 is at the centre mic. At 179-180 s p1 has stepped away from his mic while vocals continue, so p2 is at least a co-singer here.",
+   "evidence": [
+    "crops 177.5, 178.3, 179.0, 179.7 s (crops_178.jpg)",
+    "frames 172.8, 173.8 s: p1 away from his mic"
+   ]
+  }
+ ]
+}

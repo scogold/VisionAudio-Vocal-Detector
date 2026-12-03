@@ -1,0 +1,23 @@
+{
+ "notes": "Rockpalast festival 2018, outdoor. Lead vocals mostly by long-haired man in black Metallica tee (p1). p2 plays harmonica into a vocal mic; Demucs routes harmonica partly into the vocal stem, so stretches where p2 is seen on harmonica (~49-65 s, ~186-192 s) are low confidence. Songs captioned 'Cellophane' (~139 s), 'Alter Me I' (~178 s), 'Altered Beast I' (~196 s).",
+ "performers": [
+  {"id": "p1", "desc": "long wavy light-brown hair, black Metallica t-shirt, black shorts, black electric guitar (yellow 12-string early)", "instrument": "guitar", "stage_position": "center", "is_vocalist": true},
+  {"id": "p2", "desc": "long dark hair, grey t-shirt, red wristband; harmonica and red keyboard, own mic", "instrument": "harmonica/keyboard", "stage_position": "left", "is_vocalist": true},
+  {"id": "p3", "desc": "curly dark hair, moustache, dark t-shirt, red/brown guitar, own mic", "instrument": "guitar", "stage_position": "right", "is_vocalist": true},
+  {"id": "p4", "desc": "short dark hair, black t-shirt, black/red guitar", "instrument": "guitar", "stage_position": "right", "is_vocalist": false},
+  {"id": "p5", "desc": "beard, short hair, black t-shirt with red graphic, red bass", "instrument": "bass", "stage_position": "right", "is_vocalist": false},
+  {"id": "p6", "desc": "drummer, curly hair, white ringer t-shirt", "instrument": "drums", "stage_position": "rear", "is_vocalist": false},
+  {"id": "p7", "desc": "second drummer, long hair, white t-shirt", "instrument": "drums", "stage_position": "rear", "is_vocalist": false}
+ ],
+ "rules": [
+  {"start": 0, "end": 2, "assign": [{"person": "unknown", "label": "sing", "role": "unknown", "on_screen": "unknown", "confidence": 0.3, "evidence": "audio", "notes": "tail of previous song, blurry frames"}]},
+  {"start": 10, "end": 26, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.7, "evidence": "audio+visual", "notes": "p1 framed singing at 13-17 s"}]},
+  {"start": 26, "end": 40.5, "assign": [{"person": "p2", "label": "sing", "role": "unknown", "on_screen": "partial", "confidence": 0.45, "evidence": "audio+visual", "notes": "p2 leaning into mic with mouth open at 28 and 34 s; p1 also at a mic; attribution uncertain"}]},
+  {"start": 48, "end": 70.5, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.4, "evidence": "audio+visual", "notes": "p2 seen playing harmonica at 49 and 64 s; vocal stem may contain harmonica"}]},
+  {"start": 70.5, "end": 120, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.8, "evidence": "audio+visual", "notes": "p1 close-ups singing 73-86 s, 118 s"}]},
+  {"start": 170, "end": 186, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.55, "evidence": "audio", "notes": "mostly wide shots; p1 assumed from his role elsewhere in clip"}]},
+  {"start": 186, "end": 192.3, "assign": [{"person": "unknown", "label": "sing", "role": "unknown", "on_screen": "unknown", "confidence": 0.3, "evidence": "audio+visual", "notes": "p2 seen on harmonica at 190 s; may be harmonica not voice"}]},
+  {"start": 192.3, "end": 285, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.75, "evidence": "audio+visual", "notes": "p1 framed singing at 214, 241-245, 262 s"}]}
+ ],
+ "default": {"person": "unknown", "label": "sing", "role": "unknown", "on_screen": "unknown", "confidence": 0.3, "evidence": "audio", "notes": "brief vocal-stem activity, not attributed"}
+}

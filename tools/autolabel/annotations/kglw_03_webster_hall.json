@@ -1,0 +1,20 @@
+{
+ "notes": "Webster Hall club show; very dark, smoky, monochrome lighting, faces rarely readable, so most attribution relies on who stands at the centre mic and is low confidence. 228-250 s: vocal-stem activity while p2 holds a harmonica-like object to his mouth; possibly harmonica. 280-300 s: p3 clearly framed singing a quieter song.",
+ "performers": [
+  {"id": "p1", "desc": "long wavy light-brown hair, dark t-shirt, light-coloured electric guitar, centre mic", "instrument": "guitar", "stage_position": "center", "is_vocalist": true},
+  {"id": "p2", "desc": "long dark hair, dark clothes; sings into handheld mic and plays harmonica, no guitar", "instrument": "harmonica", "stage_position": "left", "is_vocalist": true},
+  {"id": "p3", "desc": "short dark hair, light grey t-shirt, red electric guitar, own mic", "instrument": "guitar", "stage_position": "right", "is_vocalist": true},
+  {"id": "p4", "desc": "drummer, long hair, red t-shirt with white ringer trim", "instrument": "drums", "stage_position": "rear", "is_vocalist": false},
+  {"id": "p5", "desc": "second drummer, curly dark hair, dark t-shirt", "instrument": "drums", "stage_position": "rear", "is_vocalist": false},
+  {"id": "p6", "desc": "curly-haired guitarist/bassist at stage right, dark t-shirt (only seen in silhouette)", "instrument": "guitar/bass", "stage_position": "right", "is_vocalist": false}
+ ],
+ "rules": [
+  {"start": 0, "end": 72, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.45, "evidence": "audio+visual", "notes": "dark footage; p1 at centre mic ~43-49 s"}]},
+  {"start": 78, "end": 95, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.45, "evidence": "audio+visual", "notes": "p1 silhouette at mic 85-91 s"}]},
+  {"start": 95, "end": 122, "assign": [{"person": "p2", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.45, "evidence": "audio+visual", "notes": "p2 standing with handheld mic at 103 and 121 s"}]},
+  {"start": 186, "end": 227, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.45, "evidence": "audio+visual", "notes": "quiet section, repeated ~4 s phrases; p1 silhouette at mic 193-205 s"}]},
+  {"start": 227, "end": 257, "assign": [{"person": "unknown", "label": "sing", "role": "unknown", "on_screen": "unknown", "confidence": 0.25, "evidence": "audio+visual", "notes": "p2 seen with harmonica-like object at mouth 241-250 s; may be harmonica not voice"}]},
+  {"start": 279, "end": 300.05, "assign": [{"person": "p3", "label": "sing", "role": "lead", "on_screen": "true", "confidence": 0.7, "evidence": "audio+visual", "notes": "p3 framed singing at mic 289-299 s"}]}
+ ],
+ "default": {"person": "unknown", "label": "sing", "role": "unknown", "on_screen": "unknown", "confidence": 0.25, "evidence": "audio", "notes": "brief vocal-stem activity, not attributed"}
+}

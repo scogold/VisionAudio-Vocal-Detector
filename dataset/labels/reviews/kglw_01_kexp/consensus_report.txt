@@ -1,0 +1,19 @@
+clip kglw_01_kexp: reviewers r1=['label-review-harmony', 'label-review-identity', 'label-review-timing'] r2=['label-review-harmony', 'label-review-identity', 'label-review-timing']
+WITHDRAWN by author: identity-kglw01-2
+  harmony-kglw01-1 modify            votes=3 PASS  (Ice V trades verse lines between singers. This line is sung by p4 (blond, black tee with green print, offset guitar), not p3. p4 has his own mic.)
+  harmony-kglw01-2 modify            votes=3 PASS  (p3 confirmed singing this line alone (traded verse), so the role is lead.)
+  harmony-kglw01-3 modify            votes=3 PASS  (This traded line is sung by p2 (red shirt, sax), not p3.)
+  harmony-kglw01-4 modify_performer  votes=3 PASS  (p4 sings a verse line (s7).)
+  harmony-kglw01-5 delete            votes=3 PASS  (No voice: the vocal stem has no harmonic structure at 163.5 s, and the only person on screen is the drummer, mouth closed.)
+  harmony-kglw01-6 delete            votes=3 PASS  (No voice: 167.2-167.9 s is broadband noise with no harmonic lines, and p1 is looking down at his guitar, away from the mic.)
+  identity-kglw01-1 modify            votes=1 fail  (Wrong person: p3 is not in frame. The camera shows p2 singing at his mic, then cuts to the drummer.)
+  identity-kglw01-2 modify            votes=0 fail  (p3 is never on screen 47.8-50.7 s, so the p3 attribution has no support. Shots show the bassist, then p4 playing and only reaching his mic at ~50 s. Better unknown than a confident wrong id.)
+  identity-kglw01-3 add               votes=3 PASS  (p2 is shown in close-up singing at his mic during the last part of s6, so a second singer is present (or the line passed to p2).)
+  identity-kglw01-4 modify            votes=3 PASS  (p1 is only in frame until ~41.5 s; then the drummer (42.0-42.7) and p2 close-ups (43.5-45.3).)
+  identity-kglw01-5 delete            votes=3 PASS  (Wrong person: at 77.8-78.2 the camera is already on p2 singing at his mic. The 0.4 s fragment belongs to p2's verse (s12), which should start at 77.8.)
+  identity-kglw01-6 modify            votes=3 PASS  (Take in the 77.8-78.2 fragment (s11), which is p2 starting his verse, not p1.)
+  identity-kglw01-7 modify            votes=3 PASS  (The segment includes shots without p1 (guitar close-up of p4 / p3 shot), so p1 is not on screen for the whole segment.)
+  identity-kglw01-8 modify            votes=3 PASS  (The segment includes shots without p1 (guitar close-up of p4 / p3 shot), so p1 is not on screen for the whole segment.)
+  timing-kglw01-1 delete            votes=3 PASS  (not singing: 0.3 s broadband noise burst in the instrumental section, no harmonic structure)
+  timing-kglw01-2 delete            votes=3 PASS  (not singing: broadband noise in the instrumental jam (guitar noise or bleed), no voiced pitch)
+result: accepted=5, corrected=8, rejected=3

@@ -1,0 +1,1098 @@
+{
+ "schema_version": "1.0",
+ "clip_id": "beatles_03_tokyo1966",
+ "video": {
+  "file": "videos/beatles_03_tokyo1966.mp4",
+  "duration_s": 300.07,
+  "fps": 29.97,
+  "width": 938,
+  "height": 720
+ },
+ "generator": {
+  "kind": "ai",
+  "name": "autolabel-v1",
+  "models": [
+   "htdemucs (demucs 4, vocal stem separation, CUDA)",
+   "PySceneDetect ContentDetector (shots)",
+   "two-harmonic-series poly detector (adapted from review harmony_poly2.py)",
+   "autocorrelation voicing check",
+   "claude-opus-5-5 (visual attribution from 3 s frame contact sheets + dense frames at hand-offs)"
+  ],
+  "created_at": "2026-12-03T19:42:13Z",
+  "params": {
+   "vad": "RMS energy on Demucs vocal stem with hysteresis",
+   "ref_percentile": 99.5,
+   "on_db_below_ref": 20.0,
+   "off_db_below_ref": 27.0,
+   "abs_floor_dbfs": -48.0,
+   "median_smooth_s": 0.3,
+   "merge_gap_s": 0.5,
+   "min_seg_s": 0.3,
+   "min_band_ratio": 0.5,
+   "ref_db": -15.3,
+   "voicing_gate": {
+    "min_voiced": 0.35,
+    "max_flat": 0.95,
+    "flat_rule_only_below_voiced": 0.6
+   },
+   "harmony": {
+    "H_thr": 0.3,
+    "window_s": 1.0,
+    "auto_unknown_conf": 0.35
+   },
+   "on_screen": {
+    "rule": "share framed >=0.9 true, <=0.1 false, else partial",
+    "snap_to_shot_s": 1.5
+   },
+   "shot_detector": {
+    "threshold": 27.0,
+    "min_scene_len_frames": 8
+   },
+   "frame_sample_every_s": 3.0,
+   "weak_audio_db": -17.0,
+   "weak_audio_conf_factor": 0.85,
+   "stage_position": "audience view",
+   "dropped_by_voicing_gate_s": 1.6,
+   "attribution_notes": "Tokyo 1966 TV film; all three front men wear identical grey pinstripe suits with red shirts, so they are told apart by instrument and hair. Song 1 (0-30 s) p1 lead, p2 seen singing at his own mic ~10-14 s (harmony on two-voice lines). Song 2 (60-90 s): p1 lead at 60-73 s with p3 singing beside him; 73-90 s p2 lead with p1 and p3 at the other mic. Song 3 (104-120 s): p3 at the shared mic with mouth open, p1 beside him. 117-132 s crowd shots, crowd noise gated out. 133-210 s: p1 and p2 share one mic, both visibly singing in close-up 163-173 and 235-242 s. 244-257 s p3 close-ups not at mic. 285-295 s p3 sings at his mic (new song). Two-voice detector is high (0.4-0.6) through 135-268 s, consistent with p1+p2 duet singing.",
+   "scripts": "tools/autolabel/{prep,segment,analyze,build2}.py"
+  }
+ },
+ "performers": [
+  {
+   "id": "p1",
+   "desc": "dark mop-top, grey pinstripe suit, red shirt, left-handed violin-shaped bass",
+   "instrument": "bass",
+   "stage_position": "left",
+   "is_vocalist": true
+  },
+  {
+   "id": "p2",
+   "desc": "lighter brown mop-top with sideburns, grey pinstripe suit, red shirt, sunburst hollow-body guitar, own mic",
+   "instrument": "guitar",
+   "stage_position": "right",
+   "is_vocalist": true
+  },
+  {
+   "id": "p3",
+   "desc": "thick dark mop-top with fringe, grey pinstripe suit, red shirt, sunburst hollow-body guitar",
+   "instrument": "guitar",
+   "stage_position": "center",
+   "is_vocalist": true
+  },
+  {
+   "id": "p4",
+   "desc": "drummer, dark mop-top, grey pinstripe suit, red shirt",
+   "instrument": "drums",
+   "stage_position": "rear",
+   "is_vocalist": false
+  }
+ ],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 0.7
+  },
+  {
+   "start": 0.7,
+   "end": 7.9
+  },
+  {
+   "start": 7.9,
+   "end": 15.5
+  },
+  {
+   "start": 15.5,
+   "end": 31.1
+  },
+  {
+   "start": 31.1,
+   "end": 45.5
+  },
+  {
+   "start": 45.5,
+   "end": 46.8
+  },
+  {
+   "start": 46.8,
+   "end": 52.2
+  },
+  {
+   "start": 52.2,
+   "end": 56.6
+  },
+  {
+   "start": 56.6,
+   "end": 72.6
+  },
+  {
+   "start": 72.6,
+   "end": 77.3
+  },
+  {
+   "start": 77.3,
+   "end": 82.6
+  },
+  {
+   "start": 82.6,
+   "end": 90.0
+  },
+  {
+   "start": 90.0,
+   "end": 105.1
+  },
+  {
+   "start": 105.1,
+   "end": 122.3
+  },
+  {
+   "start": 122.3,
+   "end": 123.2
+  },
+  {
+   "start": 123.2,
+   "end": 132.4
+  },
+  {
+   "start": 132.4,
+   "end": 147.3
+  },
+  {
+   "start": 147.3,
+   "end": 161.9
+  },
+  {
+   "start": 161.9,
+   "end": 173.0
+  },
+  {
+   "start": 173.0,
+   "end": 210.0
+  },
+  {
+   "start": 210.0,
+   "end": 217.6
+  },
+  {
+   "start": 217.6,
+   "end": 223.2
+  },
+  {
+   "start": 223.2,
+   "end": 234.9
+  },
+  {
+   "start": 234.9,
+   "end": 243.3
+  },
+  {
+   "start": 243.3,
+   "end": 257.1
+  },
+  {
+   "start": 257.1,
+   "end": 272.6
+  },
+  {
+   "start": 272.6,
+   "end": 283.0
+  },
+  {
+   "start": 283.0,
+   "end": 285.7
+  },
+  {
+   "start": 285.7,
+   "end": 287.9
+  },
+  {
+   "start": 287.9,
+   "end": 300.07
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "start": 0.4,
+   "end": 2.6,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.51,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 singing close-up 0-8 s; H=0.46"
+  },
+  {
+   "id": "s2",
+   "start": 0.4,
+   "end": 2.0,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "false",
+   "confidence": 0.34,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p2 at his own mic singing ~10-14 s; restricted to two-voice detector stretches; H=0.39"
+  },
+  {
+   "id": "s3",
+   "start": 4.3,
+   "end": 5.6,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 singing close-up 0-8 s; H=0.31"
+  },
+  {
+   "id": "s4",
+   "start": 8.1,
+   "end": 9.8,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "false",
+   "confidence": 0.54,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 singing close-up 0-8 s; H=0.15"
+  },
+  {
+   "id": "s5",
+   "start": 11.8,
+   "end": 21.6,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "partial",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 singing close-up 0-8 s; H=0.27"
+  },
+  {
+   "id": "s6",
+   "start": 13.0,
+   "end": 16.0,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.45,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p2 at his own mic singing ~10-14 s; restricted to two-voice detector stretches; H=0.33"
+  },
+  {
+   "id": "s7",
+   "start": 19.0,
+   "end": 21.0,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.45,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p2 at his own mic singing ~10-14 s; restricted to two-voice detector stretches; H=0.34"
+  },
+  {
+   "id": "s8",
+   "start": 22.7,
+   "end": 25.6,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 singing close-up 0-8 s; H=0.16"
+  },
+  {
+   "id": "s9",
+   "start": 26.3,
+   "end": 29.3,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 singing close-up 0-8 s; H=0.51"
+  },
+  {
+   "id": "s10",
+   "start": 26.3,
+   "end": 29.0,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.45,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p2 at his own mic singing ~10-14 s; restricted to two-voice detector stretches; H=0.55"
+  },
+  {
+   "id": "s11",
+   "start": 60.6,
+   "end": 62.1,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.7,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 framed singing 61-72 s; H=0.41"
+  },
+  {
+   "id": "s12",
+   "start": 64.3,
+   "end": 66.5,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.7,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 framed singing 61-72 s; H=0.08"
+  },
+  {
+   "id": "s13",
+   "start": 68.1,
+   "end": 69.6,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.7,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 framed singing 61-72 s; H=0.14"
+  },
+  {
+   "id": "s14",
+   "start": 71.7,
+   "end": 77.0,
+   "person": "p1",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.51,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 at the other mic, mouth open 73-74 s; H=0.30"
+  },
+  {
+   "id": "s15",
+   "start": 72.0,
+   "end": 77.0,
+   "person": "p3",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.46,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p3 at p1's mic, mouth open 79-81 s; H=0.30"
+  },
+  {
+   "id": "s16",
+   "start": 73,
+   "end": 78.1,
+   "person": "p2",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p2 at his own mic singing 75, 85-89 s; H=0.37"
+  },
+  {
+   "id": "s17",
+   "start": 79.2,
+   "end": 81.0,
+   "person": "p1",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.45,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 at the other mic, mouth open 73-74 s; H=0.39"
+  },
+  {
+   "id": "s18",
+   "start": 79.2,
+   "end": 81.4,
+   "person": "p2",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p2 at his own mic singing 75, 85-89 s; H=0.32"
+  },
+  {
+   "id": "s19",
+   "start": 79.2,
+   "end": 81.0,
+   "person": "p3",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.45,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p3 at p1's mic, mouth open 79-81 s; H=0.39"
+  },
+  {
+   "id": "s20",
+   "start": 82.4,
+   "end": 85.2,
+   "person": "p2",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p2 at his own mic singing 75, 85-89 s; H=0.23"
+  },
+  {
+   "id": "s21",
+   "start": 86.2,
+   "end": 87.1,
+   "person": "p2",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p2 at his own mic singing 75, 85-89 s; H=0.50"
+  },
+  {
+   "id": "s22",
+   "start": 88.0,
+   "end": 89.1,
+   "person": "p2",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p2 at his own mic singing 75, 85-89 s; H=0.41"
+  },
+  {
+   "id": "s23",
+   "start": 105.8,
+   "end": 107.0,
+   "person": "p3",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.5,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p3 at the shared mic with mouth open 106-111 s; H=0.05"
+  },
+  {
+   "id": "s24",
+   "start": 109.5,
+   "end": 111.3,
+   "person": "p3",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.5,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p3 at the shared mic with mouth open 106-111 s; H=0.26"
+  },
+  {
+   "id": "s25",
+   "start": 113.3,
+   "end": 114.8,
+   "person": "p3",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.5,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p3 at the shared mic with mouth open 106-111 s; H=0.37"
+  },
+  {
+   "id": "s26",
+   "start": 135.1,
+   "end": 138.8,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; both mouths open in close-up 163-173 s; H=0.47"
+  },
+  {
+   "id": "s27",
+   "start": 135.1,
+   "end": 138.8,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.55,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.47"
+  },
+  {
+   "id": "s28",
+   "start": 139.4,
+   "end": 145.5,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.51,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; both mouths open in close-up 163-173 s; H=0.41"
+  },
+  {
+   "id": "s29",
+   "start": 139.4,
+   "end": 142.0,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.47,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.64"
+  },
+  {
+   "id": "s30",
+   "start": 146.3,
+   "end": 150.4,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "partial",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; both mouths open in close-up 163-173 s; H=0.41"
+  },
+  {
+   "id": "s31",
+   "start": 149.0,
+   "end": 150.4,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "false",
+   "confidence": 0.5,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.75"
+  },
+  {
+   "id": "s32",
+   "start": 151.5,
+   "end": 154.4,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "false",
+   "confidence": 0.54,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; both mouths open in close-up 163-173 s; H=0.53"
+  },
+  {
+   "id": "s33",
+   "start": 151.5,
+   "end": 154.0,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "false",
+   "confidence": 0.5,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.52"
+  },
+  {
+   "id": "s34",
+   "start": 156.0,
+   "end": 158.5,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "false",
+   "confidence": 0.54,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; both mouths open in close-up 163-173 s; H=0.48"
+  },
+  {
+   "id": "s35",
+   "start": 156.0,
+   "end": 158.5,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "false",
+   "confidence": 0.5,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.48"
+  },
+  {
+   "id": "s36",
+   "start": 159.1,
+   "end": 172.6,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "partial",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; both mouths open in close-up 163-173 s; H=0.49"
+  },
+  {
+   "id": "s37",
+   "start": 159.1,
+   "end": 172.6,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "partial",
+   "confidence": 0.55,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.49"
+  },
+  {
+   "id": "s38",
+   "start": 174.8,
+   "end": 177.6,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; both mouths open in close-up 163-173 s; H=0.57"
+  },
+  {
+   "id": "s39",
+   "start": 175.0,
+   "end": 177.6,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.55,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.60"
+  },
+  {
+   "id": "s40",
+   "start": 178.7,
+   "end": 182.2,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; both mouths open in close-up 163-173 s; H=0.43"
+  },
+  {
+   "id": "s41",
+   "start": 178.7,
+   "end": 182.2,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.55,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.43"
+  },
+  {
+   "id": "s42",
+   "start": 183.0,
+   "end": 187.6,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; both mouths open in close-up 163-173 s; H=0.52"
+  },
+  {
+   "id": "s43",
+   "start": 183.0,
+   "end": 187.6,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.55,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.52"
+  },
+  {
+   "id": "s44",
+   "start": 188.8,
+   "end": 200.8,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; both mouths open in close-up 163-173 s; H=0.33"
+  },
+  {
+   "id": "s45",
+   "start": 188.8,
+   "end": 192.0,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.55,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.39"
+  },
+  {
+   "id": "s46",
+   "start": 198.0,
+   "end": 200.8,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.55,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.34"
+  },
+  {
+   "id": "s47",
+   "start": 201.7,
+   "end": 204.4,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.51,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; both mouths open in close-up 163-173 s; H=0.39"
+  },
+  {
+   "id": "s48",
+   "start": 201.7,
+   "end": 204.4,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.47,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.39"
+  },
+  {
+   "id": "s49",
+   "start": 205.2,
+   "end": 207.9,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; both mouths open in close-up 163-173 s; H=0.52"
+  },
+  {
+   "id": "s50",
+   "start": 205.2,
+   "end": 207.9,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.55,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.52"
+  },
+  {
+   "id": "s51",
+   "start": 216.6,
+   "end": 221.9,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "false",
+   "confidence": 0.5,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 at the shared mic singing 235-242 s; cutaways to p3/p4 elsewhere; H=0.26"
+  },
+  {
+   "id": "s52",
+   "start": 222.6,
+   "end": 234.2,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.55,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 at the shared mic singing 235-242 s; cutaways to p3/p4 elsewhere; H=0.40"
+  },
+  {
+   "id": "s53",
+   "start": 223.0,
+   "end": 234.2,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.5,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.41"
+  },
+  {
+   "id": "s54",
+   "start": 235.1,
+   "end": 242.4,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.55,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 at the shared mic singing 235-242 s; cutaways to p3/p4 elsewhere; H=0.51"
+  },
+  {
+   "id": "s55",
+   "start": 235.1,
+   "end": 242.4,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.5,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.51"
+  },
+  {
+   "id": "s56",
+   "start": 243.5,
+   "end": 246.6,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "false",
+   "confidence": 0.5,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 at the shared mic singing 235-242 s; cutaways to p3/p4 elsewhere; H=0.34"
+  },
+  {
+   "id": "s57",
+   "start": 243.5,
+   "end": 246.6,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "false",
+   "confidence": 0.45,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.34"
+  },
+  {
+   "id": "s58",
+   "start": 247.2,
+   "end": 250.4,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "false",
+   "confidence": 0.5,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 at the shared mic singing 235-242 s; cutaways to p3/p4 elsewhere; H=0.41"
+  },
+  {
+   "id": "s59",
+   "start": 247.2,
+   "end": 250.4,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "false",
+   "confidence": 0.45,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.41"
+  },
+  {
+   "id": "s60",
+   "start": 251.2,
+   "end": 256.7,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "false",
+   "confidence": 0.5,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 at the shared mic singing 235-242 s; cutaways to p3/p4 elsewhere; H=0.47"
+  },
+  {
+   "id": "s61",
+   "start": 251.2,
+   "end": 256.7,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "false",
+   "confidence": 0.45,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.47"
+  },
+  {
+   "id": "s62",
+   "start": 257.6,
+   "end": 261.3,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.47,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 at the shared mic singing 235-242 s; cutaways to p3/p4 elsewhere; H=0.35"
+  },
+  {
+   "id": "s63",
+   "start": 257.6,
+   "end": 261.3,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.42,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.35"
+  },
+  {
+   "id": "s64",
+   "start": 262.4,
+   "end": 264.7,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.47,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 at the shared mic singing 235-242 s; cutaways to p3/p4 elsewhere; H=0.40"
+  },
+  {
+   "id": "s65",
+   "start": 262.4,
+   "end": 264.7,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.42,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.40"
+  },
+  {
+   "id": "s66",
+   "start": 265.6,
+   "end": 268.6,
+   "person": "p1",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.55,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 at the shared mic singing 235-242 s; cutaways to p3/p4 elsewhere; H=0.41"
+  },
+  {
+   "id": "s67",
+   "start": 265.6,
+   "end": 268.0,
+   "person": "p2",
+   "label": "sing",
+   "role": "harmony",
+   "on_screen": "true",
+   "confidence": 0.5,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p1 and p2 sharing one mic; two-voice detector; H=0.41"
+  },
+  {
+   "id": "s68",
+   "start": 285.8,
+   "end": 294.8,
+   "person": "p3",
+   "label": "sing",
+   "role": "lead",
+   "on_screen": "true",
+   "confidence": 0.6,
+   "evidence": "audio+visual",
+   "review": "unreviewed",
+   "notes": "p3 framed singing at his mic 286-290 s; H=0.14"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "clip_id": "gd_03_shoreline1989",
+ "reviewer": "label-review-harmony",
+ "round": 2,
+ "votes": {
+  "identity-gd03-1": "agree",
+  "identity-gd03-2": "agree",
+  "identity-gd03-3": "disagree",
+  "identity-gd03-4": "agree",
+  "identity-gd03-5": "agree",
+  "identity-gd03-6": "agree",
+  "identity-gd03-7": "agree",
+  "identity-gd03-8": "agree",
+  "identity-gd03-9": "agree",
+  "identity-gd03-10": "agree",
+  "identity-gd03-11": "agree",
+  "identity-gd03-12": "agree",
+  "identity-gd03-13": "agree",
+  "identity-gd03-14": "agree",
+  "identity-gd03-15": "agree",
+  "identity-gd03-16": "agree",
+  "identity-gd03-17": "agree",
+  "identity-gd03-18": "agree",
+  "identity-gd03-19": "agree",
+  "identity-gd03-20": "agree",
+  "identity-gd03-21": "agree",
+  "identity-gd03-22": "agree",
+  "identity-gd03-23": "agree",
+  "identity-gd03-24": "agree",
+  "identity-gd03-25": "agree",
+  "identity-gd03-26": "agree",
+  "identity-gd03-27": "agree",
+  "identity-gd03-28": "agree"
+ },
+ "comments": {
+  "identity-gd03-3": "Same voice and span as harmony-gd03-3 (p2 harmony 144.5-147.7). If both pass, p2 gets two overlapping sing segments. The two-voice signal starts at 144.5 s (share 0.47), so prefer harmony-gd03-3."
+ }
+}

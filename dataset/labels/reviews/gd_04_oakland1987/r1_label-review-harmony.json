@@ -1,0 +1,169 @@
+{
+ "clip_id": "gd_04_oakland1987",
+ "reviewer": "label-review-harmony",
+ "round": 1,
+ "accept": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7",
+  "s8",
+  "s9",
+  "s11",
+  "s13",
+  "s15",
+  "s16",
+  "s17",
+  "s18",
+  "s19",
+  "s20",
+  "s21",
+  "s22",
+  "s23",
+  "s32",
+  "s33",
+  "s34",
+  "s35",
+  "s36",
+  "s37",
+  "s38",
+  "s39",
+  "s40",
+  "s41",
+  "s42",
+  "s43",
+  "s45",
+  "s47",
+  "s48"
+ ],
+ "changes": [
+  {
+   "cid": "harmony-gd04-1",
+   "action": "modify",
+   "segment_id": "s10",
+   "set": {
+    "confidence": 0.6,
+    "evidence": "audio+visual"
+   },
+   "reason": "Audio confirms a second voice (2-voice share 0.40, versus 0.0-0.2 in p1's solo verses).",
+   "evidence": [
+    "two-voice detector on s9/s10"
+   ]
+  },
+  {
+   "cid": "harmony-gd04-2",
+   "action": "modify",
+   "segment_id": "s12",
+   "set": {
+    "confidence": 0.6,
+    "evidence": "audio+visual"
+   },
+   "reason": "Audio confirms a second voice (2-voice share 0.59).",
+   "evidence": [
+    "two-voice detector on s11/s12"
+   ]
+  },
+  {
+   "cid": "harmony-gd04-3",
+   "action": "modify",
+   "segment_id": "s14",
+   "set": {
+    "confidence": 0.6,
+    "evidence": "audio+visual"
+   },
+   "reason": "Audio confirms a second voice (2-voice share 0.41).",
+   "evidence": [
+    "two-voice detector on s13/s14"
+   ]
+  },
+  {
+   "cid": "harmony-gd04-4",
+   "action": "add",
+   "segment": {
+    "start": 125.0,
+    "end": 128.3,
+    "person": "p2",
+    "label": "sing",
+    "role": "harmony",
+    "on_screen": "true",
+    "confidence": 0.6,
+    "evidence": "audio+visual",
+    "notes": ""
+   },
+   "reason": "Chorus: p2 is framed at his mic with mouth open, singing. The stem has 2+ voices (2-voice share 0.56 on s24). Only p1 (assumed) and p3 (from 128.0) are labeled here.",
+   "evidence": [
+    "frame 126 s (work/review/gd_04_oakland1987/harmony/tile_126.jpg): p2 singing at mic"
+   ]
+  },
+  {
+   "cid": "harmony-gd04-5",
+   "action": "add",
+   "segment": {
+    "start": 211.6,
+    "end": 215.0,
+    "person": "p2",
+    "label": "sing",
+    "role": "harmony",
+    "on_screen": "true",
+    "confidence": 0.55,
+    "evidence": "audio+visual",
+    "notes": ""
+   },
+   "reason": "Missed harmony: strong two-voice signal (2-voice share 0.61; 3 s windows 0.44-0.63), and p2 is at his mic with mouth open next to p1.",
+   "evidence": [
+    "frames 212.5, 215 s (tile_126.jpg): p1 and p2 both at mics, p2 mouth open"
+   ]
+  },
+  {
+   "cid": "harmony-gd04-6",
+   "action": "add",
+   "segment": {
+    "start": 216.0,
+    "end": 219.0,
+    "person": "p2",
+    "label": "sing",
+    "role": "harmony",
+    "on_screen": "true",
+    "confidence": 0.5,
+    "evidence": "audio+visual",
+    "notes": ""
+   },
+   "reason": "Two-voice signal continues (2-voice share 0.61). p2 is at his mic singing at 217.5 s.",
+   "evidence": [
+    "frame 217.5 s: p2 at mic, mouth open"
+   ]
+  },
+  {
+   "cid": "harmony-gd04-7",
+   "action": "modify",
+   "segment_id": "s44",
+   "set": {
+    "confidence": 0.55,
+    "evidence": "audio+visual"
+   },
+   "reason": "Audio supports the visual: this is the strongest two-voice stretch in the clip (2-voice share 0.71; 219-222 s window 0.80). p3 is at his mic with lips parted.",
+   "evidence": [
+    "frames 221, 223.5 s: p3 close-up at mic"
+   ]
+  },
+  {
+   "cid": "harmony-gd04-8",
+   "action": "modify",
+   "segment_id": "s51",
+   "set": {
+    "person": "p1",
+    "role": "lead",
+    "on_screen": "true",
+    "confidence": 0.65,
+    "evidence": "audio+visual"
+   },
+   "reason": "Attributable: p1 is framed at his mic, mouth open, singing through 293-298 s.",
+   "evidence": [
+    "frames 293, 294.5, 296, 297.5, 298.2 s (tile_281.5.jpg): p1 singing at mic"
+   ]
+  }
+ ]
+}

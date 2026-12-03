@@ -1,0 +1,19 @@
+{
+ "clip_id": "kglw_02_rockpalast2018",
+ "reviewer": "label-review-timing",
+ "round": 2,
+ "votes": {
+  "identity-kglw02-1": "agree",
+  "identity-kglw02-2": "disagree",
+  "identity-kglw02-3": "agree",
+  "identity-kglw02-4": "agree",
+  "identity-kglw02-5": "agree",
+  "identity-kglw02-6": "agree",
+  "harmony-kglw02-1": "agree",
+  "harmony-kglw02-2": "disagree"
+ },
+ "comments": {
+  "identity-kglw02-2": "In my audio, 49-70 s is p2's harmonica: she holds a harmonica to the mic at 49.5 and 65.0 s, and the stem shows chordal, reed-like stacked tones. Frames 50.5-52.8 show p3 near his mic, but that alone doesn't establish a separate voice. Moderate confidence: some scooped glides at 50-54 s could be voice or harmonica bends.",
+  "harmony-kglw02-2": "p2 is the harmonica player and plays harmonica into this mic at 186-190 s. Spectral peaks in 177-185 s are chordal (178.0 s: 296/404/441/522/549 Hz; 182.0 s: 242/458/479/533 Hz), which fits harmonica alongside p1's vocal better than a second sung voice. On a wide shot, p2 at his mic does not show singing."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "notes": "Austin City Limits TV, seated acoustic set, good lighting. p1 is the only singer seen at a mic in this clip. 72-191 s instrumental. 256-260 s and 276-293 s vocal-stem activity is crowd cheering at song ends (crowd shots, p1 smiling, not singing) and is dropped. 293-300 s short words from p1 at the mic after the song (speech, low confidence). Two-voice detector fires at 60-64 s during a wide shot; second voice left as unknown.",
+ "performers": [
+  {"id": "p1", "desc": "long light-brown hair, light-blue denim jacket over dark t-shirt, acoustic guitar, seated at mic", "instrument": "guitar", "stage_position": "left", "is_vocalist": true},
+  {"id": "p2", "desc": "curly dark hair, light short-sleeve shirt, jeans, banjo, seated", "instrument": "banjo", "stage_position": "center", "is_vocalist": false},
+  {"id": "p3", "desc": "dark hair, maroon/brown short-sleeve shirt, fiddle, seated", "instrument": "fiddle", "stage_position": "right", "is_vocalist": false},
+  {"id": "p4", "desc": "beard, cap, blue 'Texas' t-shirt, mandolin", "instrument": "mandolin", "stage_position": "left", "is_vocalist": false},
+  {"id": "p5", "desc": "dark sunglasses, beard, paisley shirt, upright bass", "instrument": "bass", "stage_position": "left", "is_vocalist": false}
+ ],
+ "view": ["0-8:p1,p2,p3", "8-16.6:p1", "16.6-22.4:p3", "22.4-28:p1", "28-36.1:p1,p2,p3", "36.1-49.8:p1", "49.8-56.1:p1,p4,p5", "56.1-59.6:p1", "59.6-62.2:p1,p2,p3,p4,p5", "62.2-72:p1,p5", "72-75:p3", "75-110.9:p1", "185.1-194:-", "194-205.2:p1", "205.2-208.7:p1,p2", "208.7-220:p1", "220-225:p1,p2,p3", "225-226.9:p1,p2,p3,p4,p5", "226.9-231.6:p1", "231.6-238.1:p1,p2,p3", "238.1-251.5:p1", "251.5-259.4:-", "259.4-289:p1", "289-293.6:p1,p2,p3,p4,p5", "293.6-297:-", "297-300.01:p1"],
+ "rules": [
+  {"start": 0, "end": 75, "assign": [{"person": "p1", "label": "sing", "role": "lead", "confidence": 0.85, "evidence": "audio+visual", "notes": "p1 framed singing at mic"}]},
+  {"start": 190, "end": 273, "assign": [{"person": "p1", "label": "sing", "role": "lead", "confidence": 0.85, "evidence": "audio+visual", "notes": "p1 framed singing at mic"}]},
+  {"start": 256, "end": 261, "drop": true},
+  {"start": 276, "end": 293.4, "drop": true},
+  {"start": 293.4, "end": 300.01, "keep": true, "no_auto_harmony": true, "assign": [{"person": "p1", "label": "speech", "confidence": 0.4, "evidence": "audio+visual", "notes": "after the song, accompaniment silent; crowd shots then p1 at mic; may include crowd noise"}]}
+ ]
+}

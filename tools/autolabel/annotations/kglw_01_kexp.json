@@ -1,0 +1,21 @@
+{
+ "notes": "KEXP studio session. Opens with radio host intro (speech), song 'Ice V' with lead vocal mostly by curly-haired man in grey fleece; red-shirt man takes a verse ~79-95 s. Stage positions in the studio are not clearly established from the frames, so most are unknown.",
+ "performers": [
+  {"id": "p1", "desc": "curly brown hair, light grey fleece pullover, teal/white electric guitar, own mic", "instrument": "guitar", "stage_position": "center", "is_vocalist": true},
+  {"id": "p2", "desc": "dark shoulder-length hair, moustache, red shirt; sings at mic, also plays alto sax and keyboard", "instrument": "saxophone/keyboard", "stage_position": "unknown", "is_vocalist": true},
+  {"id": "p3", "desc": "curly hair, moustache, royal-blue t-shirt, dark guitar with patterned strap, own mic", "instrument": "guitar", "stage_position": "unknown", "is_vocalist": true},
+  {"id": "p4", "desc": "blond hair, black t-shirt with green print, tan/sunburst offset guitar", "instrument": "guitar", "stage_position": "unknown", "is_vocalist": false},
+  {"id": "p5", "desc": "bearded man, dark denim shirt, red bass", "instrument": "bass", "stage_position": "unknown", "is_vocalist": false},
+  {"id": "p6", "desc": "drummer, cream t-shirt, dark hair", "instrument": "drums", "stage_position": "rear", "is_vocalist": false},
+  {"id": "p7", "desc": "radio host, woman with long brown hair and headphones (not a band member)", "instrument": "none", "stage_position": "unknown", "is_vocalist": false}
+ ],
+ "rules": [
+  {"start": 0, "end": 9, "assign": [{"person": "p7", "label": "speech", "on_screen": "true", "confidence": 0.85, "evidence": "audio+visual", "notes": "host intro, music stem silent"}]},
+  {"start": 26, "end": 46.5, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "true", "confidence": 0.8, "evidence": "audio+visual", "notes": "p1 framed singing at mic 28-41 s"}]},
+  {"start": 46.5, "end": 60, "assign": [{"person": "p3", "label": "sing", "role": "unknown", "on_screen": "partial", "confidence": 0.45, "evidence": "audio+visual", "notes": "quieter vocal; p3 at mic with mouth open at 52-55 s, attribution uncertain"}]},
+  {"start": 60, "end": 78.2, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "true", "confidence": 0.85, "evidence": "audio+visual", "notes": "close-ups of p1 singing"}]},
+  {"start": 78.2, "end": 95.2, "assign": [{"person": "p2", "label": "sing", "role": "lead", "on_screen": "true", "confidence": 0.8, "evidence": "audio+visual", "notes": "p2 framed singing at mic 79-95 s"}]},
+  {"start": 95.2, "end": 115, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "true", "confidence": 0.8, "evidence": "audio+visual", "notes": "p1 singing 97-110 s"}]}
+ ],
+ "default": {"person": "unknown", "label": "sing", "role": "unknown", "on_screen": "unknown", "confidence": 0.25, "evidence": "audio", "notes": "short weak vocal-stem activity in instrumental section; may be a shout or bleed"}
+}

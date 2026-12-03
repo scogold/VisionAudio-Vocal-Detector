@@ -1,0 +1,144 @@
+{
+ "clip_id": "gd_03_shoreline1989",
+ "reviewer": "label-review-harmony",
+ "round": 1,
+ "accept": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7",
+  "s8",
+  "s9",
+  "s10",
+  "s11",
+  "s12",
+  "s13",
+  "s14",
+  "s15",
+  "s16",
+  "s17",
+  "s18",
+  "s19",
+  "s20",
+  "s21",
+  "s22",
+  "s23",
+  "s24",
+  "s26",
+  "s27",
+  "s28",
+  "s29",
+  "s30",
+  "s31",
+  "s32",
+  "s33",
+  "s34",
+  "s35",
+  "s36",
+  "s37",
+  "s38",
+  "s40",
+  "s42"
+ ],
+ "changes": [
+  {
+   "cid": "harmony-gd03-1",
+   "action": "modify",
+   "segment_id": "s44",
+   "set": {
+    "person": "p1",
+    "role": "lead",
+    "on_screen": "true",
+    "confidence": 0.6,
+    "evidence": "audio+visual"
+   },
+   "reason": "Not unattributable: p1 is framed at his mic, mouth open, singing at 242.5-243.5 s.",
+   "evidence": [
+    "frames 242.5, 243.5 s (work/review/gd_03_shoreline1989/harmony/tile_242.5.jpg): p1 singing at mic, arm raised"
+   ]
+  },
+  {
+   "cid": "harmony-gd03-2",
+   "action": "add",
+   "segment": {
+    "start": 242.0,
+    "end": 244.9,
+    "person": "p3",
+    "label": "sing",
+    "role": "harmony",
+    "on_screen": "false",
+    "confidence": 0.4,
+    "evidence": "audio+visual",
+    "notes": ""
+   },
+   "reason": "Vocal stem has 2+ simultaneous voices here (2-voice share 0.50; spectrogram shows ~370/440/540 Hz lines that are not one harmonic series). p3 is singing at his mic in the shot just before (241.5 s) and has sung harmony since 217 s.",
+   "evidence": [
+    "spectrogram 242-248 s (spec_242.png)",
+    "sheet frame 241.5 s: p3 mouth open at mic"
+   ]
+  },
+  {
+   "cid": "harmony-gd03-3",
+   "action": "add",
+   "segment": {
+    "start": 144.5,
+    "end": 147.7,
+    "person": "p2",
+    "label": "sing",
+    "role": "harmony",
+    "on_screen": "true",
+    "confidence": 0.55,
+    "evidence": "audio+visual",
+    "notes": ""
+   },
+   "reason": "Chorus harmony under p1's lead: p2 is at his mic with mouth open, singing. The vocal stem shows a second voice (2-voice share 0.47 on s25; 0.75 in the 147-150 s window, versus 0.04-0.09 in solo verses).",
+   "evidence": [
+    "frames 146.5, 147.5 s (tile_145.jpg): p2 singing at mic, p3 behind at his mic",
+    "two-voice detector on s25"
+   ]
+  },
+  {
+   "cid": "harmony-gd03-4",
+   "action": "modify",
+   "segment_id": "s39",
+   "set": {
+    "confidence": 0.6,
+    "evidence": "audio+visual"
+   },
+   "reason": "Audio now supports the visual: the vocal stem shows two voices (2-voice share 0.55).",
+   "evidence": [
+    "spectrogram 217-229 s (spec_217.png)",
+    "sheet frames 217.5, 220.5 s: p3 mouth open at mic"
+   ]
+  },
+  {
+   "cid": "harmony-gd03-5",
+   "action": "modify",
+   "segment_id": "s41",
+   "set": {
+    "confidence": 0.6,
+    "evidence": "audio+visual"
+   },
+   "reason": "Two voices in the stem (2-voice share 0.45), and p3 is visible at his mic behind p2.",
+   "evidence": [
+    "frames 223.5, 226.5 s"
+   ]
+  },
+  {
+   "cid": "harmony-gd03-6",
+   "action": "modify",
+   "segment_id": "s43",
+   "set": {
+    "confidence": 0.55,
+    "evidence": "audio+visual"
+   },
+   "reason": "Two voices in the stem (2-voice share 0.39), and p3 is singing at his mic at 232.5-238.5 s.",
+   "evidence": [
+    "sheet frames 232.5, 235.5 s"
+   ]
+  }
+ ]
+}

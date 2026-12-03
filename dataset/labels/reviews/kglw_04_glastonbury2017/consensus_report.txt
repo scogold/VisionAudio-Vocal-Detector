@@ -1,0 +1,15 @@
+clip kglw_04_glastonbury2017: reviewers r1=['label-review-harmony', 'label-review-identity', 'label-review-timing'] r2=['label-review-harmony', 'label-review-identity', 'label-review-timing']
+  harmony-kglw04-1 add               votes=3 PASS  (p4 is at his own mic with his mouth on it in three frames during p1's lead s16. There is a weak second-voice signal (2-voice share 0.35-0.38 in the 177-186 s windows).)
+  identity-kglw04-1 modify            votes=3 PASS  (Likely wrong person: for all of 218-229 s the camera frames p2 singing into his own mic at the Yamaha DX7, continuing his lead from 188-199 s. p1 is a small background figure with no visible vocalizing. The labeler's own note says p1's mouth was 'not clearly open'.)
+  identity-kglw04-10 modify            votes=3 PASS  (Not 'wide shots only': p1 is clearly framed at his mic in a medium stage shot for the whole segment.)
+  identity-kglw04-11 modify            votes=3 PASS  (Not 'wide shots only': p1 is clearly framed at his mic in a medium stage shot for the whole segment.)
+  identity-kglw04-2 modify            votes=3 PASS  (Likely wrong person: for all of 218-229 s the camera frames p2 singing into his own mic at the Yamaha DX7, continuing his lead from 188-199 s. p1 is a small background figure with no visible vocalizing. The labeler's own note says p1's mouth was 'not clearly open'.)
+  identity-kglw04-3 modify            votes=3 PASS  (Likely wrong person: for all of 218-229 s the camera frames p2 singing into his own mic at the Yamaha DX7, continuing his lead from 188-199 s. p1 is a small background figure with no visible vocalizing. The labeler's own note says p1's mouth was 'not clearly open'.)
+  identity-kglw04-4 modify            votes=3 PASS  (Likely wrong person: for all of 218-229 s the camera frames p2 singing into his own mic at the Yamaha DX7, continuing his lead from 188-199 s. p1 is a small background figure with no visible vocalizing. The labeler's own note says p1's mouth was 'not clearly open'.)
+  identity-kglw04-5 modify            votes=3 PASS  (Shot is from behind the drummer in the red t-shirt; p1 not identifiable in frame.)
+  identity-kglw04-6 modify            votes=3 PASS  (The person is not visible for the whole segment.)
+  identity-kglw04-7 modify            votes=3 PASS  (The person is not visible for the whole segment.)
+  identity-kglw04-8 modify            votes=3 PASS  (The person is not visible for the whole segment.)
+  identity-kglw04-9 modify            votes=3 PASS  (The person is not visible for the whole segment.)
+  timing-kglw04-1 modify            votes=3 PASS  (82.6-92.2 s is a quiet instrumental intro (steady flat tones bleeding into the stem). The vocal starts abruptly at 92.2 s)
+result: accepted=16, corrected=13, unreviewed=2

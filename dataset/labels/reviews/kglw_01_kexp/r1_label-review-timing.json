@@ -1,0 +1,44 @@
+{
+ "clip_id": "kglw_01_kexp",
+ "reviewer": "label-review-timing",
+ "round": 1,
+ "accept": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7",
+  "s8",
+  "s9",
+  "s10",
+  "s11",
+  "s12",
+  "s13"
+ ],
+ "changes": [
+  {
+   "cid": "timing-kglw01-1",
+   "action": "delete",
+   "segment_id": "s14",
+   "reason": "not singing: 0.3 s broadband noise burst in the instrumental section, no harmonic structure",
+   "evidence": [
+    "vocal-stem spectrogram 160-172 s (work/review/kglw_01_kexp/timing/viz_vocals_160_172.png): vertical broadband burst at 163.5 s, no harmonic stripes",
+    "autocorrelation pitch tracker: only 11% of frames voiced in 163.5-163.8 s (sung segments in this clip: 63-81%)",
+    "frames 163.3/163.7 s: drummer on screen, nobody at a mic"
+   ]
+  },
+  {
+   "cid": "timing-kglw01-2",
+   "action": "delete",
+   "segment_id": "s15",
+   "reason": "not singing: broadband noise in the instrumental jam (guitar noise or bleed), no voiced pitch",
+   "evidence": [
+    "vocal-stem spectrogram 166-168 s: broadband smear, no harmonic stripes",
+    "pitch tracker: 2% of frames voiced in 167.0-168.0 s",
+    "frames 166.4-167.6 s: p1 on screen, head down over guitar, away from the mic"
+   ]
+  }
+ ]
+}

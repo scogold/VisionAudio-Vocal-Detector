@@ -1,0 +1,55 @@
+clip gd_04_oakland1987: reviewers r1=['label-review-harmony', 'label-review-identity', 'label-review-timing'] r2=['label-review-harmony', 'label-review-identity', 'label-review-timing']
+WITHDRAWN by author: identity-gd04-1
+WITHDRAWN by author: identity-gd04-2
+WITHDRAWN by author: identity-gd04-3
+WITHDRAWN by author: identity-gd04-4
+WITHDRAWN by author: identity-gd04-5
+WITHDRAWN by author: identity-gd04-6
+WITHDRAWN by author: identity-gd04-7
+WITHDRAWN by author: identity-gd04-9
+WITHDRAWN by author: identity-gd04-10
+  harmony-gd04-1 modify            votes=3 PASS  (Audio confirms a second voice (2-voice share 0.40, versus 0.0-0.2 in p1's solo verses).)
+  harmony-gd04-2 modify            votes=3 PASS  (Audio confirms a second voice (2-voice share 0.59).)
+  harmony-gd04-3 modify            votes=3 PASS  (Audio confirms a second voice (2-voice share 0.41).)
+  harmony-gd04-4 add               votes=3 PASS  (Chorus: p2 is framed at his mic with mouth open, singing. The stem has 2+ voices (2-voice share 0.56 on s24). Only p1 (assumed) and p3 (from 128.0) are labeled here.)
+  harmony-gd04-5 add               votes=3 PASS  (Missed harmony: strong two-voice signal (2-voice share 0.61; 3 s windows 0.44-0.63), and p2 is at his mic with mouth open next to p1.)
+  harmony-gd04-6 add               votes=2 PASS  (Two-voice signal continues (2-voice share 0.61). p2 is at his mic singing at 217.5 s.)
+  harmony-gd04-7 modify            votes=3 PASS  (Audio supports the visual: this is the strongest two-voice stretch in the clip (2-voice share 0.71; 219-222 s window 0.80). p3 is at his mic with lips parted.)
+  harmony-gd04-8 modify            votes=3 PASS  (Attributable: p1 is framed at his mic, mouth open, singing through 293-298 s.)
+  identity-gd04-1 modify            votes=1 fail  (Wrong person: the whole segment is a medium shot of p2 (lavender sleeveless hoodie) singing at his mic with mouth wide open; p1 is not in frame. The camera follows the vocal hand-offs in this song (p1 -> p2 -> p3), as it does at 125-140 s.)
+  identity-gd04-10 add               votes=0 fail  (In the two-shot, p2 has his mouth open at the mic, leading into the p2 solo shot at 216 s.)
+  identity-gd04-11 modify            votes=3 PASS  (Attributable: p1 is shown at his mic with mouth open for the whole segment.)
+  identity-gd04-12 modify            votes=3 PASS  (Camera is on p3 (looking down, away from his mic) for the whole segment; p1 not in frame.)
+  identity-gd04-13 delete            votes=3 PASS  (p3 is visibly NOT singing here: head down, mouth closed, turned away from the mic.)
+  identity-gd04-14 modify            votes=3 PASS  (Shot is a drummer (black t-shirt, wristband) hitting a gong; p1 not visible.)
+  identity-gd04-15 modify            votes=3 PASS  (Two-shot with p1 at his mic in frame for the whole segment.)
+  identity-gd04-16 modify            votes=3 PASS  (p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.)
+  identity-gd04-17 modify            votes=3 PASS  (p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.)
+  identity-gd04-18 modify            votes=3 PASS  (p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.)
+  identity-gd04-19 modify            votes=3 PASS  (p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.)
+  identity-gd04-2 modify            votes=2 PASS  (p3 is the visible singer for the whole segment (tight close-up, mouth moving at the mic); nothing shows p1 singing here, so p3 is the lead, not a harmony under an assumed p1.)
+  identity-gd04-20 modify            votes=3 PASS  (p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.)
+  identity-gd04-21 modify            votes=3 PASS  (p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.)
+  identity-gd04-22 modify            votes=3 PASS  (p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.)
+  identity-gd04-23 modify            votes=3 PASS  (p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.)
+  identity-gd04-24 modify            votes=3 PASS  (p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.)
+  identity-gd04-25 modify            votes=3 PASS  (p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.)
+  identity-gd04-26 modify            votes=3 PASS  (p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.)
+  identity-gd04-27 modify            votes=3 PASS  (p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.)
+  identity-gd04-28 modify            votes=3 PASS  (p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.)
+  identity-gd04-29 modify            votes=3 PASS  (p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.)
+  identity-gd04-3 delete            votes=0 fail  (p1 is never on screen in 219.5-224.5 s and there is no evidence he sings; the vocal is p3's (see s44). Keeping s43 double-counts one voice as two singers.)
+  identity-gd04-30 modify            votes=3 PASS  (p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.)
+  identity-gd04-31 modify            votes=3 PASS  (p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.)
+  identity-gd04-32 modify            votes=3 PASS  (p1 is in frame at his mic (close-up, medium or two-shot) for the whole segment; 'partial' understates it.)
+  identity-gd04-4 modify            votes=2 PASS  (p3 is shown in a 10 s close-up singing with full mouth movement and eyes closed; p1 is not shown at all 129-138 s. This is p3 taking a verse, not harmony under an off-screen p1.)
+  identity-gd04-5 modify            votes=2 PASS  (p3 is shown in a 10 s close-up singing with full mouth movement and eyes closed; p1 is not shown at all 129-138 s. This is p3 taking a verse, not harmony under an off-screen p1.)
+  identity-gd04-6 delete            votes=1 fail  (These p1 segments were 'assumed continuing lead' with p1 off screen (labeler's own note). The only visible singer is p3, in close-up, and they duplicate p3's segments over identical times.)
+  identity-gd04-7 delete            votes=1 fail  (These p1 segments were 'assumed continuing lead' with p1 off screen (labeler's own note). The only visible singer is p3, in close-up, and they duplicate p3's segments over identical times.)
+  identity-gd04-8 modify            votes=3 PASS  (p1 is on screen singing at the start of the segment (to ~126 s), then the camera cuts to p2, so it is partial, not false.)
+  identity-gd04-9 add               votes=0 fail  (p2 is shown singing at his mic in this short shot.)
+  timing-gd04-1  modify            votes=3 PASS  (this is clear lead singing by p1 (start of the next verse), not weak bleed)
+  timing-gd04-2  delete            votes=3 PASS  (instrument bleed, no one singing)
+  timing-gd04-3  delete            votes=3 PASS  (instrument bleed, no one singing)
+MERGE s51.confidence: mean of ['timing-gd04-1', 'harmony-gd04-8', 'identity-gd04-11'] = 0.683
+result: accepted=18, corrected=31, rejected=3, unreviewed=2

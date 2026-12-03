@@ -1,0 +1,744 @@
+{
+  "schema_version": "1.0",
+  "clip_id": "gd_01_winterland1974",
+  "video": {
+    "file": "videos/gd_01_winterland1974.mp4",
+    "duration_s": 300.01,
+    "fps": 23.976,
+    "width": 1280,
+    "height": 720
+  },
+  "generator": {
+    "kind": "ai",
+    "name": "autolabel-v0",
+    "models": [
+      "htdemucs (demucs 4, vocal stem separation, CUDA)",
+      "PySceneDetect ContentDetector (shots)",
+      "claude-opus-5-5 (visual attribution from 3 s frame contact sheets)"
+    ],
+    "created_at": "2026-12-03T18:20:22Z",
+    "params": {
+      "vad": "RMS energy on Demucs vocal stem with hysteresis",
+      "ref_percentile": 99.5,
+      "on_db_below_ref": 20.0,
+      "off_db_below_ref": 27.0,
+      "abs_floor_dbfs": -48.0,
+      "median_smooth_s": 0.3,
+      "merge_gap_s": 0.5,
+      "min_seg_s": 0.3,
+      "min_band_ratio": 0.5,
+      "ref_db": -15.8,
+      "shot_detector": {
+        "threshold": 27.0,
+        "min_scene_len_frames": 8
+      },
+      "frame_sample_every_s": 3.0,
+      "weak_audio_db": -17.0,
+      "weak_audio_conf_factor": 0.85,
+      "attribution_notes": "Winterland 1974 pro-shot film, dark coloured lighting. Single lead vocalist (p1) at mic throughout the sung part (~0-191 s); 192-282 s is an instrumental jam (guitarists, keyboard, disco ball) and the weak vocal-stem detections there were judged to be instrument bleed and dropped. Stage positions are from the audience's view.",
+      "scripts": "tools/autolabel/{prep,segment,build}.py"
+    }
+  },
+  "performers": [
+    {
+      "id": "p1",
+      "desc": "curly dark hair, full dark beard, glasses, dark blue t-shirt, electric guitar with inlaid fretboard",
+      "instrument": "guitar",
+      "stage_position": "left",
+      "is_vocalist": true
+    },
+    {
+      "id": "p2",
+      "desc": "short light-brown hair and beard, white t-shirt, red/brown guitar or bass with fuzzy red strap",
+      "instrument": "guitar/bass",
+      "stage_position": "center",
+      "is_vocalist": false
+    },
+    {
+      "id": "p3",
+      "desc": "longer brown hair, light pink/white long-sleeve shirt, guitar",
+      "instrument": "guitar",
+      "stage_position": "right",
+      "is_vocalist": false
+    },
+    {
+      "id": "p4",
+      "desc": "long dark hair and beard, light shirt, grand piano",
+      "instrument": "piano",
+      "stage_position": "rear",
+      "is_vocalist": false
+    },
+    {
+      "id": "p5",
+      "desc": "drummer, dark hair, moustache, dark shirt",
+      "instrument": "drums",
+      "stage_position": "rear",
+      "is_vocalist": false
+    }
+  ],
+  "shots": [
+    {
+      "start": 0.0,
+      "end": 4.5
+    },
+    {
+      "start": 4.5,
+      "end": 5.0
+    },
+    {
+      "start": 5.0,
+      "end": 5.4
+    },
+    {
+      "start": 5.4,
+      "end": 6.7
+    },
+    {
+      "start": 6.7,
+      "end": 7.1
+    },
+    {
+      "start": 7.1,
+      "end": 8.0
+    },
+    {
+      "start": 8.0,
+      "end": 8.9
+    },
+    {
+      "start": 8.9,
+      "end": 9.3
+    },
+    {
+      "start": 9.3,
+      "end": 10.0
+    },
+    {
+      "start": 10.0,
+      "end": 11.8
+    },
+    {
+      "start": 11.8,
+      "end": 19.1
+    },
+    {
+      "start": 19.1,
+      "end": 29.9
+    },
+    {
+      "start": 29.9,
+      "end": 44.3
+    },
+    {
+      "start": 44.3,
+      "end": 56.5
+    },
+    {
+      "start": 56.5,
+      "end": 57.3
+    },
+    {
+      "start": 57.3,
+      "end": 59.5
+    },
+    {
+      "start": 59.5,
+      "end": 68.0
+    },
+    {
+      "start": 68.0,
+      "end": 72.3
+    },
+    {
+      "start": 72.3,
+      "end": 75.9
+    },
+    {
+      "start": 75.9,
+      "end": 89.7
+    },
+    {
+      "start": 89.7,
+      "end": 107.1
+    },
+    {
+      "start": 107.1,
+      "end": 107.8
+    },
+    {
+      "start": 107.8,
+      "end": 108.2
+    },
+    {
+      "start": 108.2,
+      "end": 108.7
+    },
+    {
+      "start": 108.7,
+      "end": 122.9
+    },
+    {
+      "start": 122.9,
+      "end": 123.3
+    },
+    {
+      "start": 123.3,
+      "end": 124.4
+    },
+    {
+      "start": 124.4,
+      "end": 125.3
+    },
+    {
+      "start": 125.3,
+      "end": 125.7
+    },
+    {
+      "start": 125.7,
+      "end": 126.0
+    },
+    {
+      "start": 126.0,
+      "end": 129.2
+    },
+    {
+      "start": 129.2,
+      "end": 130.4
+    },
+    {
+      "start": 130.4,
+      "end": 132.4
+    },
+    {
+      "start": 132.4,
+      "end": 138.8
+    },
+    {
+      "start": 138.8,
+      "end": 145.6
+    },
+    {
+      "start": 145.6,
+      "end": 159.2
+    },
+    {
+      "start": 159.2,
+      "end": 163.5
+    },
+    {
+      "start": 163.5,
+      "end": 166.5
+    },
+    {
+      "start": 166.5,
+      "end": 175.8
+    },
+    {
+      "start": 175.8,
+      "end": 176.4
+    },
+    {
+      "start": 176.4,
+      "end": 184.1
+    },
+    {
+      "start": 184.1,
+      "end": 195.3
+    },
+    {
+      "start": 195.3,
+      "end": 196.7
+    },
+    {
+      "start": 196.7,
+      "end": 197.1
+    },
+    {
+      "start": 197.1,
+      "end": 197.7
+    },
+    {
+      "start": 197.7,
+      "end": 198.4
+    },
+    {
+      "start": 198.4,
+      "end": 199.6
+    },
+    {
+      "start": 199.6,
+      "end": 200.7
+    },
+    {
+      "start": 200.7,
+      "end": 201.8
+    },
+    {
+      "start": 201.8,
+      "end": 206.0
+    },
+    {
+      "start": 206.0,
+      "end": 206.8
+    },
+    {
+      "start": 206.8,
+      "end": 209.8
+    },
+    {
+      "start": 209.8,
+      "end": 213.0
+    },
+    {
+      "start": 213.0,
+      "end": 219.3
+    },
+    {
+      "start": 219.3,
+      "end": 220.6
+    },
+    {
+      "start": 220.6,
+      "end": 222.8
+    },
+    {
+      "start": 222.8,
+      "end": 225.6
+    },
+    {
+      "start": 225.6,
+      "end": 229.6
+    },
+    {
+      "start": 229.6,
+      "end": 233.2
+    },
+    {
+      "start": 233.2,
+      "end": 239.6
+    },
+    {
+      "start": 239.6,
+      "end": 243.0
+    },
+    {
+      "start": 243.0,
+      "end": 243.5
+    },
+    {
+      "start": 243.5,
+      "end": 245.9
+    },
+    {
+      "start": 245.9,
+      "end": 248.7
+    },
+    {
+      "start": 248.7,
+      "end": 252.7
+    },
+    {
+      "start": 252.7,
+      "end": 257.5
+    },
+    {
+      "start": 257.5,
+      "end": 262.6
+    },
+    {
+      "start": 262.6,
+      "end": 266.0
+    },
+    {
+      "start": 266.0,
+      "end": 276.9
+    },
+    {
+      "start": 276.9,
+      "end": 295.4
+    },
+    {
+      "start": 295.4,
+      "end": 300.01
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "start": 0.0,
+      "end": 0.5,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.59,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s2",
+      "start": 1.0,
+      "end": 2.8,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.59,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s3",
+      "start": 13.2,
+      "end": 14.2,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "false",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s4",
+      "start": 15.7,
+      "end": 16.9,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "false",
+      "confidence": 0.59,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s5",
+      "start": 19.8,
+      "end": 20.8,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "false",
+      "confidence": 0.59,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s6",
+      "start": 31.4,
+      "end": 35.8,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s7",
+      "start": 38.2,
+      "end": 40.4,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.59,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s8",
+      "start": 58.4,
+      "end": 64.9,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s9",
+      "start": 65.6,
+      "end": 67.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s10",
+      "start": 76.2,
+      "end": 82.7,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s11",
+      "start": 83.5,
+      "end": 85.4,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s12",
+      "start": 93.6,
+      "end": 95.3,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "false",
+      "confidence": 0.59,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s13",
+      "start": 95.8,
+      "end": 98.0,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "false",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s14",
+      "start": 99.9,
+      "end": 103.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "false",
+      "confidence": 0.59,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s15",
+      "start": 111.8,
+      "end": 113.0,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.59,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s16",
+      "start": 114.5,
+      "end": 115.2,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s17",
+      "start": 119.0,
+      "end": 121.3,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s18",
+      "start": 129.8,
+      "end": 131.4,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "false",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s19",
+      "start": 132.2,
+      "end": 134.8,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "false",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s20",
+      "start": 136.4,
+      "end": 139.3,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "false",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s21",
+      "start": 146.8,
+      "end": 148.9,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "accepted",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s22",
+      "start": 149.6,
+      "end": 155.9,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s23",
+      "start": 164.1,
+      "end": 165.5,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s24",
+      "start": 166.8,
+      "end": 169.3,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s25",
+      "start": 170.6,
+      "end": 172.9,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s26",
+      "start": 181.5,
+      "end": 183.0,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "false",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s27",
+      "start": 184.3,
+      "end": 186.9,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s28",
+      "start": 188.0,
+      "end": 191.0,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"
+    },
+    {
+      "id": "s29",
+      "start": 283.9,
+      "end": 292.4,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.683,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p1 (curly hair, beard, glasses) at his mic with mouth open singing 283-293 s; vocals return after the jam | p1 close-up singing at mic 284.5-292.5 s"
+    }
+  ]
+}

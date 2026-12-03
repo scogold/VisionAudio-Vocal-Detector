@@ -1,0 +1,14 @@
+clip kglw_03_webster_hall: reviewers r1=['label-review-harmony', 'label-review-identity', 'label-review-timing'] r2=['label-review-harmony', 'label-review-identity', 'label-review-timing']
+  harmony-kglw03-1 delete            votes=1 fail  (Harmonica, not voice: the stem shows pulsing block chords of 4-5 fixed pitches (~330/450/560/700/880 Hz) with tremolo, then broadband smear. p2 has a harmonica at his mouth.)
+  harmony-kglw03-2 delete            votes=3 PASS  (A harmonica trill (rapid alternation of chord tones), not voice.)
+  harmony-kglw03-3 delete            votes=3 PASS  (Broadband noise at 700-1200 Hz with no harmonic series, so not a voice.)
+  identity-kglw03-1 modify            votes=1 fail  (Split s24: from ~233.5 to ~239.5 s the camera holds on p1 at his mic, so that part is attributable (see the add below). The unknown portion stays on either side.)
+  identity-kglw03-2 add               votes=2 PASS  (Vocal-stem activity while p1 is framed at his mic. The harmonica explanation in s24 only fits 242-249 s, where p2 is shown with something at his mouth.)
+  identity-kglw03-3 add               votes=1 fail  (Keeps the unattributed remainder of s24 after splitting out p1's part.)
+  identity-kglw03-4 modify            votes=3 PASS  (The only performer framed at a mic in this segment is a short-haired guitarist, not long-haired p1. Attributing to p1 contradicts the frame, and it is too dark to confirm who is singing.)
+  identity-kglw03-5 modify            votes=3 PASS  (Whole segment shows a long-haired GUITARIST in silhouette at a stand mic. p2 plays no guitar and uses a handheld mic, so p2 is not the person on screen.)
+  identity-kglw03-6 modify            votes=3 PASS  (Whole segment shows a long-haired GUITARIST in silhouette at a stand mic. p2 plays no guitar and uses a handheld mic, so p2 is not the person on screen.)
+  timing-kglw03-1 modify            votes=3 PASS  (227.9-240.0 is real singing that continues p1's repeated phrase pattern. 240-249.3 is unvoiced noise (not harmonica, and not voice))
+  timing-kglw03-2 delete            votes=3 PASS  (unvoiced noise, not singing)
+SKIP identity-kglw03-2: add overlaps s24 for same person/label
+result: accepted=12, corrected=4, rejected=2, unreviewed=9

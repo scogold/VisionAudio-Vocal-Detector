@@ -1,0 +1,33 @@
+{
+ "clip_id": "kglw_04_glastonbury2017",
+ "reviewer": "label-review-harmony",
+ "round": 1,
+ "accept": [
+  "s8",
+  "s9",
+  "s12",
+  "s17",
+  "s18"
+ ],
+ "changes": [
+  {
+   "cid": "harmony-kglw04-1",
+   "action": "add",
+   "segment": {
+    "start": 178.5,
+    "end": 184.0,
+    "person": "p4",
+    "label": "sing",
+    "role": "backing",
+    "on_screen": "true",
+    "confidence": 0.4,
+    "evidence": "audio+visual",
+    "notes": ""
+   },
+   "reason": "p4 is at his own mic with his mouth on it in three frames during p1's lead s16. There is a weak second-voice signal (2-voice share 0.35-0.38 in the 177-186 s windows).",
+   "evidence": [
+    "frames 179, 181.5 (sheet), 183 s (work/review/kglw_04_glastonbury2017/harmony/tile_179.jpg): p4 at mic"
+   ]
+  }
+ ]
+}

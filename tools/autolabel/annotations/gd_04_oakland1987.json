@@ -1,0 +1,22 @@
+{
+ "notes": "Oakland Stadium 1987, daylight pro-shot, clear faces. p1 is lead throughout the sung passages. p2 seen singing at his mic ~40-47 s and p3 (keys) at his mic ~130-137 and ~220-224 s, entered as overlapping harmony segments; they share the single vocal stem so their exact extents are guesses.",
+ "performers": [
+  {"id": "p1", "desc": "grey curly hair and beard, glasses, red/white plaid shirt over navy t-shirt, dark electric guitar", "instrument": "guitar", "stage_position": "center", "is_vocalist": true},
+  {"id": "p2", "desc": "brown feathered hair, lavender sleeveless hoodie, denim cut-off shorts, red/brown electric guitar", "instrument": "guitar", "stage_position": "left", "is_vocalist": true},
+  {"id": "p3", "desc": "brown hair and full beard, light-blue denim shirt, keyboards with own mic", "instrument": "keyboard", "stage_position": "rear", "is_vocalist": true},
+  {"id": "p4", "desc": "short light hair, glasses, black long-sleeve top, bass", "instrument": "bass", "stage_position": "right", "is_vocalist": false},
+  {"id": "p5", "desc": "drummer, balding, floral shirt", "instrument": "drums", "stage_position": "rear", "is_vocalist": false},
+  {"id": "p6", "desc": "drummer, dark hair, black t-shirt, wristband", "instrument": "drums", "stage_position": "rear", "is_vocalist": false}
+ ],
+ "rules": [
+  {"start": 0, "end": 30, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "true", "confidence": 0.8, "evidence": "audio+visual", "notes": "p1 close-up singing 4-25 s"}]},
+  {"start": 30, "end": 55, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "true", "confidence": 0.65, "evidence": "audio+visual", "notes": "p1 at mic in two-shots"}]},
+  {"start": 38, "end": 55, "assign": [{"person": "p2", "label": "sing", "role": "harmony", "on_screen": "true", "confidence": 0.45, "evidence": "visual", "notes": "p2 at his mic with mouth open 40-47 s"}]},
+  {"start": 84, "end": 125, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.8, "evidence": "audio+visual", "notes": "p1 singing 97-124 s"}]},
+  {"start": 125, "end": 141, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "false", "confidence": 0.5, "evidence": "audio", "notes": "camera on p2/p3; p1 assumed continuing lead"}]},
+  {"start": 128, "end": 141, "assign": [{"person": "p3", "label": "sing", "role": "harmony", "on_screen": "true", "confidence": 0.45, "evidence": "visual", "notes": "p3 singing at his mic 130-137 s"}]},
+  {"start": 170, "end": 236, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.75, "evidence": "audio+visual", "notes": "p1 framed singing 193-212 and 229 s"}]},
+  {"start": 219, "end": 227, "assign": [{"person": "p3", "label": "sing", "role": "harmony", "on_screen": "true", "confidence": 0.35, "evidence": "visual", "notes": "p3 close to mic 220-224 s, mouth movement unclear"}]}
+ ],
+ "default": {"person": "unknown", "label": "sing", "role": "unknown", "on_screen": "unknown", "confidence": 0.25, "evidence": "audio", "notes": "weak vocal-stem activity, not attributed"}
+}

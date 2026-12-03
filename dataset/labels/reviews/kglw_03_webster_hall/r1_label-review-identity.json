@@ -1,0 +1,127 @@
+{
+  "clip_id": "kglw_03_webster_hall",
+  "reviewer": "label-review-identity",
+  "round": 1,
+  "accept": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s23",
+    "s25",
+    "s26",
+    "s27"
+  ],
+  "changes": [
+    {
+      "cid": "identity-kglw03-1",
+      "action": "modify",
+      "segment_id": "s24",
+      "set": {
+        "end": 233.4
+      },
+      "reason": "Split s24: from ~233.5 to ~239.5 s the camera holds on p1 at his mic, so that part is attributable (see the add below). The unknown portion stays on either side.",
+      "evidence": [
+        "frames 233.8, 234.4, 236.0, 238.0, 238.6 (brightened): long-haired guitarist with light-coloured guitar (p1) with mouth at the centre mic",
+        "frames 228.1, 230.0, 233.0: crowd/lights, no performer readable"
+      ]
+    },
+    {
+      "cid": "identity-kglw03-2",
+      "action": "add",
+      "segment": {
+        "start": 233.5,
+        "end": 239.5,
+        "person": "p1",
+        "label": "sing",
+        "role": "lead",
+        "on_screen": "true",
+        "confidence": 0.4,
+        "evidence": "audio+visual",
+        "notes": "p1 framed at centre mic (dark, blue light) during vocal-stem activity; the earlier harmonica theory doesn't apply to this stretch"
+      },
+      "reason": "Vocal-stem activity while p1 is framed at his mic. The harmonica explanation in s24 only fits 242-249 s, where p2 is shown with something at his mouth.",
+      "evidence": [
+        "frames 233.8-239.2: p1 at mic, guitar neck raised",
+        "frames 239.8, 240.4: cut to drummer",
+        "frames 242.0-247.2: p2 silhouette holding object to mouth"
+      ]
+    },
+    {
+      "cid": "identity-kglw03-3",
+      "action": "add",
+      "segment": {
+        "start": 239.6,
+        "end": 249.3,
+        "person": "unknown",
+        "label": "sing",
+        "role": "unknown",
+        "on_screen": "unknown",
+        "confidence": 0.25,
+        "evidence": "audio+visual",
+        "notes": "remainder of former s24; p2 seen with harmonica-like object at mouth 242-249 s; may be harmonica not voice"
+      },
+      "reason": "Keeps the unattributed remainder of s24 after splitting out p1's part.",
+      "evidence": [
+        "frames 241.0 drummer; 242.0, 244.5, 246.0, 247.2 p2 silhouette with object at mouth"
+      ]
+    },
+    {
+      "cid": "identity-kglw03-4",
+      "action": "modify",
+      "segment_id": "s22",
+      "set": {
+        "person": "unknown",
+        "role": "unknown",
+        "on_screen": "unknown",
+        "confidence": 0.3,
+        "notes": "camera shows a short-haired guitarist (possibly p3) at a mic, not p1"
+      },
+      "reason": "The only performer framed at a mic in this segment is a short-haired guitarist, not long-haired p1. Attributing to p1 contradicts the frame, and it is too dark to confirm who is singing.",
+      "evidence": [
+        "frames 216.3, 217.5 (brightened), 217.9, 219.5: short dark-haired man with guitar at mic, second drummer to the left; no long-haired p1"
+      ]
+    },
+    {
+      "cid": "identity-kglw03-5",
+      "action": "modify",
+      "segment_id": "s12",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "Whole segment shows a long-haired GUITARIST in silhouette at a stand mic. p2 plays no guitar and uses a handheld mic, so p2 is not the person on screen.",
+      "evidence": [
+        "frames 110.7, 111.8, 113.0, 116.5, 117.5, 118.5: silhouette with guitar neck raised at a stand mic",
+        "frame 103.4 (brightened) for contrast: p2 standing with handheld mic, no guitar"
+      ]
+    },
+    {
+      "cid": "identity-kglw03-6",
+      "action": "modify",
+      "segment_id": "s13",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "Whole segment shows a long-haired GUITARIST in silhouette at a stand mic. p2 plays no guitar and uses a handheld mic, so p2 is not the person on screen.",
+      "evidence": [
+        "frames 110.7, 111.8, 113.0, 116.5, 117.5, 118.5: silhouette with guitar neck raised at a stand mic",
+        "frame 103.4 (brightened) for contrast: p2 standing with handheld mic, no guitar"
+      ]
+    }
+  ]
+}

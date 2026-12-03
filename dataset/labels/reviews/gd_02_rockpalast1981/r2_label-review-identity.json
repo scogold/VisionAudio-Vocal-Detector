@@ -1,0 +1,19 @@
+{
+  "clip_id": "gd_02_rockpalast1981",
+  "reviewer": "label-review-identity",
+  "round": 2,
+  "votes": {
+    "harmony-gd02-1": "agree",
+    "harmony-gd02-2": "agree",
+    "harmony-gd02-3": "agree",
+    "harmony-gd02-4": "agree",
+    "harmony-gd02-5": "agree",
+    "harmony-gd02-6": "disagree",
+    "harmony-gd02-7": "agree"
+  },
+  "comments": {
+    "harmony-gd02-1": "Verified spec_273.png: two independent vibrato lines (~450 and ~740 Hz, not harmonics of each other). p4 is at his boom mic, though his mouth is hidden. p2 is also near the left mics at 276 s, so p4 is plausible, not certain.",
+    "harmony-gd02-5": "spec_30.png shows the same answer figure as 273-279 s, so the same backing singer is a reasonable inference.",
+    "harmony-gd02-6": "The 45.1-46.1 s second voice is not the recurring 450/740 Hz answer figure that ties p4 to 274-278 s, and p4 is never shown. Naming p4 here is a guess. Make it person 'unknown' if a segment is needed."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "clip_id": "kglw_01_kexp",
+  "reviewer": "label-review-identity",
+  "round": 2,
+  "votes": {
+    "timing-kglw01-1": "agree",
+    "timing-kglw01-2": "agree",
+    "harmony-kglw01-1": "agree",
+    "harmony-kglw01-2": "agree",
+    "harmony-kglw01-3": "agree",
+    "harmony-kglw01-4": "agree",
+    "harmony-kglw01-5": "agree",
+    "harmony-kglw01-6": "agree",
+    "identity-kglw01-2": "disagree"
+  },
+  "comments": {
+    "harmony-kglw01-1": "This sets a different value from my identity-kglw01 (s7 -> unknown). I now agree with p4: the traded-line pattern (p4 ~50 s, p3 ~53 s, p2 ~57 s) and p4's mouth open at his mic at 50.2 s support it. 'partial' might be more exact, since 47.9-49.3 s shows p4 chest-down only.",
+    "identity-kglw01-2": "Withdrawn in favour of harmony-kglw01-1 (s7 -> p4): the traded-line pattern and p4's open mouth at his mic at 50.2 s support p4."
+  }
+}

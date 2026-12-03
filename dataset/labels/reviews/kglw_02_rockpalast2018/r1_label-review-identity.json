@@ -1,0 +1,117 @@
+{
+  "clip_id": "kglw_02_rockpalast2018",
+  "reviewer": "label-review-identity",
+  "round": 1,
+  "accept": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s24",
+    "s25"
+  ],
+  "changes": [
+    {
+      "cid": "identity-kglw02-1",
+      "action": "modify",
+      "segment_id": "s8",
+      "set": {
+        "person": "p1",
+        "role": "lead",
+        "on_screen": "true",
+        "confidence": 0.6,
+        "evidence": "audio+visual",
+        "notes": "p1 (Metallica t-shirt) at his mic with mouth open 127.5-128.7 s"
+      },
+      "reason": "Attributable: the whole segment is on p1 (guitar/torso close-up with his Metallica shirt, then his face at the mic with mouth open).",
+      "evidence": [
+        "frame 127.2: p1's black guitar and Metallica shirt",
+        "frames 127.8, 128.5: p1 at mic, mouth open"
+      ]
+    },
+    {
+      "cid": "identity-kglw02-2",
+      "action": "add",
+      "segment": {
+        "start": 50.0,
+        "end": 53.0,
+        "person": "p3",
+        "label": "sing",
+        "role": "backing",
+        "on_screen": "true",
+        "confidence": 0.4,
+        "evidence": "visual",
+        "notes": "p3 (moustache, dark t-shirt, red/brown guitar) singing at his mic in the side-stage shot"
+      },
+      "reason": "p3 is shown singing into his mic during s4, a second voice the label leaves out.",
+      "evidence": [
+        "frames 50.5, 52.0: p3 at mic, mouth open, with p4 and p2 next to him"
+      ]
+    },
+    {
+      "cid": "identity-kglw02-3",
+      "action": "modify",
+      "segment_id": "s21",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "The whole segment is a close-up of the red keyboard and p2's hands; p1 not in frame.",
+      "evidence": [
+        "frames 256.0, 257.1: keyboard and arm with red wristband",
+        "frames 282.0, 282.4, 282.7: keyboard and hands only"
+      ]
+    },
+    {
+      "cid": "identity-kglw02-4",
+      "action": "modify",
+      "segment_id": "s26",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "The whole segment is a close-up of the red keyboard and p2's hands; p1 not in frame.",
+      "evidence": [
+        "frames 256.0, 257.1: keyboard and arm with red wristband",
+        "frames 282.0, 282.4, 282.7: keyboard and hands only"
+      ]
+    },
+    {
+      "cid": "identity-kglw02-5",
+      "action": "modify",
+      "segment_id": "s22",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in close-up at his mic for the whole segment.",
+      "evidence": [
+        "frames 259.5, 260.5, 261.5, 262.5, 263.0, 263.4: p1 (Metallica t-shirt, 12-string) at mic, mouth open"
+      ]
+    },
+    {
+      "cid": "identity-kglw02-6",
+      "action": "modify",
+      "segment_id": "s23",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in close-up at his mic for the whole segment.",
+      "evidence": [
+        "frames 259.5, 260.5, 261.5, 262.5, 263.0, 263.4: p1 (Metallica t-shirt, 12-string) at mic, mouth open"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,781 @@
+{
+  "schema_version": "1.0",
+  "clip_id": "kglw_03_webster_hall",
+  "video": {
+    "file": "videos/kglw_03_webster_hall.mp4",
+    "duration_s": 300.05,
+    "fps": 23.976,
+    "width": 1280,
+    "height": 720
+  },
+  "generator": {
+    "kind": "ai",
+    "name": "autolabel-v0",
+    "models": [
+      "htdemucs (demucs 4, vocal stem separation, CUDA)",
+      "PySceneDetect ContentDetector (shots)",
+      "claude-opus-5-5 (visual attribution from 3 s frame contact sheets)"
+    ],
+    "created_at": "2026-12-03T18:19:11Z",
+    "params": {
+      "vad": "RMS energy on Demucs vocal stem with hysteresis",
+      "ref_percentile": 99.5,
+      "on_db_below_ref": 20.0,
+      "off_db_below_ref": 27.0,
+      "abs_floor_dbfs": -48.0,
+      "median_smooth_s": 0.3,
+      "merge_gap_s": 0.5,
+      "min_seg_s": 0.3,
+      "min_band_ratio": 0.5,
+      "ref_db": -12.9,
+      "shot_detector": {
+        "threshold": 27.0,
+        "min_scene_len_frames": 8
+      },
+      "frame_sample_every_s": 3.0,
+      "weak_audio_db": -17.0,
+      "weak_audio_conf_factor": 0.85,
+      "attribution_notes": "Webster Hall club show; very dark, smoky, monochrome lighting, faces rarely readable, so most attribution relies on who stands at the centre mic and is low confidence. 228-250 s: vocal-stem activity while p2 holds a harmonica-like object to his mouth; possibly harmonica. 280-300 s: p3 clearly framed singing a quieter song.",
+      "scripts": "tools/autolabel/{prep,segment,build}.py"
+    }
+  },
+  "performers": [
+    {
+      "id": "p1",
+      "desc": "long wavy light-brown hair, dark t-shirt, light-coloured electric guitar, centre mic",
+      "instrument": "guitar",
+      "stage_position": "center",
+      "is_vocalist": true
+    },
+    {
+      "id": "p2",
+      "desc": "long dark hair, dark clothes; sings into handheld mic and plays harmonica, no guitar",
+      "instrument": "harmonica",
+      "stage_position": "left",
+      "is_vocalist": true
+    },
+    {
+      "id": "p3",
+      "desc": "short dark hair, light grey t-shirt, red electric guitar, own mic",
+      "instrument": "guitar",
+      "stage_position": "right",
+      "is_vocalist": true
+    },
+    {
+      "id": "p4",
+      "desc": "drummer, long hair, red t-shirt with white ringer trim",
+      "instrument": "drums",
+      "stage_position": "rear",
+      "is_vocalist": false
+    },
+    {
+      "id": "p5",
+      "desc": "second drummer, curly dark hair, dark t-shirt",
+      "instrument": "drums",
+      "stage_position": "rear",
+      "is_vocalist": false
+    },
+    {
+      "id": "p6",
+      "desc": "curly-haired guitarist/bassist at stage right, dark t-shirt (only seen in silhouette)",
+      "instrument": "guitar/bass",
+      "stage_position": "right",
+      "is_vocalist": false
+    }
+  ],
+  "shots": [
+    {
+      "start": 0.0,
+      "end": 9.8
+    },
+    {
+      "start": 9.8,
+      "end": 24.8
+    },
+    {
+      "start": 24.8,
+      "end": 25.3
+    },
+    {
+      "start": 25.3,
+      "end": 27.4
+    },
+    {
+      "start": 27.4,
+      "end": 27.8
+    },
+    {
+      "start": 27.8,
+      "end": 32.6
+    },
+    {
+      "start": 32.6,
+      "end": 33.7
+    },
+    {
+      "start": 33.7,
+      "end": 37.9
+    },
+    {
+      "start": 37.9,
+      "end": 41.5
+    },
+    {
+      "start": 41.5,
+      "end": 51.5
+    },
+    {
+      "start": 51.5,
+      "end": 56.3
+    },
+    {
+      "start": 56.3,
+      "end": 60.4
+    },
+    {
+      "start": 60.4,
+      "end": 65.1
+    },
+    {
+      "start": 65.1,
+      "end": 66.0
+    },
+    {
+      "start": 66.0,
+      "end": 66.9
+    },
+    {
+      "start": 66.9,
+      "end": 68.7
+    },
+    {
+      "start": 68.7,
+      "end": 76.5
+    },
+    {
+      "start": 76.5,
+      "end": 77.6
+    },
+    {
+      "start": 77.6,
+      "end": 78.9
+    },
+    {
+      "start": 78.9,
+      "end": 80.5
+    },
+    {
+      "start": 80.5,
+      "end": 83.9
+    },
+    {
+      "start": 83.9,
+      "end": 84.5
+    },
+    {
+      "start": 84.5,
+      "end": 85.9
+    },
+    {
+      "start": 85.9,
+      "end": 87.5
+    },
+    {
+      "start": 87.5,
+      "end": 92.5
+    },
+    {
+      "start": 92.5,
+      "end": 93.9
+    },
+    {
+      "start": 93.9,
+      "end": 94.5
+    },
+    {
+      "start": 94.5,
+      "end": 95.1
+    },
+    {
+      "start": 95.1,
+      "end": 95.6
+    },
+    {
+      "start": 95.6,
+      "end": 98.1
+    },
+    {
+      "start": 98.1,
+      "end": 99.3
+    },
+    {
+      "start": 99.3,
+      "end": 99.9
+    },
+    {
+      "start": 99.9,
+      "end": 101.6
+    },
+    {
+      "start": 101.6,
+      "end": 103.9
+    },
+    {
+      "start": 103.9,
+      "end": 107.8
+    },
+    {
+      "start": 107.8,
+      "end": 108.5
+    },
+    {
+      "start": 108.5,
+      "end": 109.9
+    },
+    {
+      "start": 109.9,
+      "end": 110.6
+    },
+    {
+      "start": 110.6,
+      "end": 113.9
+    },
+    {
+      "start": 113.9,
+      "end": 116.3
+    },
+    {
+      "start": 116.3,
+      "end": 117.0
+    },
+    {
+      "start": 117.0,
+      "end": 117.7
+    },
+    {
+      "start": 117.7,
+      "end": 119.5
+    },
+    {
+      "start": 119.5,
+      "end": 121.5
+    },
+    {
+      "start": 121.5,
+      "end": 122.1
+    },
+    {
+      "start": 122.1,
+      "end": 122.9
+    },
+    {
+      "start": 122.9,
+      "end": 125.1
+    },
+    {
+      "start": 125.1,
+      "end": 126.8
+    },
+    {
+      "start": 126.8,
+      "end": 133.7
+    },
+    {
+      "start": 133.7,
+      "end": 138.5
+    },
+    {
+      "start": 138.5,
+      "end": 142.2
+    },
+    {
+      "start": 142.2,
+      "end": 145.3
+    },
+    {
+      "start": 145.3,
+      "end": 151.1
+    },
+    {
+      "start": 151.1,
+      "end": 151.4
+    },
+    {
+      "start": 151.4,
+      "end": 153.5
+    },
+    {
+      "start": 153.5,
+      "end": 155.9
+    },
+    {
+      "start": 155.9,
+      "end": 156.7
+    },
+    {
+      "start": 156.7,
+      "end": 166.0
+    },
+    {
+      "start": 166.0,
+      "end": 166.5
+    },
+    {
+      "start": 166.5,
+      "end": 166.9
+    },
+    {
+      "start": 166.9,
+      "end": 167.5
+    },
+    {
+      "start": 167.5,
+      "end": 167.9
+    },
+    {
+      "start": 167.9,
+      "end": 168.8
+    },
+    {
+      "start": 168.8,
+      "end": 169.2
+    },
+    {
+      "start": 169.2,
+      "end": 175.0
+    },
+    {
+      "start": 175.0,
+      "end": 180.8
+    },
+    {
+      "start": 180.8,
+      "end": 186.6
+    },
+    {
+      "start": 186.6,
+      "end": 190.7
+    },
+    {
+      "start": 190.7,
+      "end": 195.4
+    },
+    {
+      "start": 195.4,
+      "end": 198.2
+    },
+    {
+      "start": 198.2,
+      "end": 207.2
+    },
+    {
+      "start": 207.2,
+      "end": 210.3
+    },
+    {
+      "start": 210.3,
+      "end": 215.8
+    },
+    {
+      "start": 215.8,
+      "end": 221.7
+    },
+    {
+      "start": 221.7,
+      "end": 239.3
+    },
+    {
+      "start": 239.3,
+      "end": 241.1
+    },
+    {
+      "start": 241.1,
+      "end": 252.7
+    },
+    {
+      "start": 252.7,
+      "end": 264.4
+    },
+    {
+      "start": 264.4,
+      "end": 272.7
+    },
+    {
+      "start": 272.7,
+      "end": 275.7
+    },
+    {
+      "start": 275.7,
+      "end": 278.5
+    },
+    {
+      "start": 278.5,
+      "end": 287.7
+    },
+    {
+      "start": 287.7,
+      "end": 292.6
+    },
+    {
+      "start": 292.6,
+      "end": 295.3
+    },
+    {
+      "start": 295.3,
+      "end": 300.05
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "start": 0.0,
+      "end": 0.6,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.45,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "dark footage; p1 at centre mic ~43-49 s"
+    },
+    {
+      "id": "s2",
+      "start": 4.3,
+      "end": 6.5,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.45,
+      "evidence": "audio+visual",
+      "review": "accepted",
+      "notes": "dark footage; p1 at centre mic ~43-49 s"
+    },
+    {
+      "id": "s3",
+      "start": 18.4,
+      "end": 20.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.38,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "dark footage; p1 at centre mic ~43-49 s"
+    },
+    {
+      "id": "s4",
+      "start": 27.0,
+      "end": 28.3,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.38,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "dark footage; p1 at centre mic ~43-49 s"
+    },
+    {
+      "id": "s5",
+      "start": 30.7,
+      "end": 31.3,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.38,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "dark footage; p1 at centre mic ~43-49 s"
+    },
+    {
+      "id": "s6",
+      "start": 52.8,
+      "end": 54.0,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.38,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "dark footage; p1 at centre mic ~43-49 s"
+    },
+    {
+      "id": "s7",
+      "start": 55.9,
+      "end": 64.8,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.38,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "dark footage; p1 at centre mic ~43-49 s"
+    },
+    {
+      "id": "s8",
+      "start": 67.4,
+      "end": 68.3,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.45,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "dark footage; p1 at centre mic ~43-49 s"
+    },
+    {
+      "id": "s9",
+      "start": 81.0,
+      "end": 93.4,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.45,
+      "evidence": "audio+visual",
+      "review": "accepted",
+      "notes": "p1 silhouette at mic 85-91 s"
+    },
+    {
+      "id": "s10",
+      "start": 95.3,
+      "end": 101.1,
+      "person": "p2",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.45,
+      "evidence": "audio+visual",
+      "review": "accepted",
+      "notes": "p2 standing with handheld mic at 103 and 121 s"
+    },
+    {
+      "id": "s11",
+      "start": 103.2,
+      "end": 107.0,
+      "person": "p2",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.45,
+      "evidence": "audio+visual",
+      "review": "accepted",
+      "notes": "p2 standing with handheld mic at 103 and 121 s"
+    },
+    {
+      "id": "s12",
+      "start": 110.5,
+      "end": 113.2,
+      "person": "p2",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "false",
+      "confidence": 0.45,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p2 standing with handheld mic at 103 and 121 s"
+    },
+    {
+      "id": "s13",
+      "start": 116.3,
+      "end": 118.7,
+      "person": "p2",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "false",
+      "confidence": 0.45,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "p2 standing with handheld mic at 103 and 121 s"
+    },
+    {
+      "id": "s14",
+      "start": 119.4,
+      "end": 120.1,
+      "person": "p2",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.38,
+      "evidence": "audio+visual",
+      "review": "accepted",
+      "notes": "p2 standing with handheld mic at 103 and 121 s"
+    },
+    {
+      "id": "s15",
+      "start": 149.0,
+      "end": 149.5,
+      "person": "unknown",
+      "label": "sing",
+      "role": "unknown",
+      "on_screen": "unknown",
+      "confidence": 0.21,
+      "evidence": "audio",
+      "review": "unreviewed",
+      "notes": "brief vocal-stem activity, not attributed"
+    },
+    {
+      "id": "s16",
+      "start": 154.6,
+      "end": 156.1,
+      "person": "unknown",
+      "label": "sing",
+      "role": "unknown",
+      "on_screen": "unknown",
+      "confidence": 0.25,
+      "evidence": "audio",
+      "review": "unreviewed",
+      "notes": "brief vocal-stem activity, not attributed"
+    },
+    {
+      "id": "s17",
+      "start": 188.0,
+      "end": 189.5,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.38,
+      "evidence": "audio+visual",
+      "review": "accepted",
+      "notes": "quiet section, repeated ~4 s phrases; p1 silhouette at mic 193-205 s"
+    },
+    {
+      "id": "s18",
+      "start": 192.5,
+      "end": 196.6,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.45,
+      "evidence": "audio+visual",
+      "review": "accepted",
+      "notes": "quiet section, repeated ~4 s phrases; p1 silhouette at mic 193-205 s"
+    },
+    {
+      "id": "s19",
+      "start": 198.4,
+      "end": 202.0,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.45,
+      "evidence": "audio+visual",
+      "review": "accepted",
+      "notes": "quiet section, repeated ~4 s phrases; p1 silhouette at mic 193-205 s"
+    },
+    {
+      "id": "s20",
+      "start": 204.3,
+      "end": 208.0,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.45,
+      "evidence": "audio+visual",
+      "review": "accepted",
+      "notes": "quiet section, repeated ~4 s phrases; p1 silhouette at mic 193-205 s"
+    },
+    {
+      "id": "s21",
+      "start": 210.2,
+      "end": 214.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.45,
+      "evidence": "audio+visual",
+      "review": "accepted",
+      "notes": "quiet section, repeated ~4 s phrases; p1 silhouette at mic 193-205 s"
+    },
+    {
+      "id": "s22",
+      "start": 216.1,
+      "end": 219.7,
+      "person": "unknown",
+      "label": "sing",
+      "role": "unknown",
+      "on_screen": "unknown",
+      "confidence": 0.3,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "camera shows a short-haired guitarist (possibly p3) at a mic, not p1"
+    },
+    {
+      "id": "s23",
+      "start": 221.6,
+      "end": 225.6,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.45,
+      "evidence": "audio+visual",
+      "review": "accepted",
+      "notes": "quiet section, repeated ~4 s phrases; p1 silhouette at mic 193-205 s"
+    },
+    {
+      "id": "s24",
+      "start": 227.9,
+      "end": 240.0,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "unknown",
+      "confidence": 0.6,
+      "evidence": "audio+visual",
+      "review": "corrected",
+      "notes": "continuation of p1's repeated ~6 s phrases (s17-s23); 240-249 s was guitar/feedback noise, not voice"
+    },
+    {
+      "id": "s25",
+      "start": 251.6,
+      "end": 252.7,
+      "person": "unknown",
+      "label": "sing",
+      "role": "unknown",
+      "on_screen": "unknown",
+      "confidence": 0.25,
+      "evidence": "audio+visual",
+      "review": "rejected",
+      "notes": "p2 seen with harmonica-like object at mouth 241-250 s; may be harmonica not voice"
+    },
+    {
+      "id": "s26",
+      "start": 253.4,
+      "end": 255.8,
+      "person": "unknown",
+      "label": "sing",
+      "role": "unknown",
+      "on_screen": "unknown",
+      "confidence": 0.21,
+      "evidence": "audio+visual",
+      "review": "rejected",
+      "notes": "p2 seen with harmonica-like object at mouth 241-250 s; may be harmonica not voice"
+    },
+    {
+      "id": "s27",
+      "start": 279.7,
+      "end": 300.0,
+      "person": "p3",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.7,
+      "evidence": "audio+visual",
+      "review": "accepted",
+      "notes": "p3 framed singing at mic 289-299 s"
+    }
+  ]
+}

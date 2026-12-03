@@ -1,0 +1,476 @@
+{
+  "clip_id": "gd_03_shoreline1989",
+  "reviewer": "label-review-identity",
+  "round": 1,
+  "accept": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s16",
+    "s17",
+    "s23",
+    "s24",
+    "s25",
+    "s28",
+    "s42",
+    "s43",
+    "s45",
+    "s46"
+  ],
+  "changes": [
+    {
+      "cid": "identity-gd03-1",
+      "action": "modify",
+      "segment_id": "s44",
+      "set": {
+        "person": "p1",
+        "role": "lead",
+        "on_screen": "partial",
+        "confidence": 0.6,
+        "evidence": "audio+visual",
+        "notes": "p1 at his mic with mouth open/singing 242.5-245 s after a brief p3 shot at 242.0"
+      },
+      "reason": "Not unattributable: after a <0.5 s shot of the keyboardist, the camera holds on p1 at his mic visibly singing for the rest of the segment; no other singer is shown.",
+      "evidence": [
+        "frames 242.5, 242.9, 243.2, 243.8, 244.2, 244.5, 245.0: p1 (grey hair/beard, tinted glasses, dark t-shirt, blue strap) mouth open at mic",
+        "frame 242.0: brief keyboardist close-up"
+      ]
+    },
+    {
+      "cid": "identity-gd03-2",
+      "action": "add",
+      "segment": {
+        "start": 199.4,
+        "end": 202.2,
+        "person": "p1",
+        "label": "sing",
+        "role": "harmony",
+        "on_screen": "true",
+        "confidence": 0.5,
+        "evidence": "visual",
+        "notes": "two-shot: p1 singing at his own mic alongside p2"
+      },
+      "reason": "In the p2/p1 two-shot, p1 is also singing at his own mic, not just p2.",
+      "evidence": [
+        "frames 199.6, 200.8, 202.0: p1 at his mic with mouth open in each, simultaneous with p2 singing"
+      ]
+    },
+    {
+      "cid": "identity-gd03-3",
+      "action": "add",
+      "segment": {
+        "start": 146.0,
+        "end": 147.7,
+        "person": "p2",
+        "label": "sing",
+        "role": "harmony",
+        "on_screen": "true",
+        "confidence": 0.5,
+        "evidence": "visual",
+        "notes": "p2 sings at his mic during p1's verse (chorus/harmony line)"
+      },
+      "reason": "During s25 (p1 lead) the camera cuts to p2, who is clearly singing at his mic.",
+      "evidence": [
+        "frames 146.1, 146.5, 146.9, 147.2, 147.5: p2 (ponytail, dark tank top) mouth wide open at mic; p1 partly visible behind at left"
+      ]
+    },
+    {
+      "cid": "identity-gd03-4",
+      "action": "modify",
+      "segment_id": "s11",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "Shot is on the bassist (floral shirt) and then p2; p1 not in frame.",
+      "evidence": [
+        "frames 44.7, 45.4, 46.1: bassist with sunglasses, floral shirt; p2 at right at 46.1; no p1"
+      ]
+    },
+    {
+      "cid": "identity-gd03-5",
+      "action": "modify",
+      "segment_id": "s37",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "p2 is not visible at any point: drummer shots 205.5-210 s then p1 close-up.",
+      "evidence": [
+        "frames 205.7, 205.8, 207.0, 208.3, 208.8, 209.8: drummer in yellow shirt/sunglasses",
+        "frames 210.4, 211.0, 211.5: p1 close-up at his mic"
+      ]
+    },
+    {
+      "cid": "identity-gd03-6",
+      "action": "modify",
+      "segment_id": "s38",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "Whole segment is a close-up of the keyboardist p3; p2 not visible.",
+      "evidence": [
+        "frames 217.8, 219.3, 220.9: p3 close-up singing at his mic; no p2"
+      ]
+    },
+    {
+      "cid": "identity-gd03-7",
+      "action": "modify",
+      "segment_id": "s39",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p3 is in close-up at his mic for the whole segment.",
+      "evidence": [
+        "frames 217.8, 219.3, 220.9: p3 close-up, mouth at mic"
+      ]
+    },
+    {
+      "cid": "identity-gd03-8",
+      "action": "modify",
+      "segment_id": "s41",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p3 visible at his keyboard mic in the background of the p2 shot throughout.",
+      "evidence": [
+        "frames 223.9, 225.3, 226.7: p3 behind p2's shoulder at keyboard mic"
+      ]
+    },
+    {
+      "cid": "identity-gd03-9",
+      "action": "modify",
+      "segment_id": "s36",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p2 is in frame singing at his mic for the whole segment.",
+      "evidence": [
+        "frames 199.6, 200.8, 202.0, 223.9, 225.3, 226.7: p2 at mic, mouth open"
+      ]
+    },
+    {
+      "cid": "identity-gd03-10",
+      "action": "modify",
+      "segment_id": "s40",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p2 is in frame singing at his mic for the whole segment.",
+      "evidence": [
+        "frames 199.6, 200.8, 202.0, 223.9, 225.3, 226.7: p2 at mic, mouth open"
+      ]
+    },
+    {
+      "cid": "identity-gd03-11",
+      "action": "modify",
+      "segment_id": "s12",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame (medium shot, close-up, or from behind at his mic) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 96.2-116.0: p1 medium shots at mic",
+        "121.9-139.3: p1 close-up",
+        "150.9-162.3: p1 medium/close-up",
+        "171.6-179.1: p1 at mic",
+        "180.8-191.2: p1 from behind at mic facing crowd",
+        "193.2-196.6: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd03-12",
+      "action": "modify",
+      "segment_id": "s13",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame (medium shot, close-up, or from behind at his mic) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 96.2-116.0: p1 medium shots at mic",
+        "121.9-139.3: p1 close-up",
+        "150.9-162.3: p1 medium/close-up",
+        "171.6-179.1: p1 at mic",
+        "180.8-191.2: p1 from behind at mic facing crowd",
+        "193.2-196.6: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd03-13",
+      "action": "modify",
+      "segment_id": "s14",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame (medium shot, close-up, or from behind at his mic) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 96.2-116.0: p1 medium shots at mic",
+        "121.9-139.3: p1 close-up",
+        "150.9-162.3: p1 medium/close-up",
+        "171.6-179.1: p1 at mic",
+        "180.8-191.2: p1 from behind at mic facing crowd",
+        "193.2-196.6: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd03-14",
+      "action": "modify",
+      "segment_id": "s15",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame (medium shot, close-up, or from behind at his mic) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 96.2-116.0: p1 medium shots at mic",
+        "121.9-139.3: p1 close-up",
+        "150.9-162.3: p1 medium/close-up",
+        "171.6-179.1: p1 at mic",
+        "180.8-191.2: p1 from behind at mic facing crowd",
+        "193.2-196.6: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd03-15",
+      "action": "modify",
+      "segment_id": "s18",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame (medium shot, close-up, or from behind at his mic) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 96.2-116.0: p1 medium shots at mic",
+        "121.9-139.3: p1 close-up",
+        "150.9-162.3: p1 medium/close-up",
+        "171.6-179.1: p1 at mic",
+        "180.8-191.2: p1 from behind at mic facing crowd",
+        "193.2-196.6: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd03-16",
+      "action": "modify",
+      "segment_id": "s19",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame (medium shot, close-up, or from behind at his mic) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 96.2-116.0: p1 medium shots at mic",
+        "121.9-139.3: p1 close-up",
+        "150.9-162.3: p1 medium/close-up",
+        "171.6-179.1: p1 at mic",
+        "180.8-191.2: p1 from behind at mic facing crowd",
+        "193.2-196.6: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd03-17",
+      "action": "modify",
+      "segment_id": "s20",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame (medium shot, close-up, or from behind at his mic) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 96.2-116.0: p1 medium shots at mic",
+        "121.9-139.3: p1 close-up",
+        "150.9-162.3: p1 medium/close-up",
+        "171.6-179.1: p1 at mic",
+        "180.8-191.2: p1 from behind at mic facing crowd",
+        "193.2-196.6: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd03-18",
+      "action": "modify",
+      "segment_id": "s21",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame (medium shot, close-up, or from behind at his mic) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 96.2-116.0: p1 medium shots at mic",
+        "121.9-139.3: p1 close-up",
+        "150.9-162.3: p1 medium/close-up",
+        "171.6-179.1: p1 at mic",
+        "180.8-191.2: p1 from behind at mic facing crowd",
+        "193.2-196.6: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd03-19",
+      "action": "modify",
+      "segment_id": "s22",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame (medium shot, close-up, or from behind at his mic) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 96.2-116.0: p1 medium shots at mic",
+        "121.9-139.3: p1 close-up",
+        "150.9-162.3: p1 medium/close-up",
+        "171.6-179.1: p1 at mic",
+        "180.8-191.2: p1 from behind at mic facing crowd",
+        "193.2-196.6: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd03-20",
+      "action": "modify",
+      "segment_id": "s26",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame (medium shot, close-up, or from behind at his mic) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 96.2-116.0: p1 medium shots at mic",
+        "121.9-139.3: p1 close-up",
+        "150.9-162.3: p1 medium/close-up",
+        "171.6-179.1: p1 at mic",
+        "180.8-191.2: p1 from behind at mic facing crowd",
+        "193.2-196.6: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd03-21",
+      "action": "modify",
+      "segment_id": "s27",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame (medium shot, close-up, or from behind at his mic) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 96.2-116.0: p1 medium shots at mic",
+        "121.9-139.3: p1 close-up",
+        "150.9-162.3: p1 medium/close-up",
+        "171.6-179.1: p1 at mic",
+        "180.8-191.2: p1 from behind at mic facing crowd",
+        "193.2-196.6: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd03-22",
+      "action": "modify",
+      "segment_id": "s29",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame (medium shot, close-up, or from behind at his mic) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 96.2-116.0: p1 medium shots at mic",
+        "121.9-139.3: p1 close-up",
+        "150.9-162.3: p1 medium/close-up",
+        "171.6-179.1: p1 at mic",
+        "180.8-191.2: p1 from behind at mic facing crowd",
+        "193.2-196.6: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd03-23",
+      "action": "modify",
+      "segment_id": "s30",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame (medium shot, close-up, or from behind at his mic) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 96.2-116.0: p1 medium shots at mic",
+        "121.9-139.3: p1 close-up",
+        "150.9-162.3: p1 medium/close-up",
+        "171.6-179.1: p1 at mic",
+        "180.8-191.2: p1 from behind at mic facing crowd",
+        "193.2-196.6: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd03-24",
+      "action": "modify",
+      "segment_id": "s31",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame (medium shot, close-up, or from behind at his mic) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 96.2-116.0: p1 medium shots at mic",
+        "121.9-139.3: p1 close-up",
+        "150.9-162.3: p1 medium/close-up",
+        "171.6-179.1: p1 at mic",
+        "180.8-191.2: p1 from behind at mic facing crowd",
+        "193.2-196.6: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd03-25",
+      "action": "modify",
+      "segment_id": "s32",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame (medium shot, close-up, or from behind at his mic) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 96.2-116.0: p1 medium shots at mic",
+        "121.9-139.3: p1 close-up",
+        "150.9-162.3: p1 medium/close-up",
+        "171.6-179.1: p1 at mic",
+        "180.8-191.2: p1 from behind at mic facing crowd",
+        "193.2-196.6: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd03-26",
+      "action": "modify",
+      "segment_id": "s33",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame (medium shot, close-up, or from behind at his mic) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 96.2-116.0: p1 medium shots at mic",
+        "121.9-139.3: p1 close-up",
+        "150.9-162.3: p1 medium/close-up",
+        "171.6-179.1: p1 at mic",
+        "180.8-191.2: p1 from behind at mic facing crowd",
+        "193.2-196.6: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd03-27",
+      "action": "modify",
+      "segment_id": "s34",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame (medium shot, close-up, or from behind at his mic) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 96.2-116.0: p1 medium shots at mic",
+        "121.9-139.3: p1 close-up",
+        "150.9-162.3: p1 medium/close-up",
+        "171.6-179.1: p1 at mic",
+        "180.8-191.2: p1 from behind at mic facing crowd",
+        "193.2-196.6: p1 medium shot"
+      ]
+    },
+    {
+      "cid": "identity-gd03-28",
+      "action": "modify",
+      "segment_id": "s35",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame (medium shot, close-up, or from behind at his mic) for the whole segment; 'partial' understates it.",
+      "evidence": [
+        "frames 96.2-116.0: p1 medium shots at mic",
+        "121.9-139.3: p1 close-up",
+        "150.9-162.3: p1 medium/close-up",
+        "171.6-179.1: p1 at mic",
+        "180.8-191.2: p1 from behind at mic facing crowd",
+        "193.2-196.6: p1 medium shot"
+      ]
+    }
+  ]
+}

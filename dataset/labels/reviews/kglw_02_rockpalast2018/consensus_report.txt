@@ -1,0 +1,15 @@
+clip kglw_02_rockpalast2018: reviewers r1=['label-review-harmony', 'label-review-identity', 'label-review-timing'] r2=['label-review-harmony', 'label-review-identity', 'label-review-timing']
+WITHDRAWN by author: identity-kglw02-2
+  harmony-kglw02-1 modify            votes=3 PASS  (p2 sings this passage himself (harmonica not in hand). p1 is not at his mic, so p2 is the lead.)
+  harmony-kglw02-2 add               votes=2 PASS  (Second singer: p2 stands at the front-left mic with his face on it while p1 is at the centre mic. At 179-180 s p1 has stepped away from his mic while vocals continue, so p2 is at least a co-singer here.)
+  identity-kglw02-1 modify            votes=3 PASS  (Attributable: the whole segment is on p1 (guitar/torso close-up with his Metallica shirt, then his face at the mic with mouth open).)
+  identity-kglw02-2 add               votes=1 fail  (p3 is shown singing into his mic during s4, a second voice the label leaves out.)
+  identity-kglw02-3 modify            votes=3 PASS  (The whole segment is a close-up of the red keyboard and p2's hands; p1 not in frame.)
+  identity-kglw02-4 modify            votes=3 PASS  (The whole segment is a close-up of the red keyboard and p2's hands; p1 not in frame.)
+  identity-kglw02-5 modify            votes=3 PASS  (p1 is in close-up at his mic for the whole segment.)
+  identity-kglw02-6 modify            votes=3 PASS  (p1 is in close-up at his mic for the whole segment.)
+  timing-kglw02-1 delete            votes=3 PASS  (harmonica solo, not voice: Demucs put p2's harmonica into the vocal stem)
+  timing-kglw02-2 delete            votes=3 PASS  (harmonica, not voice)
+  timing-kglw02-3 delete            votes=3 PASS  (most likely harmonica: same flat, chordal low-level tone as the harmonica at 185-190 s, and the lead singer is away from his mic)
+  timing-kglw02-4 modify            votes=3 PASS  (vocal onset is about 0.4 s earlier than labeled)
+result: accepted=15, corrected=8, rejected=3, unreviewed=1

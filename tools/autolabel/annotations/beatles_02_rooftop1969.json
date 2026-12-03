@@ -1,0 +1,22 @@
+{
+ "notes": "Rooftop concert film 1969, daylight, many cutaways to onlookers and the street, so singers are often off screen. 0-72 s: p1 sings lead (seen singing 52-64 s). 84-106 s: p1 and p2 both framed singing at their mics (strongest two-voice stretch). 106-140 s: p2 sings lead. 140-155 s: p3 framed singing at his mic (140-148 s), entered as harmony on p2's lead. 155-205 s: song continues over street footage (audio-only attribution to p2). 205-217 s p2; 217-252 s p1 lead with p2 on two-voice lines; 253-270 s p2 lead. 285-300 s street footage, unattributed.",
+ "performers": [
+  {"id": "p1", "desc": "long dark hair, full beard, dark suit jacket over light-blue shirt, violin-shaped bass", "instrument": "bass", "stage_position": "left", "is_vocalist": true},
+  {"id": "p2", "desc": "long hair, round wire glasses, brown fur coat, cream hollow-body electric guitar", "instrument": "guitar", "stage_position": "center", "is_vocalist": true},
+  {"id": "p3", "desc": "long hair, moustache, black fur coat, red shirt, light-green trousers, dark solid-body guitar", "instrument": "guitar", "stage_position": "right", "is_vocalist": true},
+  {"id": "p4", "desc": "drummer, red shiny raincoat, moustache", "instrument": "drums", "stage_position": "rear", "is_vocalist": false}
+ ],
+ "view": ["0-4.9:-", "4.9-9.5:p3", "9.5-14.7:p1,p2", "14.7-22:p4", "22-27.2:p1,p2", "27.2-36.7:-", "36.7-41.8:p4", "41.8-46.4:-", "46.4-50:p3", "50-65.7:p1,p2,p4", "65.7-69:p4", "69-73:p1", "73-76.1:p1,p2,p3,p4", "76.1-84.3:-", "84.3-105:p1,p2,p4", "105-115:p2", "115-119.4:-", "119.4-133.1:p1,p2,p3", "133.1-138.5:p2", "138.5-150:p3", "150-156.7:p2,p3", "156.7-203.2:-", "203.2-217.1:p2", "217.1-240.2:p1,p2,p3", "240.2-249:p1", "249-252.7:p4", "252.7-270.6:p2", "270.6-300.01:-"],
+ "rules": [
+  {"start": 0, "end": 73, "assign": [{"person": "p1", "label": "sing", "role": "lead", "confidence": 0.55, "evidence": "audio+visual", "notes": "p1 seen singing at mic 52-64 s; elsewhere cutaways"}]},
+  {"start": 84, "end": 106, "assign": [{"person": "p2", "label": "sing", "role": "lead", "confidence": 0.65, "evidence": "audio+visual", "notes": "p1 and p2 both singing at their mics 85-104 s"}, {"person": "p1", "label": "sing", "role": "harmony", "confidence": 0.6, "evidence": "audio+visual", "notes": "p1 and p2 both singing at their mics 85-104 s; two-voice detector H~0.6-0.7"}]},
+  {"start": 106, "end": 140, "assign": [{"person": "p2", "label": "sing", "role": "lead", "confidence": 0.75, "evidence": "audio+visual", "notes": "p2 close-ups singing 106-112, 133-137 s"}]},
+  {"start": 140, "end": 155, "assign": [{"person": "p2", "label": "sing", "role": "lead", "confidence": 0.5, "evidence": "audio", "notes": "camera on p3; p2 assumed to continue lead"}, {"person": "p3", "label": "sing", "role": "harmony", "confidence": 0.6, "evidence": "audio+visual", "notes": "p3 framed singing at his mic 140-148 s; two-voice detector H~0.5-0.8"}]},
+  {"start": 155, "end": 204, "assign": [{"person": "p2", "label": "sing", "role": "lead", "confidence": 0.4, "evidence": "audio", "notes": "street cutaways; attribution from the surrounding song only"}]},
+  {"start": 204, "end": 217, "assign": [{"person": "p2", "label": "sing", "role": "lead", "confidence": 0.75, "evidence": "audio+visual", "notes": "p2 framed singing 205-212 s"}]},
+  {"start": 217, "end": 252, "assign": [{"person": "p1", "label": "sing", "role": "lead", "confidence": 0.6, "evidence": "audio+visual", "notes": "p1 singing at mic 223-236 s"}]},
+  {"start": 217, "end": 221, "assign": [{"person": "p2", "label": "sing", "role": "harmony", "confidence": 0.45, "evidence": "audio+visual", "notes": "two-voice detector; p2 at his mic"}]},
+  {"start": 235, "end": 239, "assign": [{"person": "p2", "label": "sing", "role": "harmony", "confidence": 0.45, "evidence": "audio+visual", "notes": "two-voice detector; p2 at his mic"}]},
+  {"start": 252, "end": 271, "assign": [{"person": "p2", "label": "sing", "role": "lead", "confidence": 0.8, "evidence": "audio+visual", "notes": "p2 framed singing 253-269 s"}]}
+ ]
+}

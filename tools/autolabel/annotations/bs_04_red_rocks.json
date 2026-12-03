@@ -1,0 +1,19 @@
+{
+ "notes": "Red Rocks daytime, quartet (no fiddle seen). p1 sings lead throughout. Two-voice detector is strong on choruses (28-40, 173-184, 216-227, 287-298 s). p2 (banjo) is at his mic with mouth open at 37-40 s and at 181-184 and 223-227 s, so he is given harmony there; chorus voices in close-ups of p1 only (28-36, 287-298 s) are left as unknown. 51-58 s is p1 talking after a song (low accompaniment); 58-73 s wide shots / crowd cheering dropped.",
+ "performers": [
+  {"id": "p1", "desc": "long light-brown hair, tie-dye long-sleeve shirt, olive trousers, tattooed forearm, acoustic guitar", "instrument": "guitar", "stage_position": "center", "is_vocalist": true},
+  {"id": "p2", "desc": "long dark hair and beard, orange/green tie-dye t-shirt, jeans, banjo, own mic", "instrument": "banjo", "stage_position": "right", "is_vocalist": true},
+  {"id": "p3", "desc": "short dark hair, beard, dark purple graphic t-shirt, upright bass, own mic", "instrument": "bass", "stage_position": "left", "is_vocalist": false},
+  {"id": "p4", "desc": "beard, purple patterned long-sleeve shirt, mandolin", "instrument": "mandolin", "stage_position": "left", "is_vocalist": false}
+ ],
+ "view": ["0-20.3:p1,p2,p3,p4", "20.3-34.5:p1", "34.5-41.5:p1,p2", "41.5-73.8:p1,p2,p3,p4", "73.8-88:-", "88-95.4:p1,p2,p3,p4", "136.5-152.1:p1,p2,p3", "152.1-173.6:p1", "173.6-193:p1,p2,p3,p4", "193-195:p1,p2", "195-202.5:p2", "202.5-227.5:p1,p2,p3,p4", "227.5-240:p1", "240-248.4:p1,p2", "248.4-266:p1,p2,p3,p4", "266-277:p2", "277-284.5:p1,p2,p3", "284.5-300.07:p1"],
+ "rules": [
+  {"start": 0, "end": 41, "assign": [{"person": "p1", "label": "sing", "role": "lead", "confidence": 0.85, "evidence": "audio+visual", "notes": "p1 framed singing 25-41 s"}]},
+  {"start": 36, "end": 40.2, "assign": [{"person": "p2", "label": "sing", "role": "harmony", "confidence": 0.5, "evidence": "audio+visual", "notes": "p2 at his mic, mouth open 37-40 s; two-voice detector H~0.5"}]},
+  {"start": 50, "end": 58.5, "keep": true, "no_auto_harmony": true, "assign": [{"person": "p1", "label": "speech", "confidence": 0.35, "evidence": "audio+visual", "notes": "after the song; p1 turns to mic, accompaniment silent; may be crowd noise"}]},
+  {"start": 58.5, "end": 74, "drop": true},
+  {"start": 140, "end": 300.07, "assign": [{"person": "p1", "label": "sing", "role": "lead", "confidence": 0.85, "evidence": "audio+visual", "notes": "p1 framed singing at centre mic"}]},
+  {"start": 173, "end": 184.5, "assign": [{"person": "p2", "label": "sing", "role": "harmony", "confidence": 0.45, "evidence": "audio+visual", "notes": "chorus, two-voice detector H~0.6; wide shot, p2 at his mic"}]},
+  {"start": 216, "end": 227.5, "assign": [{"person": "p2", "label": "sing", "role": "harmony", "confidence": 0.5, "evidence": "audio+visual", "notes": "chorus, two-voice detector H~0.66; p2 at his mic 223-227 s"}]}
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "clip_id": "gd_01_winterland1974",
+ "reviewer": "label-review-timing",
+ "round": 1,
+ "accept": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7",
+  "s8",
+  "s9",
+  "s10",
+  "s11",
+  "s12",
+  "s13",
+  "s14",
+  "s15",
+  "s16",
+  "s17",
+  "s18",
+  "s19",
+  "s20",
+  "s21",
+  "s22",
+  "s23",
+  "s24",
+  "s25",
+  "s26",
+  "s27",
+  "s28"
+ ],
+ "changes": [
+  {
+   "cid": "timing-gd01-1",
+   "action": "modify",
+   "segment_id": "s29",
+   "set": {
+    "start": 283.9,
+    "end": 292.4,
+    "person": "p1",
+    "role": "lead",
+    "on_screen": "true",
+    "confidence": 0.75,
+    "evidence": "audio+visual",
+    "notes": "p1 close-up singing at mic 284.5-292.5 s"
+   },
+   "reason": "this is real lead singing by p1, not bleed, and the boundaries follow the sung phrase",
+   "evidence": [
+    "frames 284.5-292.5 s (every 1 s): p1 in close-up at his mic, mouth open and moving",
+    "vocal-stem spectrogram 280-300 s (viz_vocals_280_300.png): clear sung harmonics with glides, starting at 283.9 s and ending at ~292.4 s"
+   ]
+  }
+ ]
+}

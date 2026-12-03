@@ -1,0 +1,14 @@
+dataset/videos/
+*.mp4
+.venv/
+work/
+weights/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+__pycache__/
+*.pyc
+.claude/settings.local.json
+Scott _ JamCut Vocal Detector - Project.md
+*.egg-info/

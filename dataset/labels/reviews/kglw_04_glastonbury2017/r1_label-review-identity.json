@@ -1,0 +1,196 @@
+{
+  "clip_id": "kglw_04_glastonbury2017",
+  "reviewer": "label-review-identity",
+  "round": 1,
+  "accept": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s8",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s19",
+    "s21",
+    "s22",
+    "s23",
+    "s28",
+    "s29"
+  ],
+  "changes": [
+    {
+      "cid": "identity-kglw04-1",
+      "action": "modify",
+      "segment_id": "s24",
+      "set": {
+        "person": "p2",
+        "role": "lead",
+        "on_screen": "true",
+        "confidence": 0.5,
+        "evidence": "audio+visual",
+        "notes": "p2 (long dark hair, navy shirt) standing at his DX7 mic with mouth on the mic throughout 218-229 s; p1 only small in the far background"
+      },
+      "reason": "Likely wrong person: for all of 218-229 s the camera frames p2 singing into his own mic at the Yamaha DX7, continuing his lead from 188-199 s. p1 is a small background figure with no visible vocalizing. The labeler's own note says p1's mouth was 'not clearly open'.",
+      "evidence": [
+        "zoomed frames 219.6, 222.8, 225.0: p2's mouth on his mic, head angled into it",
+        "frames 218.6, 219.4, 220.3, 221.6, 222.4, 223.3, 224.5, 225.4, 226.3, 228.8: same shot, p2 foreground at mic, p1 background right"
+      ]
+    },
+    {
+      "cid": "identity-kglw04-2",
+      "action": "modify",
+      "segment_id": "s25",
+      "set": {
+        "person": "p2",
+        "role": "lead",
+        "on_screen": "true",
+        "confidence": 0.5,
+        "evidence": "audio+visual",
+        "notes": "p2 (long dark hair, navy shirt) standing at his DX7 mic with mouth on the mic throughout 218-229 s; p1 only small in the far background"
+      },
+      "reason": "Likely wrong person: for all of 218-229 s the camera frames p2 singing into his own mic at the Yamaha DX7, continuing his lead from 188-199 s. p1 is a small background figure with no visible vocalizing. The labeler's own note says p1's mouth was 'not clearly open'.",
+      "evidence": [
+        "zoomed frames 219.6, 222.8, 225.0: p2's mouth on his mic, head angled into it",
+        "frames 218.6, 219.4, 220.3, 221.6, 222.4, 223.3, 224.5, 225.4, 226.3, 228.8: same shot, p2 foreground at mic, p1 background right"
+      ]
+    },
+    {
+      "cid": "identity-kglw04-3",
+      "action": "modify",
+      "segment_id": "s26",
+      "set": {
+        "person": "p2",
+        "role": "lead",
+        "on_screen": "true",
+        "confidence": 0.5,
+        "evidence": "audio+visual",
+        "notes": "p2 (long dark hair, navy shirt) standing at his DX7 mic with mouth on the mic throughout 218-229 s; p1 only small in the far background"
+      },
+      "reason": "Likely wrong person: for all of 218-229 s the camera frames p2 singing into his own mic at the Yamaha DX7, continuing his lead from 188-199 s. p1 is a small background figure with no visible vocalizing. The labeler's own note says p1's mouth was 'not clearly open'.",
+      "evidence": [
+        "zoomed frames 219.6, 222.8, 225.0: p2's mouth on his mic, head angled into it",
+        "frames 218.6, 219.4, 220.3, 221.6, 222.4, 223.3, 224.5, 225.4, 226.3, 228.8: same shot, p2 foreground at mic, p1 background right"
+      ]
+    },
+    {
+      "cid": "identity-kglw04-4",
+      "action": "modify",
+      "segment_id": "s27",
+      "set": {
+        "person": "p2",
+        "role": "lead",
+        "on_screen": "true",
+        "confidence": 0.5,
+        "evidence": "audio+visual",
+        "notes": "p2 (long dark hair, navy shirt) standing at his DX7 mic with mouth on the mic throughout 218-229 s; p1 only small in the far background"
+      },
+      "reason": "Likely wrong person: for all of 218-229 s the camera frames p2 singing into his own mic at the Yamaha DX7, continuing his lead from 188-199 s. p1 is a small background figure with no visible vocalizing. The labeler's own note says p1's mouth was 'not clearly open'.",
+      "evidence": [
+        "zoomed frames 219.6, 222.8, 225.0: p2's mouth on his mic, head angled into it",
+        "frames 218.6, 219.4, 220.3, 221.6, 222.4, 223.3, 224.5, 225.4, 226.3, 228.8: same shot, p2 foreground at mic, p1 background right"
+      ]
+    },
+    {
+      "cid": "identity-kglw04-5",
+      "action": "modify",
+      "segment_id": "s20",
+      "set": {
+        "on_screen": "false"
+      },
+      "reason": "Shot is from behind the drummer in the red t-shirt; p1 not identifiable in frame.",
+      "evidence": [
+        "frame 204.7: drummer from behind, guitarist (not p1) at left"
+      ]
+    },
+    {
+      "cid": "identity-kglw04-6",
+      "action": "modify",
+      "segment_id": "s18",
+      "set": {
+        "on_screen": "partial"
+      },
+      "reason": "The person is not visible for the whole segment.",
+      "evidence": [
+        "s18: frame 188.2 shows drummer/bassist/p4 only, p2 appears from 192.8",
+        "s30: frames 271.0 drummer and 276.6 wide shot before p4 close-up at 282.3",
+        "s9: frame 104.2 is a p1 close-up before p2 shots at 109.0/113.8",
+        "s5: frozen still ends, wide shot at 52.5/56.3"
+      ]
+    },
+    {
+      "cid": "identity-kglw04-7",
+      "action": "modify",
+      "segment_id": "s30",
+      "set": {
+        "on_screen": "partial"
+      },
+      "reason": "The person is not visible for the whole segment.",
+      "evidence": [
+        "s18: frame 188.2 shows drummer/bassist/p4 only, p2 appears from 192.8",
+        "s30: frames 271.0 drummer and 276.6 wide shot before p4 close-up at 282.3",
+        "s9: frame 104.2 is a p1 close-up before p2 shots at 109.0/113.8",
+        "s5: frozen still ends, wide shot at 52.5/56.3"
+      ]
+    },
+    {
+      "cid": "identity-kglw04-8",
+      "action": "modify",
+      "segment_id": "s9",
+      "set": {
+        "on_screen": "partial"
+      },
+      "reason": "The person is not visible for the whole segment.",
+      "evidence": [
+        "s18: frame 188.2 shows drummer/bassist/p4 only, p2 appears from 192.8",
+        "s30: frames 271.0 drummer and 276.6 wide shot before p4 close-up at 282.3",
+        "s9: frame 104.2 is a p1 close-up before p2 shots at 109.0/113.8",
+        "s5: frozen still ends, wide shot at 52.5/56.3"
+      ]
+    },
+    {
+      "cid": "identity-kglw04-9",
+      "action": "modify",
+      "segment_id": "s5",
+      "set": {
+        "on_screen": "partial"
+      },
+      "reason": "The person is not visible for the whole segment.",
+      "evidence": [
+        "s18: frame 188.2 shows drummer/bassist/p4 only, p2 appears from 192.8",
+        "s30: frames 271.0 drummer and 276.6 wide shot before p4 close-up at 282.3",
+        "s9: frame 104.2 is a p1 close-up before p2 shots at 109.0/113.8",
+        "s5: frozen still ends, wide shot at 52.5/56.3"
+      ]
+    },
+    {
+      "cid": "identity-kglw04-10",
+      "action": "modify",
+      "segment_id": "s6",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "Not 'wide shots only': p1 is clearly framed at his mic in a medium stage shot for the whole segment.",
+      "evidence": [
+        "frames 63.1 (wide), 64.0 (full-res), 64.7, 66.2, 67.4, 67.5: p1 (long curly hair, black tee) at mic, mouth at mic"
+      ]
+    },
+    {
+      "cid": "identity-kglw04-11",
+      "action": "modify",
+      "segment_id": "s7",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "Not 'wide shots only': p1 is clearly framed at his mic in a medium stage shot for the whole segment.",
+      "evidence": [
+        "frames 63.1 (wide), 64.0 (full-res), 64.7, 66.2, 67.4, 67.5: p1 (long curly hair, black tee) at mic, mouth at mic"
+      ]
+    }
+  ]
+}

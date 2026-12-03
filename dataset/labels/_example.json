@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "clip_id": "_example",
+  "video": {"file": "videos/_example.mp4", "duration_s": 300.0, "fps": 25, "width": 1280, "height": 720},
+  "generator": {
+    "kind": "ai",
+    "name": "example-only",
+    "models": [],
+    "created_at": "2026-12-03T12:00:00Z",
+    "params": {}
+  },
+  "performers": [
+    {"id": "p1", "desc": "blonde woman, white jumpsuit", "instrument": "none", "stage_position": "left", "is_vocalist": true},
+    {"id": "p2", "desc": "red-haired woman, black dress", "instrument": "none", "stage_position": "right", "is_vocalist": true},
+    {"id": "p3", "desc": "bearded man, acoustic guitar", "instrument": "guitar", "stage_position": "rear", "is_vocalist": false}
+  ],
+  "shots": [
+    {"start": 0.0, "end": 7.3},
+    {"start": 7.3, "end": 120.0},
+    {"start": 120.0, "end": 300.0}
+  ],
+  "segments": [
+    {"id": "s1", "start": 12.4, "end": 31.0, "person": "p1", "label": "sing", "role": "lead", "on_screen": "true", "confidence": 0.86, "evidence": "audio+visual", "review": "unreviewed", "notes": ""},
+    {"id": "s2", "start": 24.8, "end": 31.0, "person": "p2", "label": "sing", "role": "harmony", "on_screen": "false", "confidence": 0.61, "evidence": "audio", "review": "unreviewed", "notes": "camera on p1 during harmony"},
+    {"id": "s3", "start": 95.2, "end": 99.0, "person": "p3", "label": "speech", "on_screen": "true", "confidence": 0.92, "evidence": "audio+visual", "review": "accepted", "notes": ""},
+    {"id": "s4", "start": 140.0, "end": 152.5, "person": "crowd", "label": "crowd_sing", "on_screen": "partial", "confidence": 0.55, "evidence": "audio", "review": "unreviewed", "notes": ""},
+    {"id": "s5", "start": 200.0, "end": 204.0, "person": "unknown", "label": "sing", "role": "unknown", "on_screen": "unknown", "confidence": 0.4, "evidence": "audio", "review": "unreviewed", "notes": ""}
+  ]
+}

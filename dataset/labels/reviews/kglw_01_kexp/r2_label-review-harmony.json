@@ -1,0 +1,21 @@
+{
+ "clip_id": "kglw_01_kexp",
+ "reviewer": "label-review-harmony",
+ "round": 2,
+ "votes": {
+  "timing-kglw01-1": "agree",
+  "timing-kglw01-2": "agree",
+  "identity-kglw01-1": "disagree",
+  "identity-kglw01-2": "disagree",
+  "identity-kglw01-3": "agree",
+  "identity-kglw01-4": "agree",
+  "identity-kglw01-5": "agree",
+  "identity-kglw01-6": "agree",
+  "identity-kglw01-7": "agree",
+  "identity-kglw01-8": "agree"
+ },
+ "comments": {
+  "identity-kglw01-1": "Agree it's p2, and agree on_screen partial (cut to drummer at 58.6 s). But role should be lead, not unknown: p2 sings this traded line alone (2-voice share is low here). Voting against so the role doesn't tie with harmony-kglw01-3.",
+  "identity-kglw01-2": "p4 is the singer. Frame 50.2 s shows p4 at his mic with mouth open (your own frames 50.0/50.5 show the same). This is a traded verse line in Ice V, so it is p4 lead, not unknown. See harmony-kglw01-1."
+ }
+}

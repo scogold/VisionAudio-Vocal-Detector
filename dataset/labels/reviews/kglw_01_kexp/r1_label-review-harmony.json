@@ -1,0 +1,96 @@
+{
+ "clip_id": "kglw_01_kexp",
+ "reviewer": "label-review-harmony",
+ "round": 1,
+ "accept": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s10",
+  "s11",
+  "s12",
+  "s13"
+ ],
+ "changes": [
+  {
+   "cid": "harmony-kglw01-1",
+   "action": "modify",
+   "segment_id": "s7",
+   "set": {
+    "person": "p4",
+    "role": "lead",
+    "on_screen": "true",
+    "confidence": 0.7
+   },
+   "reason": "Ice V trades verse lines between singers. This line is sung by p4 (blond, black tee with green print, offset guitar), not p3. p4 has his own mic.",
+   "evidence": [
+    "frame 50.2 s (work/review/kglw_01_kexp/harmony/tile_47.9.jpg): p4 at mic, mouth open",
+    "frames 47.9-49.3 s: p4 framed (chest down); p3 not on screen"
+   ]
+  },
+  {
+   "cid": "harmony-kglw01-2",
+   "action": "modify",
+   "segment_id": "s8",
+   "set": {
+    "role": "lead",
+    "on_screen": "true",
+    "confidence": 0.75
+   },
+   "reason": "p3 confirmed singing this line alone (traded verse), so the role is lead.",
+   "evidence": [
+    "frames 53.5, 54.3 s: p3 singing at mic, mouth open"
+   ]
+  },
+  {
+   "cid": "harmony-kglw01-3",
+   "action": "modify",
+   "segment_id": "s9",
+   "set": {
+    "person": "p2",
+    "role": "lead",
+    "on_screen": "true",
+    "confidence": 0.7
+   },
+   "reason": "This traded line is sung by p2 (red shirt, sax), not p3.",
+   "evidence": [
+    "frames 57.0, 57.8 s: p2 at his mic, mouth open"
+   ]
+  },
+  {
+   "cid": "harmony-kglw01-4",
+   "action": "modify_performer",
+   "performer_id": "p4",
+   "set": {
+    "is_vocalist": true
+   },
+   "reason": "p4 sings a verse line (s7).",
+   "evidence": [
+    "frame 50.2 s"
+   ]
+  },
+  {
+   "cid": "harmony-kglw01-5",
+   "action": "delete",
+   "segment_id": "s14",
+   "reason": "No voice: the vocal stem has no harmonic structure at 163.5 s, and the only person on screen is the drummer, mouth closed.",
+   "evidence": [
+    "spectrogram 162-169 s (spec_162.png): empty at 163.5",
+    "frames 163.0-164.2 s: drummer only"
+   ]
+  },
+  {
+   "cid": "harmony-kglw01-6",
+   "action": "delete",
+   "segment_id": "s15",
+   "reason": "No voice: 167.2-167.9 s is broadband noise with no harmonic lines, and p1 is looking down at his guitar, away from the mic.",
+   "evidence": [
+    "spec_162.png",
+    "frames 166.8, 167.4, 168.0 s"
+   ]
+  }
+ ]
+}

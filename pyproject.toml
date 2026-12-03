@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vocaldetector"
+version = "0.1.0"
+description = "Detect when someone is singing in a performance video, and who."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy", "scipy", "soundfile", "pyyaml",
+  "torch", "torchaudio", "demucs", "torchcrepe", "transformers",
+  "scikit-learn",
+]
+
+[project.optional-dependencies]
+deploy = ["modal", "fastapi", "httpx", "yt-dlp"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+vocaldetector = ["config.yaml"]

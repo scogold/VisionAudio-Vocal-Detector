@@ -1,0 +1,15 @@
+{
+ "notes": "Winterland 1974 pro-shot film, dark coloured lighting. Single lead vocalist (p1) at mic throughout the sung part (~0-191 s); 192-282 s is an instrumental jam (guitarists, keyboard, disco ball) and the weak vocal-stem detections there were judged to be instrument bleed and dropped. Stage positions are from the audience's view.",
+ "performers": [
+  {"id": "p1", "desc": "curly dark hair, full dark beard, glasses, dark blue t-shirt, electric guitar with inlaid fretboard", "instrument": "guitar", "stage_position": "left", "is_vocalist": true},
+  {"id": "p2", "desc": "short light-brown hair and beard, white t-shirt, red/brown guitar or bass with fuzzy red strap", "instrument": "guitar/bass", "stage_position": "center", "is_vocalist": false},
+  {"id": "p3", "desc": "longer brown hair, light pink/white long-sleeve shirt, guitar", "instrument": "guitar", "stage_position": "right", "is_vocalist": false},
+  {"id": "p4", "desc": "long dark hair and beard, light shirt, grand piano", "instrument": "piano", "stage_position": "rear", "is_vocalist": false},
+  {"id": "p5", "desc": "drummer, dark hair, moustache, dark shirt", "instrument": "drums", "stage_position": "rear", "is_vocalist": false}
+ ],
+ "rules": [
+  {"start": 0, "end": 192, "assign": [{"person": "p1", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.7, "evidence": "audio+visual", "notes": "p1 framed singing at mic at ~2, 31-43, 79-88, 148-154, 184-190 s; other shots cut away"}]},
+  {"start": 192, "end": 282, "drop": true}
+ ],
+ "default": {"person": "unknown", "label": "sing", "role": "unknown", "on_screen": "unknown", "confidence": 0.25, "evidence": "audio", "notes": "weak vocal-stem activity, may be bleed"}
+}

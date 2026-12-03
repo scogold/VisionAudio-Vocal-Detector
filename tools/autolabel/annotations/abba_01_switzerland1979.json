@@ -1,0 +1,24 @@
+{
+ "notes": "Swiss TV special 1979. 0-38 s dance number and audience shots (vocal-stem activity there is unvoiced/crowd and dropped). One song from ~50 s to ~283 s: the two women trade lead lines and sing together on choruses; the two-voice detector is high (0.4-0.5) on choruses. Close-ups confirm p2 singing 91-95 and 115-121 s, p1 at 130-134 and 181-196 s, p3 at his mic 154-158 s, p4 at his mic 271-275 s. Unison passages look like one voice to the detector, so a second woman may be missing where H is low. 283-300 s applause/crowd shots, dropped.",
+ "performers": [
+  {"id": "p1", "desc": "woman, long dark auburn curly hair, black quilted jacket with white ruffled shirt and black bow", "instrument": "none", "stage_position": "center", "is_vocalist": true},
+  {"id": "p2", "desc": "woman, long straight blonde hair, black satin jacket with silver embroidery", "instrument": "none", "stage_position": "center", "is_vocalist": true},
+  {"id": "p3", "desc": "man, long light-brown hair and beard, black leather jacket, white grand piano and keyboards with own mic", "instrument": "piano", "stage_position": "left", "is_vocalist": true},
+  {"id": "p4", "desc": "man, blond feathered hair, black satin shirt with white embroidery, sunburst electric guitar, own mic", "instrument": "guitar", "stage_position": "right", "is_vocalist": true}
+ ],
+ "view": ["0-38.3:-", "38.3-49:p1,p2,p4", "49-53.1:p1,p2,p3,p4", "53.1-69:p1,p2,p3,p4", "69-72:p3", "72-88.1:p1,p2,p3,p4", "88.1-97:p1,p2", "97-104:p1,p2,p4", "104-114:p1,p2,p3,p4", "114-123:p2", "123-129:p1,p2,p3,p4", "129-135:p1", "135-143.7:p1,p2", "143.7-153.9:p1,p2,p4", "153.9-162.6:p3", "162.6-172:p1,p2,p4", "172-180:p1,p2", "180-198:p1", "198-201:p2", "201-216:p1,p2", "216-229:p1,p2,p3,p4", "229-237:p3", "237-258:p1,p2,p3,p4", "258-261:p2", "261-264.8:p1,p2,p3,p4", "264.8-270.6:p1", "270.6-276:p4", "276-283.1:p1,p2,p3,p4", "283.1-300:-"],
+ "rules": [
+  {"start": 0, "end": 40, "drop": true},
+  {"start": 50, "end": 83.3, "assign": [{"person": "p1", "label": "sing", "role": "lead", "confidence": 0.5, "evidence": "audio+visual", "notes": "both women at their mics in wide shots"}, {"person": "p2", "label": "sing", "role": "harmony", "confidence": 0.5, "evidence": "audio+visual", "only_in_harmony": true, "notes": "two-voice detector; both women at mics"}]},
+  {"start": 83.3, "end": 110, "assign": [{"person": "p2", "label": "sing", "role": "lead", "confidence": 0.55, "evidence": "audio+visual", "notes": "p2 singing into mic 91-95 s; p1 and p2 both at mics 97-103 s"}, {"person": "p1", "label": "sing", "role": "harmony", "confidence": 0.45, "evidence": "audio+visual", "only_in_harmony": true, "notes": "two-voice detector; p1 at mic next to p2"}]},
+  {"start": 110, "end": 128.8, "assign": [{"person": "p2", "label": "sing", "role": "lead", "confidence": 0.75, "evidence": "audio+visual", "notes": "p2 close-up singing 115-121 s"}]},
+  {"start": 128.8, "end": 136.3, "assign": [{"person": "p1", "label": "sing", "role": "lead", "confidence": 0.75, "evidence": "audio+visual", "notes": "p1 close-up singing 130-134 s"}]},
+  {"start": 136.3, "end": 180, "assign": [{"person": "p1", "label": "sing", "role": "lead", "confidence": 0.55, "evidence": "audio+visual", "notes": "p1 and p2 both singing 136-148 s"}, {"person": "p2", "label": "sing", "role": "harmony", "confidence": 0.55, "evidence": "audio+visual", "only_in_harmony": true, "notes": "p1 and p2 both singing; two-voice detector"}]},
+  {"start": 153, "end": 159, "assign": [{"person": "p3", "label": "sing", "role": "backing", "confidence": 0.35, "evidence": "visual", "only_in_harmony": true, "notes": "p3 at his mic with mouth open 154-158 s"}]},
+  {"start": 180, "end": 198, "assign": [{"person": "p1", "label": "sing", "role": "lead", "confidence": 0.8, "evidence": "audio+visual", "notes": "p1 close-ups singing 181-196 s"}]},
+  {"start": 198, "end": 217.5, "assign": [{"person": "p2", "label": "sing", "role": "lead", "confidence": 0.6, "evidence": "audio+visual", "notes": "p2 singing 199-212 s"}, {"person": "p1", "label": "sing", "role": "harmony", "confidence": 0.45, "evidence": "audio+visual", "only_in_harmony": true, "notes": "two-voice detector; p1 at mic beside p2"}]},
+  {"start": 217.5, "end": 283, "assign": [{"person": "p1", "label": "sing", "role": "lead", "confidence": 0.55, "evidence": "audio+visual", "notes": "choruses; both women at mics, p1 close-up singing 265-269 s"}, {"person": "p2", "label": "sing", "role": "harmony", "confidence": 0.55, "evidence": "audio+visual", "only_in_harmony": true, "notes": "two-voice detector; p2 close-up singing 259-260 s"}]},
+  {"start": 268, "end": 278, "assign": [{"person": "p4", "label": "sing", "role": "backing", "confidence": 0.45, "evidence": "visual", "notes": "p4 at his mic, mouth open 271-275 s"}]},
+  {"start": 283, "end": 300, "drop": true}
+ ]
+}

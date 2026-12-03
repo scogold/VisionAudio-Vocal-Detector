@@ -1,0 +1,25 @@
+{
+ "clip_id": "kglw_01_kexp",
+ "reviewer": "label-review-timing",
+ "round": 2,
+ "votes": {
+  "identity-kglw01-1": "disagree",
+  "identity-kglw01-2": "disagree",
+  "identity-kglw01-3": "agree",
+  "identity-kglw01-4": "agree",
+  "identity-kglw01-5": "agree",
+  "identity-kglw01-6": "agree",
+  "identity-kglw01-7": "agree",
+  "identity-kglw01-8": "agree",
+  "harmony-kglw01-1": "agree",
+  "harmony-kglw01-2": "agree",
+  "harmony-kglw01-3": "agree",
+  "harmony-kglw01-4": "agree",
+  "harmony-kglw01-5": "agree",
+  "harmony-kglw01-6": "agree"
+ },
+ "comments": {
+  "identity-kglw01-1": "Same person as harmony-kglw01-3 (p2, confirmed: frames 56.2-57.8 show p2 at his mic). I prefer harmony's role 'lead' because Ice V trades single lines between singers. Disagreeing only so the role field does not tie.",
+  "identity-kglw01-2": "p4 is the singer: frames 50.2 and 50.5 show p4 at his mic, mouth open. The 47.9-49.3 shots are chest-down and cut off his head, so they are not evidence against him. The stem shows one continuous phrase 47.8-50.7. I support harmony-kglw01-1 (p4) instead of 'unknown'."
+ }
+}

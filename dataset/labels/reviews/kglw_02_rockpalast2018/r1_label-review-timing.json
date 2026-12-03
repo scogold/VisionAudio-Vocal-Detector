@@ -1,0 +1,75 @@
+{
+ "clip_id": "kglw_02_rockpalast2018",
+ "reviewer": "label-review-timing",
+ "round": 1,
+ "accept": [
+  "s1",
+  "s2",
+  "s3",
+  "s5",
+  "s6",
+  "s7",
+  "s8",
+  "s13",
+  "s14",
+  "s15",
+  "s16",
+  "s17",
+  "s18",
+  "s19",
+  "s20",
+  "s21",
+  "s22",
+  "s23",
+  "s24",
+  "s25",
+  "s26"
+ ],
+ "changes": [
+  {
+   "cid": "timing-kglw02-1",
+   "action": "delete",
+   "segment_id": "s4",
+   "reason": "harmonica solo, not voice: Demucs put p2's harmonica into the vocal stem",
+   "evidence": [
+    "frames 49.5, 52.5, 64.5, 66.0 s: p2 holding a harmonica to her mic with both hands",
+    "frames 55.5, 56.5, 57.5, 58.5 s: p1 at his mic with mouth closed",
+    "vocal-stem spectrogram 49-70 s: chordal, reed-like stacked tones, unlike p1's sung phrases at 10-26 and 78-119 s"
+   ]
+  },
+  {
+   "cid": "timing-kglw02-2",
+   "action": "delete",
+   "segment_id": "s12",
+   "reason": "harmonica, not voice",
+   "evidence": [
+    "frame 190.0 s: p2 playing harmonica into the mic",
+    "frames 186.0, 187.2, 188.5 s: p1 off-mic; guitarists on screen not singing",
+    "vocal-stem spectrogram 185-190 s (viz_vocals_170_192.png): flat, low-level chordal tone, same timbre as the harmonica at 190 s"
+   ]
+  },
+  {
+   "cid": "timing-kglw02-3",
+   "action": "delete",
+   "segment_id": "s10",
+   "reason": "most likely harmonica: same flat, chordal low-level tone as the harmonica at 185-190 s, and the lead singer is away from his mic",
+   "evidence": [
+    "vocal-stem spectrogram 171-176 s (viz_vocals_170_192.png): steady chordal tones from 171 s, no sung pitch contours, abrupt change to real vocal at 176.5 s",
+    "frames 171.5, 173.0 s: p1 mid-stage playing guitar away from the mic stand",
+    "moderate confidence: the harmonica player is not in frame here"
+   ]
+  },
+  {
+   "cid": "timing-kglw02-4",
+   "action": "modify",
+   "segment_id": "s11",
+   "set": {
+    "start": 176.6
+   },
+   "reason": "vocal onset is about 0.4 s earlier than labeled",
+   "evidence": [
+    "vocal-stem spectrogram 170-192 s: sharp onset of sung harmonics at ~176.5-176.6 s, while s11 starts at 177.0"
+   ]
+  }
+ ]
+}

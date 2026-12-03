@@ -1,0 +1,161 @@
+{
+ "clip_id": "gd_02_rockpalast1981",
+ "reviewer": "label-review-harmony",
+ "round": 1,
+ "accept": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s10",
+  "s14",
+  "s15",
+  "s16",
+  "s17",
+  "s18",
+  "s19",
+  "s20",
+  "s21",
+  "s23",
+  "s27",
+  "s29",
+  "s31"
+ ],
+ "changes": [
+  {
+   "cid": "harmony-gd02-1",
+   "action": "add",
+   "segment": {
+    "start": 274.4,
+    "end": 275.3,
+    "person": "p4",
+    "label": "sing",
+    "role": "backing",
+    "on_screen": "partial",
+    "confidence": 0.45,
+    "evidence": "audio+visual",
+    "notes": ""
+   },
+   "reason": "Two-voice answer phrase: the vocal stem has two independent pitch lines (~450 Hz and ~740 Hz, not a harmonic series), and p4 is at his boom mic in this shot.",
+   "evidence": [
+    "spectrogram 273.5-279 s (work/review/gd_02_rockpalast1981/harmony/spec_273.png): two simultaneous non-harmonic lines in each of the 3 phrases",
+    "two-voice detector: s28 share of 2-voice frames 0.50 vs 0.02-0.10 in solo verses (s2-s6)",
+    "frames 274.6, 275.0 s (crops_274.jpg): p4 at keyboards with face at his mic (seen from behind)"
+   ]
+  },
+  {
+   "cid": "harmony-gd02-2",
+   "action": "add",
+   "segment": {
+    "start": 275.9,
+    "end": 276.7,
+    "person": "p4",
+    "label": "sing",
+    "role": "backing",
+    "on_screen": "partial",
+    "confidence": 0.4,
+    "evidence": "audio+visual",
+    "notes": ""
+   },
+   "reason": "Same two-voice answer phrase as harmony-gd02-1.",
+   "evidence": [
+    "spec_273.png",
+    "frames 276.3 s: p4 at his mic"
+   ]
+  },
+  {
+   "cid": "harmony-gd02-3",
+   "action": "add",
+   "segment": {
+    "start": 277.2,
+    "end": 278.4,
+    "person": "p4",
+    "label": "sing",
+    "role": "backing",
+    "on_screen": "partial",
+    "confidence": 0.45,
+    "evidence": "audio+visual",
+    "notes": ""
+   },
+   "reason": "Same two-voice answer phrase as harmony-gd02-1 (2-voice share 0.58).",
+   "evidence": [
+    "spec_273.png",
+    "frames 277.5, 278.0 s (crops_274.jpg): p4 face at his mic"
+   ]
+  },
+  {
+   "cid": "harmony-gd02-4",
+   "action": "add",
+   "segment": {
+    "start": 263.2,
+    "end": 266.9,
+    "person": "p4",
+    "label": "sing",
+    "role": "backing",
+    "on_screen": "false",
+    "confidence": 0.35,
+    "evidence": "audio",
+    "notes": ""
+   },
+   "reason": "The same three-phrase two-voice figure appears at 263-267 s (2-voice share 0.38/0.38/0.56 on s24-s26) while the camera is on p1. p4 attribution follows 274-278 s, where he is at his mic for the identical figure.",
+   "evidence": [
+    "spectrogram 262.5-267.5 s (spec_262.png) matches 273.5-279 s pattern",
+    "frames 263.5, 264.8, 266.4 s: p1 close-up only"
+   ]
+  },
+  {
+   "cid": "harmony-gd02-5",
+   "action": "add",
+   "segment": {
+    "start": 31.1,
+    "end": 34.9,
+    "person": "p4",
+    "label": "sing",
+    "role": "backing",
+    "on_screen": "false",
+    "confidence": 0.35,
+    "evidence": "audio",
+    "notes": ""
+   },
+   "reason": "Same two-voice answer figure (~450 + ~740 Hz lines) under s7-s9. Wide shot shows p2 standing back from his mic, so the second voice is not p2. p4 is the likely source (see 274-278 s).",
+   "evidence": [
+    "spectrogram 30.5-35.5 s (spec_30.png): two parallel non-harmonic lines at 31.3-31.9 and 32.6-33.0 s",
+    "frames 31.4-34.6 s (crops_31.jpg): p1 at mic, p2 away from his mic"
+   ]
+  },
+  {
+   "cid": "harmony-gd02-6",
+   "action": "add",
+   "segment": {
+    "start": 45.1,
+    "end": 46.1,
+    "person": "p4",
+    "label": "sing",
+    "role": "backing",
+    "on_screen": "false",
+    "confidence": 0.35,
+    "evidence": "audio",
+    "notes": ""
+   },
+   "reason": "Second voice under s13 (2-voice share 0.75, the highest in the clip). Camera is on p1 in close-up.",
+   "evidence": [
+    "two-voice detector 45-48 s window 0.76",
+    "frame 45.5 s: p1 close-up only"
+   ]
+  },
+  {
+   "cid": "harmony-gd02-7",
+   "action": "modify_performer",
+   "performer_id": "p4",
+   "set": {
+    "is_vocalist": true
+   },
+   "reason": "p4 has his own boom mic and is at it during the two-voice phrases at 274-278 s.",
+   "evidence": [
+    "crops_274.jpg"
+   ]
+  }
+ ]
+}

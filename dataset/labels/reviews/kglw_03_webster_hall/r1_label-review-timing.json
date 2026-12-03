@@ -1,0 +1,53 @@
+{
+ "clip_id": "kglw_03_webster_hall",
+ "reviewer": "label-review-timing",
+ "round": 1,
+ "accept": [
+  "s2",
+  "s9",
+  "s10",
+  "s11",
+  "s12",
+  "s13",
+  "s14",
+  "s17",
+  "s18",
+  "s19",
+  "s20",
+  "s21",
+  "s22",
+  "s23",
+  "s27"
+ ],
+ "changes": [
+  {
+   "cid": "timing-kglw03-1",
+   "action": "modify",
+   "segment_id": "s24",
+   "set": {
+    "end": 240.0,
+    "person": "p1",
+    "role": "lead",
+    "confidence": 0.6,
+    "notes": "continuation of p1's repeated ~6 s phrases (s17-s23); 240-249 s was guitar/feedback noise, not voice"
+   },
+   "reason": "227.9-240.0 is real singing that continues p1's repeated phrase pattern. 240-249.3 is unvoiced noise (not harmonica, and not voice)",
+   "evidence": [
+    "vocal-stem spectrogram 225-258 s (viz_vocals_225_258.png): stepped, sung harmonic phrases at 227.9-233 and 233.8-240.0 s, identical in shape to s17-s23 (phrase starts 192.5, 198.4, 204.3, 210.2, 216.1, 221.6, then 227.9, 233.8)",
+    "frame 237.0 s: p1 at the centre mic",
+    "pitch tracker: only 20% voiced frames in 240-249 s vs 72-92% in the sung parts of this clip; spectrogram 240-249 s is a broadband smear",
+    "frames 242.5-251.5 s: p1 stepped back from the mic playing guitar; no harmonica visible"
+   ]
+  },
+  {
+   "cid": "timing-kglw03-2",
+   "action": "delete",
+   "segment_id": "s26",
+   "reason": "unvoiced noise, not singing",
+   "evidence": [
+    "pitch tracker: 35% voiced frames in 253.4-255.8 s; spectrogram is the same broadband smear as 240-249 s",
+    "frames 253.0, 254.5 s: wide shot, no one clearly at a mic"
+   ]
+  }
+ ]
+}

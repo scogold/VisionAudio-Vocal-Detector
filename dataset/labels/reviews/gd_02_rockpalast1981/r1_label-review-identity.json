@@ -1,0 +1,367 @@
+{
+  "clip_id": "gd_02_rockpalast1981",
+  "reviewer": "label-review-identity",
+  "round": 1,
+  "accept": [
+    "s16",
+    "s17",
+    "s18",
+    "s28",
+    "s29",
+    "s30",
+    "s31"
+  ],
+  "changes": [
+    {
+      "cid": "identity-gd02-1",
+      "action": "modify",
+      "segment_id": "s1",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-2",
+      "action": "modify",
+      "segment_id": "s2",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-3",
+      "action": "modify",
+      "segment_id": "s3",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-4",
+      "action": "modify",
+      "segment_id": "s4",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-5",
+      "action": "modify",
+      "segment_id": "s5",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-6",
+      "action": "modify",
+      "segment_id": "s6",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-7",
+      "action": "modify",
+      "segment_id": "s10",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-8",
+      "action": "modify",
+      "segment_id": "s11",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-9",
+      "action": "modify",
+      "segment_id": "s12",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-10",
+      "action": "modify",
+      "segment_id": "s13",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-11",
+      "action": "modify",
+      "segment_id": "s14",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-12",
+      "action": "modify",
+      "segment_id": "s15",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-13",
+      "action": "modify",
+      "segment_id": "s19",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-14",
+      "action": "modify",
+      "segment_id": "s20",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-15",
+      "action": "modify",
+      "segment_id": "s21",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-16",
+      "action": "modify",
+      "segment_id": "s22",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-17",
+      "action": "modify",
+      "segment_id": "s23",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-18",
+      "action": "modify",
+      "segment_id": "s24",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-19",
+      "action": "modify",
+      "segment_id": "s25",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-20",
+      "action": "modify",
+      "segment_id": "s26",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-21",
+      "action": "modify",
+      "segment_id": "s27",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "p1 is in frame at his mic (close-up or medium shot) for the entire segment, mouth moving; no cut away inside the segment, so 'partial' understates it.",
+      "evidence": [
+        "s1-s6 frames 3.7-27.7: p1 medium shot then close-up at mic",
+        "s10-s14 frames 37.2-51.7: tight close-up of p1 singing",
+        "s15 frames 219.1-221.8: p1 medium shot at mic",
+        "s19-s27 frames 241.8-272.4: close-up of p1 at mic throughout"
+      ]
+    },
+    {
+      "cid": "identity-gd02-22",
+      "action": "modify",
+      "segment_id": "s7",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "Wide stage shot for the whole segment with p1 visible (grey-haired guitarist at the stage-left mic, audience view).",
+      "evidence": [
+        "frames 31.5, 32.9, 34.4: wide shot, p1 visible at far left mic"
+      ]
+    },
+    {
+      "cid": "identity-gd02-23",
+      "action": "modify",
+      "segment_id": "s8",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "Wide stage shot for the whole segment with p1 visible (grey-haired guitarist at the stage-left mic, audience view).",
+      "evidence": [
+        "frames 31.5, 32.9, 34.4: wide shot, p1 visible at far left mic"
+      ]
+    },
+    {
+      "cid": "identity-gd02-24",
+      "action": "modify",
+      "segment_id": "s9",
+      "set": {
+        "on_screen": "true"
+      },
+      "reason": "Wide stage shot for the whole segment with p1 visible (grey-haired guitarist at the stage-left mic, audience view).",
+      "evidence": [
+        "frames 31.5, 32.9, 34.4: wide shot, p1 visible at far left mic"
+      ]
+    }
+  ]
+}

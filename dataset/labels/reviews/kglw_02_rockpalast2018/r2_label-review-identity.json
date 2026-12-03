@@ -1,0 +1,19 @@
+{
+  "clip_id": "kglw_02_rockpalast2018",
+  "reviewer": "label-review-identity",
+  "round": 2,
+  "votes": {
+    "timing-kglw02-1": "agree",
+    "timing-kglw02-2": "agree",
+    "timing-kglw02-3": "agree",
+    "timing-kglw02-4": "agree",
+    "harmony-kglw02-1": "agree",
+    "harmony-kglw02-2": "agree",
+    "identity-kglw02-2": "disagree"
+  },
+  "comments": {
+    "timing-kglw02-1": "Verified spec_049.png: steady stacked chord tones that change in blocks (harmonica-like), and p1's mouth is closed at 56.5/57.5 s. This also argues against my identity add of p3 at 50-53 s.",
+    "harmony-kglw02-2": "crops_178.jpg: p2's face is on the front-left mic while p1 sings at the centre mic. Low confidence is appropriate.",
+    "identity-kglw02-2": "Withdrawn: 49-70 s is mostly harmonica in the stem (timing-kglw02-1), so the p3 'backing' at 50-53 s isn't supported."
+  }
+}

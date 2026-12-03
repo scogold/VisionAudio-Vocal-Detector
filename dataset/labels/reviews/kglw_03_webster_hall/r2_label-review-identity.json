@@ -1,0 +1,17 @@
+{
+  "clip_id": "kglw_03_webster_hall",
+  "reviewer": "label-review-identity",
+  "round": 2,
+  "votes": {
+    "timing-kglw03-1": "agree",
+    "timing-kglw03-2": "agree",
+    "harmony-kglw03-1": "disagree",
+    "harmony-kglw03-2": "agree",
+    "harmony-kglw03-3": "agree"
+  },
+  "comments": {
+    "timing-kglw03-1": "This sets a different end than my split (p1 from 233.5). The phrase-pattern evidence for 227.9-233 s is reasonable, so I accept p1 for the whole 227.9-240.0 span.",
+    "harmony-kglw03-2": "Trill pattern plus p2's silhouette with a harmonica-like object at his mouth at 251.8-252.5 s.",
+    "harmony-kglw03-1": "Only 240-249 s is noise or harmonica. At 227.9-240 s the stem has the same gated, stacked-line phrases as s17-s23 (checked my spectrogram of 192-207 s against spec_227.png; same texture and phrase spacing), and p1 is framed at the centre mic with his mouth at it at 233.8-239.2 s. Deleting all of s24 loses real singing."
+  }
+}
