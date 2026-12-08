@@ -67,5 +67,18 @@ def download(url, dest_dir, start=None, end=None):
     return path
 
 
+def cut(video, dest_dir, start=None, end=None):
+    """Re-encode the [start, end] section of a local video into dest_dir (frame-accurate)."""
+    out = Path(dest_dir) / ("input" + Path(video).suffix)
+    cmd = [ff("ffmpeg"), "-y", "-v", "error"]
+    if start is not None:
+        cmd += ["-ss", str(start)]
+    cmd += ["-i", str(video)]
+    if end is not None:
+        cmd += ["-t", str(end - (start or 0))]
+    subprocess.run(cmd + ["-c:v", "libx264", "-preset", "veryfast", "-c:a", "aac", str(out)], check=True)
+    return out
+
+
 def save_wav(path, x, sr):
     sf.write(str(path), x, sr)

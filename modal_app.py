@@ -20,27 +20,34 @@ WEIGHTS = "/weights"
 image = (
     modal.Image.debian_slim(python_version="3.12")
     .apt_install("ffmpeg", "libgl1", "libglib2.0-0")
-    .pip_install("torch==2.11.*", "torchaudio==2.11.*")
-    .pip_install("numpy", "scipy", "soundfile", "pyyaml", "demucs", "torchcrepe", "transformers",
-                 "scikit-learn", "httpx", "yt-dlp", "fastapi[standard]")
-    .env({"TORCH_HOME": f"{WEIGHTS}/torch", "HF_HOME": f"{WEIGHTS}/hf", "PYTHONPATH": "/root/src"})
+    # one resolve with exact pins: separate steps let pip move torch past torchaudio (ABI mismatch)
+    .pip_install("torch==2.11.0", "torchaudio==2.11.0", "numpy", "scipy", "soundfile", "pyyaml", "demucs",
+                 "torchcrepe", "transformers", "scikit-learn", "httpx", "yt-dlp", "fastapi[standard]",
+                 # stage B (who): onnxruntime-gpu 1.22 = CUDA 12 + cuDNN 9, same as torch cu128
+                 "insightface", "onnxruntime-gpu==1.22.0", "opencv-python-headless", "scenedetect",
+                 extra_index_url="https://download.pytorch.org/whl/cu128")
+    .env({"TORCH_HOME": f"{WEIGHTS}/torch", "HF_HOME": f"{WEIGHTS}/hf", "INSIGHTFACE_HOME": f"{WEIGHTS}/insightface",
+          "PYTHONPATH": "/root/src"})
     .add_local_dir(Path(__file__).parent / "src", "/root/src")
 )
 
 app = modal.App(APP, image=image)
 weights = modal.Volume.from_name("vocaldetector-weights", create_if_missing=True)
+# uploaded inputs: `modal run modal_app.py --file x.mp4` puts files here; jobs reference them as "vol:<name>"
+inputs = modal.Volume.from_name("vocaldetector-inputs", create_if_missing=True)
+INPUTS = "/inputs"
 
 
-@app.function(volumes={WEIGHTS: weights}, gpu="L4", timeout=1800)
+@app.function(volumes={WEIGHTS: weights}, timeout=1800)  # CPU is enough to fetch weights
 def download_weights():
-    """Populate the weights volume once (Demucs, CREPE ships in the wheel, AST from HF)."""
+    """Populate the weights volume once (Demucs, CREPE ships in the wheel, AST from HF, InsightFace buffalo_l)."""
     from vocaldetector.pipeline import Detector
     Detector()
     weights.commit()
     return "ok"
 
 
-@app.cls(gpu="L4", volumes={WEIGHTS: weights}, timeout=1800, scaledown_window=300)
+@app.cls(gpu="L4", volumes={WEIGHTS: weights, INPUTS: inputs}, timeout=1800, scaledown_window=300)
 class VocalDetector:
     @modal.enter()
     def load(self):
@@ -53,7 +60,14 @@ class VocalDetector:
 
         from vocaldetector import ingest
         with tempfile.TemporaryDirectory() as tmp:
-            video = ingest.download(url, tmp, start, end)
+            if url.startswith("vol:"):  # file uploaded to the inputs volume (YouTube blocks datacenter IPs)
+                inputs.reload()
+                src = Path(INPUTS) / url[4:]
+                if not src.is_file() or Path(INPUTS).resolve() not in src.resolve().parents:
+                    raise FileNotFoundError(url)
+                video = ingest.cut(str(src), tmp, start, end) if start is not None or end is not None else str(src)
+            else:
+                video = ingest.download(url, tmp, start, end)
             result = self.det.run(video, clip_id=Path(video).stem)
         result["video"]["file"] = url
         if start is not None:
@@ -100,8 +114,16 @@ def api():
 
 
 @app.local_entrypoint()
-def main(url: str, start: float = None, end: float = None, out: str = "work/modal_result.json"):
+def main(url: str = "", file: str = "", start: float = None, end: float = None,
+         out: str = "work/modal_result.json"):
+    """Pass --url (http/YouTube) or --file (a local video, uploaded to the inputs volume first)."""
     import json
+    if file:
+        name = Path(file).name
+        with inputs.batch_upload(force=True) as b:
+            b.put_file(file, f"/{name}")
+        url = f"vol:{name}"
+        print(f"uploaded {file} -> {url}")
     res = VocalDetector().detect.remote(url, start, end)
     Path(out).parent.mkdir(parents=True, exist_ok=True)
     Path(out).write_text(json.dumps(res, indent=1))

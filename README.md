@@ -6,7 +6,7 @@ Output follows the label schema in [`dataset/labels/schema.md`](dataset/labels/s
 
 > Status: **milestone 2 (in progress)**. WHEN is audio-only (milestone 1). WHO now attributes each sing
 > window to face-identity clusters (`p1..pN` with a bounding box and stage position), including a second
-> simultaneous singer as `harmony`. The Modal image does not include the face models yet.
+> simultaneous singer as `harmony`. The Modal deployment runs both stages.
 
 ## How it works (current)
 
