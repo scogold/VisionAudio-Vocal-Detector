@@ -1,0 +1,23 @@
+{
+  "clip_id": "abba_01_switzerland1979",
+  "reviewer": "label-review-harmony",
+  "round": 2,
+  "votes": {
+    "identity-1": "agree",
+    "identity-2": "agree",
+    "identity-3": "agree",
+    "identity-4": "agree",
+    "timing-1": "agree",
+    "timing-2": "agree",
+    "timing-3": "agree"
+  },
+  "comments": {
+    "identity-1": "Agree. This is the same speech span as timing-2, so only one of the two will be applied.",
+    "identity-2": "Checked identity/z_167.jpg: at 170.0-171.0 s p4 has his mouth wide open at his mic, next to p2.",
+    "identity-3": "Checked identity/z_68.jpg: from about 69 to 72 s the shots are close-ups of p3 only, and p1 comes back in at the right edge.",
+    "identity-4": "Checked identity/z_153.jpg: p3 is visible in every frame from 153 to 155.5 s.",
+    "timing-1": "Checked timing/spec_voc_276.png: the harmonic stripes stop at about 280.6 s, and after that there is only broadband applause.",
+    "timing-2": "Agree. This duplicates identity-1, and the apply script will skip whichever one overlaps.",
+    "timing-3": "Checked timing/spec_voc_26.png: from 32.3 to 35.4 s there are clear harmonic stacks with gliding, syllable-rate speech contours."
+  }
+}

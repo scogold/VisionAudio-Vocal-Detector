@@ -1,0 +1,37 @@
+{
+  "clip_id": "abba_03_concert1979",
+  "reviewer": "label-review-harmony",
+  "round": 2,
+  "votes": {
+    "timing-1": "agree",
+    "timing-2": "agree",
+    "timing-3": "agree",
+    "timing-4": "agree",
+    "timing-5": "agree",
+    "timing-6": "agree",
+    "timing-7": "agree",
+    "identity-1": "agree",
+    "identity-2": "agree",
+    "identity-3": "agree",
+    "identity-4": "agree",
+    "identity-5": "agree",
+    "identity-6": "agree",
+    "identity-7": "agree",
+    "identity-8": "agree",
+    "identity-9": "agree",
+    "identity-10": "agree",
+    "identity-11": "agree",
+    "identity-12": "agree"
+  },
+  "comments": {
+    "timing-1": "verified: timing/spec_mix_0_6.png is broadband crowd noise that cuts off at 5.3 s, and the first frame in timing/frames_5_18.jpg is the dark arena with spotlights",
+    "timing-2": "verified: timing/spec_5_18.png shows sustained vibrato notes near 800 Hz and a glide up to about 2.2 kHz, which is pitched vocalising rather than speech; p1 is on camera with an O-shaped mouth",
+    "timing-3": "verified: spec_157 has a third burst at about 160.4 s shaped like the 157.0 and 158.7 bursts, and tile_shouts shows p3 with his mouth open at his mic",
+    "timing-5": "verified: spec_189 has a burst at about 192.4 s matching the bursts at 189.0 and 190.6, and p2 is singing at her mic in the frame",
+    "identity-1": "verified: in wide_84.jpg p3 is at the Yamaha keyboard on the far right and the guitarist is on the far left",
+    "identity-3": "verified: backing_grid.jpg shows a man and two or three women singing at mics on the riser. This supports my harmony-6 (s37 backing). s34 and s37 could later be attributed to p5",
+    "identity-4": "verified: z100.jpg shows a cut to p1 at the centre mic around 102 s, after p2 on screen 99.5-101.5 s",
+    "identity-7": "p1 is not visible at 179-182.5 s (z178.jpg), and both p2 and a backing singer are singing nearby, so unknown is the honest label",
+    "identity-10": "z194.jpg: a dark-haired caped figure is visible left of p2 from about 195.5 s, and clearly from 196.5 s"
+  }
+}

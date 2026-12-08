@@ -137,7 +137,7 @@ def main():
             for k, (F, V, ref) in cl.items():
                 cl[k] = (F, retrack(V, base["faces"]), ref)
         print(f"re-tracked with track_min_cos={a.min_cos}")
-    variants = {"hand-set score": base}
+    variants = {"current config": base}
 
     print("fitting singing score on dev (weak labels):")
     fitted = copy.deepcopy(base)

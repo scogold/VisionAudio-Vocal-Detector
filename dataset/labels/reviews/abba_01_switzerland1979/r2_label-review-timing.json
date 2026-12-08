@@ -1,0 +1,27 @@
+{
+  "clip_id": "abba_01_switzerland1979",
+  "reviewer": "label-review-timing",
+  "round": 2,
+  "votes": {
+    "harmony-1": "agree",
+    "harmony-2": "agree",
+    "harmony-3": "agree",
+    "harmony-4": "agree",
+    "harmony-5": "agree",
+    "identity-1": "agree",
+    "identity-2": "agree",
+    "identity-3": "agree",
+    "identity-4": "agree"
+  },
+  "comments": {
+    "harmony-1": "Checked r1t_97.jpg: p1 mouth open at her mic in many frames from 97.5 to 104.5 s, and the shot cuts to the wide stage at about 105 s. The boundaries match s6.",
+    "harmony-2": "Checked r1t_169/z_173: p2 sings at 173-175.5 s and 179-180 s. 164-167 s is a distant wide shot (my r2_163.jpg), so I can't confirm it visually, but p1 (s18) is singing continuously and the two-voice measure is at chorus level. I accept the 3 s bridge.",
+    "harmony-3": "z_173: p1 has a closed-mouth smile from 174.0 to 175.5 s while p2 sings into her hand mic. The 173.5 s end is within tolerance.",
+    "harmony-4": "z_176: p1 has her eyes closed and her mouth open at 176.0-177.0 s.",
+    "harmony-5": "r1t_208 row 3: p1 mouth open at her mic alongside p2 at about 214-216 s.",
+    "identity-1": "This duplicates my timing-2 (p3 speech 292.8-297.5/297.7). The boundaries agree within 0.2 s, and either one is fine.",
+    "identity-2": "z_167: p4 mouth wide open at his mic at about 170.0-170.5 s. At 171.5-172 s he is closer to smiling, so the 172.0 end may be slightly loose but is acceptable at confidence 0.45.",
+    "identity-3": "z_68: tight p3 close-ups with no women in frame for several seconds around 69-72 s.",
+    "identity-4": "z_153: p3 is visible in the wide shot and then in a close-up at his mic for the whole of 153.7-155.5 s."
+  }
+}

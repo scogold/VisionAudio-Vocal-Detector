@@ -1,0 +1,25 @@
+{
+  "clip_id": "abba_01_switzerland1979",
+  "reviewer": "label-review-identity",
+  "round": 2,
+  "votes": {
+    "harmony-1": "agree",
+    "harmony-2": "agree",
+    "harmony-3": "agree",
+    "harmony-4": "agree",
+    "harmony-5": "agree",
+    "timing-1": "agree",
+    "timing-2": "agree",
+    "timing-3": "agree"
+  },
+  "comments": {
+    "harmony-1": "Consistent with my r1 note: both women have open, moving mouths at 97-104 s and the register fits p1. Unison with role unknown is the right call.",
+    "harmony-2": "z_173.jpg confirms p2 sings alone at 173.5-175.5 s. Frames at 163.5-167.5 s (identity/r2_164.jpg) are a wide shot with p2 at her mic, too small to read mouths, so I'm relying on harmony's two-voice share for the 164-167 fill.",
+    "harmony-3": "Verified in z_173.jpg: p1 has a closed-mouth smile at 174.0-175.5 s while p2 sings into her hand-held mic.",
+    "harmony-4": "Consistent with z_176.jpg as described; p1 is the only plausible second voice at 176-179 s.",
+    "harmony-5": "r1t_208.jpg, third row: p1's mouth is open at her mic beside p2 at about 214-216 s.",
+    "timing-1": "Frames at 279.5-282 s (identity/r2_280.jpg): wide shot, women moving away from or gesturing at their mics, consistent with the singing ending about 280.7 s.",
+    "timing-2": "Duplicates identity-1 (same p3 speech; end 297.7 vs 297.5). Either version is fine.",
+    "timing-3": "spec_voc_26.png shows clear speech-like harmonic stacks at about 32.3-35.4 s. Off-screen announcer with person unknown is appropriate."
+  }
+}
