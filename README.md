@@ -51,8 +51,9 @@ reference singers.
 | **fitted + prior + tuned** | test | **0.842** | 0.000 | 0.844 | **0.784** | 46 / 21 |
 
 What this means:
-- **Single singer**: about level with the main-singer baseline on test (0.842 vs 0.844); ahead on 4 of 8
-  test clips and behind on gd_01 (one singer split into 2 clusters) and gd_04.
+- **Single singer**: about level with the main-singer baseline on test (0.842 vs 0.844); ahead on 5 of 8
+  test clips (gd_02 only by 0.999 vs 0.997), level on kglw_02, and behind on gd_01 (one singer split into
+  2 clusters) and gd_04.
 - **Simultaneous singers**: 0.78 set-F1, which the baseline can't do at all.
 - **Wide shots are weak.** Faces are tiny and mouth opening is unreliable; most good attributions come from
   close-ups. The fitted face score leans almost entirely on mouth opening.

@@ -12,7 +12,7 @@ dependencies = [
   "torch", "torchaudio", "demucs", "torchcrepe", "transformers",
   "scikit-learn",
   # stage B (who): face detection/landmarks/ArcFace + shot cuts. onnxruntime-gpu 1.22 is built for CUDA 12 +
-  # cuDNN 9, the same as torch's cu12x wheels (1.23+ need CUDA 13); install it alone, not next to `onnxruntime`.
+  # cuDNN 9, the same as torch's cu12x wheels (1.32, the latest when tested, needs CUDA 13); install it alone, not next to `onnxruntime`.
   "insightface", "onnxruntime-gpu==1.22.0", "opencv-python-headless", "scenedetect",
 ]
 
