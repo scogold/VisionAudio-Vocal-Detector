@@ -1,0 +1,21 @@
+{
+  "clip_id": "bs_04_red_rocks",
+  "reviewer": "label-review-timing",
+  "round": 1,
+  "accept": ["s1", "s3", "s5", "s8", "s9", "s10", "s11", "s12", "s13", "s14", "s15", "s16", "s18", "s20", "s21", "s22", "s23", "s24", "s25", "s27", "s29", "s31", "s32", "s33", "s34", "s35", "s36", "s37", "s39", "s41", "s43"],
+  "changes": [
+    {
+      "cid": "timing-1",
+      "action": "delete",
+      "segment_id": "s7",
+      "reason": "No speech in 51.8-58.1 s. The vocal stem holds a flat broadband crowd-cheer wash (about -45 dBFS per 0.1 s across the whole span, with no syllable structure) plus one short high whoop. p1 is not talking to the audience: he wipes his face with his hand away from the mic.",
+      "evidence": [
+        "work/review/bs_04_red_rocks/timing/spec_50.png and specz_54.png (vocals.wav 50-74 s): 51.8-54.8 s and 55.6-58.1 s show only diffuse 0.5-3 kHz noise, no harmonic speech stripes at male speech F0 (100-250 Hz)",
+        "54.85-55.5 s: the only voiced event, two swooping arcs with F0 about 400-480 Hz (a 'woo' yell), not words; 56.4 s is a broadband click or clap",
+        "0.1 s vocal-stem levels: -45/-46/-45/-47/-46/-45 dBFS before 51.8 s and -43 to -48 dBFS after 58.1 s, i.e. the same crowd floor inside and outside the segment",
+        "Accompaniment drops to -44..-53 dBFS from 52 s (song over, crowd cheering)",
+        "work/review/bs_04_red_rocks/timing/tile_51_59.jpg (2 fps): 52-54 s p1 has his hand over his face and is turned away from the mic; 55-57 s close-up, mouth not visibly articulating; 57-59 s cut to a wide stage shot"
+      ]
+    }
+  ]
+}

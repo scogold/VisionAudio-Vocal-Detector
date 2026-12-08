@@ -1,0 +1,52 @@
+{
+  "clip_id": "beatles_01_shea1965",
+  "reviewer": "label-review-timing",
+  "round": 1,
+  "accept": ["s5", "s7", "s8", "s9", "s10", "s11", "s14", "s15", "s16", "s17", "s18", "s19", "s20", "s21", "s22", "s23", "s24", "s25", "s27", "s29", "s30", "s31", "s32", "s33", "s36", "s37", "s38", "s39", "s40", "s41", "s43", "s44", "s45", "s46", "s47", "s48", "s49", "s50", "s51", "s55", "s56", "s57", "s58", "s59", "s60"],
+  "changes": [
+    {"cid": "timing-1", "action": "modify", "segment_id": "s6",
+     "set": {"start": 30.3},
+     "reason": "No singing 29.0-30.2; p1's line starts at 30.3. The label start came from the hysteresis gate catching crowd-noise floor.",
+     "evidence": [
+       "vocal stem 0.1 s RMS 29.0-30.1 s: -22 to -28 dB rel. ref, the same as the unlabeled 28.0-28.9 s (-24 to -32); onset 30.2 -> 30.3 s (-20 -> -15 dB)",
+       "spectrogram work/review/beatles_01_shea1965/timing/zoom_27.png: no harmonic stack 29.0-30.2 s (only a 0.3 s glide at 28.6 s and a blip at 29.3 s); clear sung harmonics start 30.3 s",
+       "frames (tile_28.jpg): 28.5-29.0 s cutaway to drummer p4; 29.5 s p1 at mic, mouth nearly closed; 30.0-30.5 s mouth opening, singing"
+     ]},
+    {"cid": "timing-2", "action": "modify", "segment_id": "s6",
+     "set": {"end": 43.6},
+     "reason": "s6 runs through a 2.4 s pause between lines (43.6-46.0 s). Per schema only gaps < 0.5 s are merged, so split it: s6 ends at 43.6, and the following line is added as timing-3.",
+     "evidence": [
+       "spectrogram zoom_42.png: sung harmonics end at about 43.6 s; 43.7-46.0 s only steady low (300-400 Hz) instrument bleed, no vocal harmonic stack; strong vocal onset at 46.05 s",
+       "vocal stem 0.1 s RMS 43.4-45.9 s: -22 to -29 dB rel., then -13/-8 dB at 46.0-46.1 s",
+       "frames (tile_43.jpg): 44.0 s p1 mouth closed; 44.5-45.0 s cutaway to p3 playing guitar (not at mic); 45.5 s p1 mouth wide open as the next line starts"
+     ]},
+    {"cid": "timing-3", "action": "add",
+     "segment": {"start": 46.0, "end": 53.8, "person": "p1", "label": "sing", "role": "lead", "on_screen": "partial", "confidence": 0.8, "evidence": "audio+visual", "notes": "second half of former s6 after split at 43.6-46.0 s pause"},
+     "reason": "Remainder of s6 after the split in timing-2. End trimmed from 54.2 to 53.8 where the sung line stops.",
+     "evidence": [
+       "zoom_42.png / spec_voc_45.png: vocal onset 46.05 s; harmonics continue through about 53.6 s, nothing voice-like 53.8-56.3 s",
+       "vocal stem 0.1 s RMS: 53.0-53.4 s -15 to -21 dB, 53.6-54.2 s -23 to -34 dB (floor)",
+       "sheet_00 frame 46.5 s: p1 close-up singing at mic"
+     ]},
+    {"cid": "timing-4", "action": "modify", "segment_id": "s3",
+     "set": {"end": 8.1},
+     "reason": "The final held note ends at about 8.1 s; 8.1-8.9 s is crowd-noise floor while p1 turns away from the mic.",
+     "evidence": [
+       "zoom_6.png: held tone (~1050 Hz line) from 7.3 s ends at 8.1 s; nothing tonal 8.1-9.0 s",
+       "vocal stem 0.1 s RMS: 7.5-7.9 s -19 to -21 dB, then 8.0-8.9 s -26 to -28 dB (same as the following crowd shots)",
+       "frames (tile_0.jpg): 8.0 s p1 laughing at mic, 8.5 s p1/p3 moving off mic (motion blur)"
+     ]},
+    {"cid": "timing-5", "action": "modify", "segment_id": "s4",
+     "set": {"end": 8.1},
+     "reason": "Same as timing-4 (p3 shares p1's mic; the shared vocal ends at about 8.1 s).",
+     "evidence": ["see timing-4: zoom_6.png tone ends 8.1 s; stem at floor 8.0-8.9 s; 8.5 s frame shows both leaving the mic"]},
+    {"cid": "timing-6", "action": "modify", "segment_id": "s42",
+     "set": {"end": 231.5},
+     "reason": "p2 keeps singing the verse until about 231.5 s. His vocal is quiet in this mix, so the RMS gate dropped the tail.",
+     "evidence": [
+       "frames (tile_226.jpg, 2 fps): p2 close-up at mic 226.5-233.5 s, mouth articulating 229.0-231.0 s; 232.0-233.5 s smiling/looking aside (not singing)",
+       "zoom_226.png: sung syllables with harmonic stacks at 229.5-229.7, 229.8-230.4 and 231.1-231.5 s; only a faint trace after that",
+       "vocal stem 0.1 s RMS: 229.8-231.4 s -18 to -32 dB rel. vs true silence -40 to -59 dB at 231.6-234.3 s"
+     ]}
+  ]
+}

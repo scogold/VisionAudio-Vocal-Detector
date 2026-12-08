@@ -1,0 +1,20 @@
+{
+  "clip_id": "bs_04_red_rocks",
+  "reviewer": "label-review-timing",
+  "round": 2,
+  "votes": {
+    "harmony-1": "agree", "harmony-2": "agree", "harmony-3": "agree", "harmony-4": "agree",
+    "harmony-5": "agree", "harmony-6": "agree", "harmony-7": "agree", "harmony-8": "agree",
+    "harmony-9": "agree", "harmony-10": "agree", "harmony-11": "agree", "harmony-12": "agree",
+    "harmony-13": "agree",
+    "identity-1": "agree", "identity-2": "agree", "identity-3": "agree", "identity-4": "agree",
+    "identity-5": "agree", "identity-6": "agree", "identity-7": "agree"
+  },
+  "comments": {
+    "harmony-2": "Verified in face_174.jpg: p3 mouth open at his mic through chorus 1. Duplicates identity-1; apply_consensus skips the second overlapping add, so I agree with both.",
+    "harmony-4": "Verified in p3z_grid_216.jpg: p3 mouth open at his mic 216.8-226.3 s. Duplicates identity-3/4/5 (same timing, different confidence).",
+    "harmony-12": "grid_35.jpg: in the ~36.2 s frame p2 is upright with his face turned from the mic; from ~36.8 s he is at the mic singing. A 37.0 start is within tolerance.",
+    "harmony-13": "Same as my timing-1 (s7 is crowd noise, not speech).",
+    "identity-7": "t_266.jpg: 273.5-274.0 s banjo close-up only, p1 enters ~274.5 s, face at 275.0 s. 'partial' is correct."
+  }
+}

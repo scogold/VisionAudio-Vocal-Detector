@@ -1,0 +1,29 @@
+{
+ "clip_id": "beatles_02_rooftop1969",
+ "reviewer": "label-review-identity",
+ "round": 2,
+ "votes": {
+  "harmony-1": "agree",
+  "harmony-2": "agree",
+  "harmony-3": "agree",
+  "harmony-4": "agree",
+  "harmony-5": "agree",
+  "harmony-6": "agree",
+  "harmony-7": "agree",
+  "harmony-8": "agree",
+  "timing-1": "agree",
+  "timing-2": "agree"
+ },
+ "comments": {
+  "harmony-1": "Verified grid_58: p2 head down over guitar, away from mic, in every frame 58-65.5 s; I had accepted s17 in r1 but withdraw that given sub-threshold H and no visual second singer.",
+  "harmony-2": "Verified grid_17: 17-22 s drummer close-up, 22-24.5 s p1 singing with p2 head down; no attributable second voice and H below threshold.",
+  "harmony-3": "Same frames as harmony-2 (22-23 s): only p1 singing.",
+  "harmony-4": "Same person/on_screen as my identity-3; extra confidence/evidence fields are consistent.",
+  "harmony-5": "Duplicates my identity-6; consistent with frame 225.3 s.",
+  "harmony-6": "Duplicates my identity-5; consistent with frame 222.6 s.",
+  "harmony-7": "Same as my identity-1.",
+  "harmony-8": "Same as my identity-2.",
+  "timing-1": "Checked spec_184_189_vocals.png: flat ~720 Hz line with unrelated wavy partials ~300 Hz apart, no harmonic stack, unlike the real vocal at 187.4 s.",
+  "timing-2": "Checked spec_42_49_vocals.png: 44.5-45.7 s is clean parallel linear glide lines with no formant structure, mid-solo; the 46.3-47.1 s (s12) stack looks vocal and is kept."
+ }
+}

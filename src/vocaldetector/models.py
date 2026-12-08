@@ -1,4 +1,7 @@
-"""Model wrappers, loaded once per process: Demucs (separation), CREPE (pitch), AST (sound type)."""
+"""Model wrappers, loaded once per process: Demucs (separation), CREPE (pitch), AST (sound type),
+InsightFace buffalo_l (face detection, ArcFace identity, 68-point landmarks)."""
+import os
+
 import numpy as np
 import torch
 from scipy.signal import resample_poly
@@ -74,3 +77,34 @@ class Tagger:
             out.append(torch.sigmoid(self.model(feats).logits)[:, self.idx].cpu().numpy())
             times += [(s + win / 2) / 16000 for s in starts[b:b + self.cfg["batch"]]]
         return np.array(times), np.concatenate(out)
+
+
+class Faces:
+    """InsightFace buffalo_l: SCRFD detector + ArcFace embedding + 68-point landmarks (for the mouth).
+
+    Weights are fetched on first use into $INSIGHTFACE_HOME (default ~/.insightface); never committed."""
+    MODULES = ["detection", "recognition", "landmark_3d_68"]
+
+    def __init__(self, cfg):
+        import onnxruntime as ort
+        from insightface.app import FaceAnalysis
+        # onnxruntime-gpu 1.22 is built for CUDA 12 + cuDNN 9, the same as torch's cu128 wheels: reuse torch's DLLs
+        if torch.cuda.is_available() and hasattr(ort, "preload_dlls"):
+            ort.preload_dlls()
+        gpu = torch.cuda.is_available() and "CUDAExecutionProvider" in ort.get_available_providers()
+        self.app = FaceAnalysis(name=cfg["model"], root=os.environ.get("INSIGHTFACE_HOME", "~/.insightface"),
+                                allowed_modules=self.MODULES,
+                                providers=(["CUDAExecutionProvider"] if gpu else []) + ["CPUExecutionProvider"])
+        self.app.prepare(ctx_id=0 if gpu else -1, det_thresh=cfg["det_thresh"],
+                         det_size=(cfg["det_size"], cfg["det_size"]))
+
+    def __call__(self, frame):
+        """BGR frame -> list of (bbox[x1,y1,x2,y2] px, det_score, unit embedding[512], mouth_open)."""
+        out = []
+        for f in self.app.get(frame):
+            lm = f.landmark_3d_68[:, :2]
+            width = np.linalg.norm(lm[54] - lm[48]) + 1e-6
+            gap = np.mean(np.abs(lm[[67, 66, 65], 1] - lm[[61, 62, 63], 1]))  # inner lips, bottom - top
+            emb = f.embedding / (np.linalg.norm(f.embedding) + 1e-8)
+            out.append((f.bbox.astype(np.float32), float(f.det_score), emb.astype(np.float32), float(gap / width)))
+        return out

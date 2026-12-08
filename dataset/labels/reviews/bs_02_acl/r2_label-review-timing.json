@@ -1,0 +1,29 @@
+{
+  "clip_id": "bs_02_acl",
+  "reviewer": "label-review-timing",
+  "round": 2,
+  "votes": {
+    "harmony-1": "agree",
+    "harmony-2": "agree",
+    "harmony-3": "agree",
+    "harmony-4": "agree",
+    "harmony-5": "agree",
+    "harmony-6": "agree",
+    "identity-1": "agree",
+    "identity-2": "agree",
+    "identity-3": "agree",
+    "timing-2": "disagree"
+  },
+  "comments": {
+    "harmony-1": "Matches my r1 finding (specz_60.png): no voice harmonics 60.3-63.5, only a 600-2200 Hz smear; p1 mouth closed at 62.3-63.1. No second singer.",
+    "harmony-2": "Same as timing-1 (end 60.3).",
+    "harmony-3": "Same as timing-2 apart from start 63.6 vs 63.5, which is within tolerance. I'm withdrawing timing-2 so the continuation segment isn't added twice.",
+    "harmony-4": "Same as timing-3: whistle/whoop arcs, crowd shot.",
+    "harmony-5": "Same as timing-4.",
+    "harmony-6": "s29 is clear close-mic speech (F0 ~110-130 Hz, syllabic bursts) at 298 s, so higher confidence is justified.",
+    "identity-1": "Verified wide290b.jpg: mandolin, bass, p1, banjo, fiddle from left to right. p1 is center.",
+    "identity-2": "Verified bass_mouth_62_65.jpg: clear-lens glasses, and the black shape is the mic windscreen.",
+    "identity-3": "Verified mando52.jpg: long wavy hair, no cap.",
+    "timing-2": "Withdrawn in favor of the equivalent harmony-3 (63.6 vs 63.5 start) to avoid duplicate segments. If both pass, keep only one."
+  }
+}

@@ -1,0 +1,204 @@
+{
+ "clip_id": "beatles_04_washington1964",
+ "reviewer": "label-review-harmony",
+ "round": 1,
+ "accept": [
+  "s1",
+  "s2",
+  "s3",
+  "s12",
+  "s13",
+  "s14",
+  "s15",
+  "s16",
+  "s17",
+  "s18",
+  "s19",
+  "s20",
+  "s21",
+  "s22",
+  "s23",
+  "s24",
+  "s25",
+  "s26"
+ ],
+ "changes": [
+  {
+   "cid": "harmony-1",
+   "action": "modify",
+   "segment_id": "s4",
+   "set": {
+    "person": "p3",
+    "on_screen": "partial",
+    "evidence": "audio+visual",
+    "confidence": 0.6
+   },
+   "reason": "Second half of the same song as s1-s3 (Roll Over Beethoven, p3 lead) after the 28-43 s guitar solo; p3 is framed at the mic singing in the 61-76 s wide shots. One voice only (H 0.16-0.36, residual curve ~0.22 same as solo-voice s1-s3), so no second singer is added.",
+   "evidence": [
+    "chroma key estimate on accomp stem (librosa chroma_cqt + Krumhansl): 0-28 s C# maj, 43-86 s C# maj (same song), 103-211 s B maj, 276-300 s D# maj; i.e. a constant ~-1 semitone transfer offset from Roll Over Beethoven (D), From Me to You (C), I Saw Her Standing There (E) - the 1964 Washington setlist order",
+    "work/review/beatles_04_washington1964/harmony/t056.jpg (56-86 s, 1 fps): 61-75 s p3 (dark hollow-body) has his face at the centre mic throughout; p2 moves up beside him only at 72-76 s; 78-86 s drummer close-up (p3 off screen)",
+    "work/review/beatles_04_washington1964/harmony/g1.jpg (44/46.5/48/50 s): rear-of-stage shot, guitarist seen from behind at the front, singer's face not visible -> partial",
+    "work/review/beatles_04_washington1964/harmony/sp_000.png vs work/review/beatles_04_washington1964/harmony/sp_043.png: same single harmonic stack and register in both halves"
+   ]
+  },
+  {
+   "cid": "harmony-2",
+   "action": "modify",
+   "segment_id": "s5",
+   "set": {
+    "person": "p3",
+    "on_screen": "partial",
+    "evidence": "audio+visual",
+    "confidence": 0.6
+   },
+   "reason": "Second half of the same song as s1-s3 (Roll Over Beethoven, p3 lead) after the 28-43 s guitar solo; p3 is framed at the mic singing in the 61-76 s wide shots. One voice only (H 0.16-0.36, residual curve ~0.22 same as solo-voice s1-s3), so no second singer is added.",
+   "evidence": [
+    "chroma key estimate on accomp stem (librosa chroma_cqt + Krumhansl): 0-28 s C# maj, 43-86 s C# maj (same song), 103-211 s B maj, 276-300 s D# maj; i.e. a constant ~-1 semitone transfer offset from Roll Over Beethoven (D), From Me to You (C), I Saw Her Standing There (E) - the 1964 Washington setlist order",
+    "work/review/beatles_04_washington1964/harmony/t056.jpg (56-86 s, 1 fps): 61-75 s p3 (dark hollow-body) has his face at the centre mic throughout; p2 moves up beside him only at 72-76 s; 78-86 s drummer close-up (p3 off screen)",
+    "work/review/beatles_04_washington1964/harmony/g1.jpg (44/46.5/48/50 s): rear-of-stage shot, guitarist seen from behind at the front, singer's face not visible -> partial",
+    "work/review/beatles_04_washington1964/harmony/sp_000.png vs work/review/beatles_04_washington1964/harmony/sp_043.png: same single harmonic stack and register in both halves"
+   ]
+  },
+  {
+   "cid": "harmony-3",
+   "action": "modify",
+   "segment_id": "s6",
+   "set": {
+    "person": "p3",
+    "on_screen": "true",
+    "evidence": "audio+visual",
+    "confidence": 0.6
+   },
+   "reason": "Second half of the same song as s1-s3 (Roll Over Beethoven, p3 lead) after the 28-43 s guitar solo; p3 is framed at the mic singing in the 61-76 s wide shots. One voice only (H 0.16-0.36, residual curve ~0.22 same as solo-voice s1-s3), so no second singer is added.",
+   "evidence": [
+    "chroma key estimate on accomp stem (librosa chroma_cqt + Krumhansl): 0-28 s C# maj, 43-86 s C# maj (same song), 103-211 s B maj, 276-300 s D# maj; i.e. a constant ~-1 semitone transfer offset from Roll Over Beethoven (D), From Me to You (C), I Saw Her Standing There (E) - the 1964 Washington setlist order",
+    "work/review/beatles_04_washington1964/harmony/t056.jpg (56-86 s, 1 fps): 61-75 s p3 (dark hollow-body) has his face at the centre mic throughout; p2 moves up beside him only at 72-76 s; 78-86 s drummer close-up (p3 off screen)",
+    "work/review/beatles_04_washington1964/harmony/g1.jpg (44/46.5/48/50 s): rear-of-stage shot, guitarist seen from behind at the front, singer's face not visible -> partial",
+    "work/review/beatles_04_washington1964/harmony/sp_000.png vs work/review/beatles_04_washington1964/harmony/sp_043.png: same single harmonic stack and register in both halves"
+   ]
+  },
+  {
+   "cid": "harmony-4",
+   "action": "modify",
+   "segment_id": "s7",
+   "set": {
+    "person": "p3",
+    "on_screen": "true",
+    "evidence": "audio+visual",
+    "confidence": 0.6
+   },
+   "reason": "Second half of the same song as s1-s3 (Roll Over Beethoven, p3 lead) after the 28-43 s guitar solo; p3 is framed at the mic singing in the 61-76 s wide shots. One voice only (H 0.16-0.36, residual curve ~0.22 same as solo-voice s1-s3), so no second singer is added.",
+   "evidence": [
+    "chroma key estimate on accomp stem (librosa chroma_cqt + Krumhansl): 0-28 s C# maj, 43-86 s C# maj (same song), 103-211 s B maj, 276-300 s D# maj; i.e. a constant ~-1 semitone transfer offset from Roll Over Beethoven (D), From Me to You (C), I Saw Her Standing There (E) - the 1964 Washington setlist order",
+    "work/review/beatles_04_washington1964/harmony/t056.jpg (56-86 s, 1 fps): 61-75 s p3 (dark hollow-body) has his face at the centre mic throughout; p2 moves up beside him only at 72-76 s; 78-86 s drummer close-up (p3 off screen)",
+    "work/review/beatles_04_washington1964/harmony/g1.jpg (44/46.5/48/50 s): rear-of-stage shot, guitarist seen from behind at the front, singer's face not visible -> partial",
+    "work/review/beatles_04_washington1964/harmony/sp_000.png vs work/review/beatles_04_washington1964/harmony/sp_043.png: same single harmonic stack and register in both halves"
+   ]
+  },
+  {
+   "cid": "harmony-5",
+   "action": "modify",
+   "segment_id": "s8",
+   "set": {
+    "person": "p3",
+    "on_screen": "true",
+    "evidence": "audio+visual",
+    "confidence": 0.6
+   },
+   "reason": "Second half of the same song as s1-s3 (Roll Over Beethoven, p3 lead) after the 28-43 s guitar solo; p3 is framed at the mic singing in the 61-76 s wide shots. One voice only (H 0.16-0.36, residual curve ~0.22 same as solo-voice s1-s3), so no second singer is added.",
+   "evidence": [
+    "chroma key estimate on accomp stem (librosa chroma_cqt + Krumhansl): 0-28 s C# maj, 43-86 s C# maj (same song), 103-211 s B maj, 276-300 s D# maj; i.e. a constant ~-1 semitone transfer offset from Roll Over Beethoven (D), From Me to You (C), I Saw Her Standing There (E) - the 1964 Washington setlist order",
+    "work/review/beatles_04_washington1964/harmony/t056.jpg (56-86 s, 1 fps): 61-75 s p3 (dark hollow-body) has his face at the centre mic throughout; p2 moves up beside him only at 72-76 s; 78-86 s drummer close-up (p3 off screen)",
+    "work/review/beatles_04_washington1964/harmony/g1.jpg (44/46.5/48/50 s): rear-of-stage shot, guitarist seen from behind at the front, singer's face not visible -> partial",
+    "work/review/beatles_04_washington1964/harmony/sp_000.png vs work/review/beatles_04_washington1964/harmony/sp_043.png: same single harmonic stack and register in both halves"
+   ]
+  },
+  {
+   "cid": "harmony-6",
+   "action": "modify",
+   "segment_id": "s9",
+   "set": {
+    "person": "p3",
+    "on_screen": "partial",
+    "evidence": "audio+visual",
+    "confidence": 0.6
+   },
+   "reason": "Second half of the same song as s1-s3 (Roll Over Beethoven, p3 lead) after the 28-43 s guitar solo; p3 is framed at the mic singing in the 61-76 s wide shots. One voice only (H 0.16-0.36, residual curve ~0.22 same as solo-voice s1-s3), so no second singer is added.",
+   "evidence": [
+    "chroma key estimate on accomp stem (librosa chroma_cqt + Krumhansl): 0-28 s C# maj, 43-86 s C# maj (same song), 103-211 s B maj, 276-300 s D# maj; i.e. a constant ~-1 semitone transfer offset from Roll Over Beethoven (D), From Me to You (C), I Saw Her Standing There (E) - the 1964 Washington setlist order",
+    "work/review/beatles_04_washington1964/harmony/t056.jpg (56-86 s, 1 fps): 61-75 s p3 (dark hollow-body) has his face at the centre mic throughout; p2 moves up beside him only at 72-76 s; 78-86 s drummer close-up (p3 off screen)",
+    "work/review/beatles_04_washington1964/harmony/g1.jpg (44/46.5/48/50 s): rear-of-stage shot, guitarist seen from behind at the front, singer's face not visible -> partial",
+    "work/review/beatles_04_washington1964/harmony/sp_000.png vs work/review/beatles_04_washington1964/harmony/sp_043.png: same single harmonic stack and register in both halves"
+   ]
+  },
+  {
+   "cid": "harmony-7",
+   "action": "modify",
+   "segment_id": "s10",
+   "set": {
+    "person": "p3",
+    "on_screen": "false",
+    "evidence": "audio+visual",
+    "confidence": 0.6
+   },
+   "reason": "Second half of the same song as s1-s3 (Roll Over Beethoven, p3 lead) after the 28-43 s guitar solo; p3 is framed at the mic singing in the 61-76 s wide shots. One voice only (H 0.16-0.36, residual curve ~0.22 same as solo-voice s1-s3), so no second singer is added.",
+   "evidence": [
+    "chroma key estimate on accomp stem (librosa chroma_cqt + Krumhansl): 0-28 s C# maj, 43-86 s C# maj (same song), 103-211 s B maj, 276-300 s D# maj; i.e. a constant ~-1 semitone transfer offset from Roll Over Beethoven (D), From Me to You (C), I Saw Her Standing There (E) - the 1964 Washington setlist order",
+    "work/review/beatles_04_washington1964/harmony/t056.jpg (56-86 s, 1 fps): 61-75 s p3 (dark hollow-body) has his face at the centre mic throughout; p2 moves up beside him only at 72-76 s; 78-86 s drummer close-up (p3 off screen)",
+    "work/review/beatles_04_washington1964/harmony/g1.jpg (44/46.5/48/50 s): rear-of-stage shot, guitarist seen from behind at the front, singer's face not visible -> partial",
+    "work/review/beatles_04_washington1964/harmony/sp_000.png vs work/review/beatles_04_washington1964/harmony/sp_043.png: same single harmonic stack and register in both halves"
+   ]
+  },
+  {
+   "cid": "harmony-8",
+   "action": "modify",
+   "segment_id": "s11",
+   "set": {
+    "person": "p3",
+    "on_screen": "false",
+    "evidence": "audio+visual",
+    "confidence": 0.6
+   },
+   "reason": "Second half of the same song as s1-s3 (Roll Over Beethoven, p3 lead) after the 28-43 s guitar solo; p3 is framed at the mic singing in the 61-76 s wide shots. One voice only (H 0.16-0.36, residual curve ~0.22 same as solo-voice s1-s3), so no second singer is added.",
+   "evidence": [
+    "chroma key estimate on accomp stem (librosa chroma_cqt + Krumhansl): 0-28 s C# maj, 43-86 s C# maj (same song), 103-211 s B maj, 276-300 s D# maj; i.e. a constant ~-1 semitone transfer offset from Roll Over Beethoven (D), From Me to You (C), I Saw Her Standing There (E) - the 1964 Washington setlist order",
+    "work/review/beatles_04_washington1964/harmony/t056.jpg (56-86 s, 1 fps): 61-75 s p3 (dark hollow-body) has his face at the centre mic throughout; p2 moves up beside him only at 72-76 s; 78-86 s drummer close-up (p3 off screen)",
+    "work/review/beatles_04_washington1964/harmony/g1.jpg (44/46.5/48/50 s): rear-of-stage shot, guitarist seen from behind at the front, singer's face not visible -> partial",
+    "work/review/beatles_04_washington1964/harmony/sp_000.png vs work/review/beatles_04_washington1964/harmony/sp_043.png: same single harmonic stack and register in both halves"
+   ]
+  },
+  {
+   "cid": "harmony-9",
+   "action": "modify",
+   "segment_id": "s29",
+   "set": {
+    "person": "p1",
+    "on_screen": "partial",
+    "evidence": "audio+visual",
+    "confidence": 0.45
+   },
+   "reason": "The drummer is not singing: in the 282-290 s close-up p4 is laughing and shaking his head, and the boom mic is above his head, not at his mouth. The song that starts at 276.4 s after the riser is turned is I Saw Her Standing There (key E after the clip-wide offset; it follows From Me to You in the setlist; it opens with a count-in), and p1 sings lead on it. In 291-297 s the singer facing the camera at the shared p1/p2 mic is singing with his mouth wide open, and his face looks like p1's.",
+   "evidence": [
+    "work/review/beatles_04_washington1964/harmony/t274.jpg (274-290 s, 1 fps): p4 laughing and head-shaking while drumming, boom mic tip above his head; 274-281 s rear-of-stage shots",
+    "work/review/beatles_04_washington1964/harmony/t291.jpg and work/review/beatles_04_washington1964/harmony/faces.jpg (291-300 s): two men at one mic, the one facing the camera singing with mouth wide open at 291.5, 294, 295.5 s; the one in front has his back to the camera and his mouth at the mic",
+    "chroma key estimate on accomp stem (librosa chroma_cqt + Krumhansl): 0-28 s C# maj, 43-86 s C# maj (same song), 103-211 s B maj, 276-300 s D# maj; i.e. a constant ~-1 semitone transfer offset from Roll Over Beethoven (D), From Me to You (C), I Saw Her Standing There (E) - the 1964 Washington setlist order"
+   ]
+  },
+  {
+   "cid": "harmony-10",
+   "action": "modify",
+   "segment_id": "s31",
+   "set": {
+    "person": "p2",
+    "on_screen": "partial",
+    "confidence": 0.45,
+    "evidence": "audio+visual"
+   },
+   "reason": "The second voice can be attributed. In 291-297 s two men (p1 and p2) are at the shared mic with their mouths at it, and this is the strongest two-voice stretch in the song (H=0.54). If p1 is lead (see harmony-9), the harmony belongs to p2, his mic partner in every shot of the clip.",
+   "evidence": [
+    "work/review/beatles_04_washington1964/harmony/t291.jpg: both heads at the same mic, one facing the camera singing, the other with his back to it and his mouth at the mic; at ~299.7 s p2's face is clearly visible beside the mic as the singing stops",
+    "analysis.json harmony_regions 289-297 H=0.54"
+   ]
+  }
+ ]
+}

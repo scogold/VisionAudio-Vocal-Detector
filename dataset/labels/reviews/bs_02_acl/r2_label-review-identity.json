@@ -1,0 +1,13 @@
+{"clip_id": "bs_02_acl", "reviewer": "label-review-identity", "round": 2,
+ "votes": {
+  "harmony-1": "agree", "harmony-2": "agree", "harmony-3": "agree", "harmony-4": "agree", "harmony-5": "agree", "harmony-6": "agree",
+  "timing-1": "agree", "timing-2": "agree", "timing-3": "agree", "timing-4": "agree", "timing-5": "agree"
+ },
+ "comments": {
+  "harmony-1": "Verified wide_vocals_58.png: single harmonic stack to ~60.3 s, then only a decaying smear with no harmonics until ~63.6 s. My r1 found the bassist's mouth hidden by the windscreen, so there is no visual support for a second singer. Deleting is better than an unknown attribution.",
+  "harmony-3": "Duplicates timing-2 (63.5 vs 63.6 start). Both are acceptable, and the attribution (p1, on_screen true) matches the frames I checked in r1.",
+  "timing-2": "Duplicates harmony-3, see that comment. Applying both would create overlapping p1 segments, so whoever applies them should keep only one.",
+  "harmony-4": "Verified spec_289.png: only arch-shaped whoop chirps at 4.5-6.0 s offset and no voiced stack. The crowd shot matches my r1 frames.",
+  "timing-5": "Verified specz_286.png: a voiced low-F0 burst at 287.1-288.2 s over the crowd noise. tile2.jpg shows p1 in close-up at his mic, so person p1 and on_screen true are correct."
+ }
+}

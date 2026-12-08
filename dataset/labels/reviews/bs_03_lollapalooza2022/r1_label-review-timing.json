@@ -1,0 +1,47 @@
+{
+  "clip_id": "bs_03_lollapalooza2022",
+  "reviewer": "label-review-timing",
+  "round": 1,
+  "accept": ["s1", "s2", "s3", "s4", "s6", "s13", "s14", "s15", "s16", "s17", "s18", "s19", "s20", "s22", "s23"],
+  "changes": [
+    {"cid": "timing-1", "action": "modify", "segment_id": "s9",
+     "set": {"start": 67.6, "end": 74.8, "on_screen": "partial"},
+     "reason": "The post-song talk is at 67.6-74.8, not 75-79. The 67.6-74.8 region was dropped as 'crowd cheering', but it holds p1's speech. 75-79 is diffuse crowd noise while p1 tunes away from the mic.",
+     "evidence": [
+      "vocal stem 0.1 s RMS: 67.5 -60 dB -> 67.6 -27 dB onset; -22..-28 dB through 74.6; 74.7 -32, 74.8 -37, 75.0-84.6 stays -41..-47 dB (noise floor of crowd)",
+      "accomp stem -44..-52 dB over 68-75, so band is silent and the vocal-stem energy is not bleed",
+      "spectrogram 64-76 s (work/review/bs_03_lollapalooza2022/timing/spec_vocals_64.png): from 67.6 s, choppy harmonic stacks in 0.3-1 s bursts with pitch glides and gaps (speech pattern), not broadband cheering and not sustained sung notes",
+      "spectrogram 74-86 s (spec_vocals_74.png): harmonics stop at ~74.8 s; 75-84.7 s is diffuse broadband noise with no voiced stripes",
+      "frames (tile_64_98.jpg): 65-73 s crowd shots (shot 65.4-73.6), 74-75 s p1 close-up at the mic; 76-81 s p1 looking down at the guitar and tuning, mouth closed, not at the mic"
+     ]},
+    {"cid": "timing-2", "action": "modify", "segment_id": "s10",
+     "set": {"start": 84.7, "end": 87.1},
+     "reason": "Speech starts 1.5 s later and ends 1.2 s earlier than labeled. The labeled 83.2-84.6 and 87.2-88.3 parts are crowd noise only.",
+     "evidence": [
+      "vocal stem 0.1 s RMS: 83.8-84.6 -42..-47 dB, 84.7 -28 dB onset; -22..-29 dB to 86.9; 87.0 -31, 87.1 -36, 87.2-88.8 -39..-51 dB",
+      "spectrogram 74-86 s and 86-98 s (spec_vocals_74.png, spec_vocals_86.png): voiced harmonics begin ~84.7 s and end ~87.0 s",
+      "frame 85-87 s (tile_64_98.jpg): p1 at the mic, mouth open, talking"
+     ]},
+    {"cid": "timing-3", "action": "modify", "segment_id": "s11",
+     "set": {"start": 89.2, "end": 92.2},
+     "reason": "Speech runs 89.2-92.2. The label starts 0.4 s early and runs 1.6 s past the end of the talking into crowd noise.",
+     "evidence": [
+      "vocal stem 0.1 s RMS: 88.8-89.1 -42..-48 dB, 89.2 -28 dB onset; -26..-34 dB to 92.1; 92.2 -38, 92.3+ -42..-48 dB",
+      "spectrogram 86-98 s (spec_vocals_86.png): voiced speech bursts at ~89.2-92.2 s, then diffuse noise only until ~96.2 s"
+     ]},
+    {"cid": "timing-4", "action": "modify", "segment_id": "s12",
+     "set": {"start": 96.2, "end": 97.1},
+     "reason": "The short utterance before the next song lasts 96.2-97.1. The labeled end of 97.6 is 0.5 s late.",
+     "evidence": [
+      "vocal stem 0.1 s RMS: 96.1 -45, 96.2 -37 dB onset; -29..-35 dB to 97.0; 97.1 -40, 97.2-97.6 -43..-52 dB",
+      "spectrogram 86-98 s: harmonic burst ~96.3-97.0 s; accompaniment starts at 97.75 s (accomp stem -54 -> -27 dB)"
+     ]},
+    {"cid": "timing-5", "action": "delete", "segment_id": "s21",
+     "reason": "False vocal during the mandolin solo (instrumental break 248-278 s). The weak vocal-stem energy is instrument bleed, not singing.",
+     "evidence": [
+      "vocal stem RMS 252-264 s only -37..-62 dB (sung parts in this clip are -21..-28 dB), accomp steady at -20 dB",
+      "spectrogram 258-266 s (spec_vocals_258.png): evenly spaced ~400 Hz harmonic stack with tremolo shimmer and no syllabic onsets, matching plucked or bowed string bleed, not voice",
+      "frames 255-266 s (tile_255_267.jpg, f_262.5.jpg): wide shots of the band mid-solo with nobody at a vocal mic; 262-264 s close-up of p2 (mandolin) soloing, mouth closed"
+     ]}
+  ]
+}

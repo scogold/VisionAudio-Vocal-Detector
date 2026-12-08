@@ -1,0 +1,177 @@
+{
+ "clip_id": "beatles_03_tokyo1966",
+ "reviewer": "label-review-timing",
+ "round": 1,
+ "accept": [
+  "s1",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7",
+  "s8",
+  "s9",
+  "s10",
+  "s11",
+  "s12",
+  "s13",
+  "s14",
+  "s15",
+  "s16",
+  "s17",
+  "s18",
+  "s19",
+  "s20",
+  "s21",
+  "s22",
+  "s23",
+  "s24",
+  "s25",
+  "s26",
+  "s27",
+  "s28",
+  "s29",
+  "s30",
+  "s31",
+  "s32",
+  "s33",
+  "s34",
+  "s35",
+  "s36",
+  "s37",
+  "s38",
+  "s39",
+  "s40",
+  "s41",
+  "s42",
+  "s43",
+  "s44",
+  "s45",
+  "s46",
+  "s47",
+  "s48",
+  "s49",
+  "s50",
+  "s51",
+  "s52",
+  "s53",
+  "s54",
+  "s55",
+  "s56",
+  "s57",
+  "s58",
+  "s59",
+  "s60",
+  "s61",
+  "s62",
+  "s63",
+  "s64",
+  "s65",
+  "s66",
+  "s67"
+ ],
+ "changes": [
+  {
+   "cid": "timing-1",
+   "action": "modify",
+   "segment_id": "s68",
+   "set": {
+    "label": "speech",
+    "start": 286.0,
+    "end": 287.7,
+    "confidence": 0.6,
+    "notes": "p3 talking to audience at his mic between songs (speech, not singing); first phrase"
+   },
+   "reason": "s68 is speech, not singing: between-song talk at low accompaniment. Its tail 292.0-294.4 is a steady non-vocal tone after p3 has left the mic. The speech has pauses longer than 0.5 s (287.7-288.8, 289.8-290.6), so it is split into three segments (see timing-2 and timing-3).",
+   "evidence": [
+    "pyin on vocals.wav 286.1-291.9: mean pitch change 0.14-0.17 semitone/10ms, stable fraction 0.59-0.78; sung passages in this clip measure 0.04-0.07 and 0.93-0.99 (12-21 s, 160-172 s, 223-234 s)",
+    "accomp.wav level 286-291 is -22 to -38 dB vs -16 to -20 dB during songs: no band playing, only stray guitar chords",
+    "vocal stem onset at 286.1 (-24 dB; -43 dB at 286.0); bursts 286.1-287.7, 288.8-289.8, 290.6-291.9; spectrogram work/review/beatles_03_tokyo1966/timing/spec_v_284.png shows short gliding-harmonic syllables, not held notes",
+    "frames work/review/beatles_03_tokyo1966/timing/tile_285_2fps.jpg: at 286 s p3 at mic gesturing with an outstretched hand (talking); work/review/beatles_03_tokyo1966/timing/tile_2905_4fps.jpg: p3 at the mic through 292.0, leaves it at 292.25, back turned walking to the drums by 292.5",
+    "292.0-294.4: stem tone at a flat 293 Hz (pitch change 0.03 semitone/10ms, stable fraction 1.00) while p3 is away from the mic, so it is guitar or feedback leaking into the stem, not voice"
+   ]
+  },
+  {
+   "cid": "timing-2",
+   "action": "add",
+   "segment": {
+    "start": 288.8,
+    "end": 289.8,
+    "person": "p3",
+    "label": "speech",
+    "on_screen": "true",
+    "confidence": 0.6,
+    "evidence": "audio+visual",
+    "notes": "p3 talking at his mic between songs; second phrase"
+   },
+   "reason": "second phrase of p3's talk to the audience (see timing-1), separated by a pause longer than 0.5 s",
+   "evidence": [
+    "vocal stem 288.8 -32 dB rising to -13 dB at 289.2, falling to -33 dB by 289.9",
+    "pyin 288.8-290.0: pitch change 0.15 semitone/10ms, stable fraction 0.69 (speech-like)",
+    "frames 288-290 (work/review/beatles_03_tokyo1966/timing/tile_285_2fps.jpg row 2-3): p3 at the mic, mouth moving"
+   ]
+  },
+  {
+   "cid": "timing-3",
+   "action": "add",
+   "segment": {
+    "start": 290.5,
+    "end": 291.9,
+    "person": "p3",
+    "label": "speech",
+    "on_screen": "true",
+    "confidence": 0.6,
+    "evidence": "audio+visual",
+    "notes": "p3 talking at his mic between songs; third phrase, ends as he leaves the mic"
+   },
+   "reason": "third phrase of p3's talk (see timing-1); ends where the steady non-vocal tone starts and p3 steps away from the mic",
+   "evidence": [
+    "vocal stem 290.5 -39 dB, then 290.6 -16 dB; syllables to 291.9",
+    "pyin 290.5-291.9: pitch change 0.17 semitone/10ms, stable fraction 0.59",
+    "work/review/beatles_03_tokyo1966/timing/tile_2905_4fps.jpg: p3 mouth moving at the mic 290.5-292.0, gone from the mic by 292.25"
+   ]
+  },
+  {
+   "cid": "timing-4",
+   "action": "add",
+   "segment": {
+    "start": 281.7,
+    "end": 282.6,
+    "person": "unknown",
+    "label": "speech",
+    "on_screen": "false",
+    "confidence": 0.5,
+    "evidence": "audio",
+    "notes": "short spoken phrase over crowd noise during the crowd shot (272.6-283.0); speaker not visible, probably the start of the between-song talk"
+   },
+   "reason": "missed speech: a clear voiced phrase sits on top of the crowd screaming, and no segment covers it",
+   "evidence": [
+    "vocal stem 281.6-282.5 at -20 to -24 dB, dropping to -40 dB at 282.8",
+    "spectrogram work/review/beatles_03_tokyo1966/timing/spec_v_268.png at 13.6-14.6 s offset: a harmonic voice stack (F0 about 220 Hz) clearly separate from the 1.5-3 kHz crowd noise",
+    "pyin 281.6-282.7: voiced 0.94, pitch change 0.14 semitone/10ms, stable fraction 0.79, the same profile as the p3 talk at 286-291",
+    "shot 272.6-283.0 is a crowd shot (sheet_05 frames 274.5-280.5), so the speaker is off-screen"
+   ]
+  },
+  {
+   "cid": "timing-5",
+   "action": "add",
+   "segment": {
+    "start": 117.0,
+    "end": 118.6,
+    "person": "p3",
+    "role": "lead",
+    "label": "sing",
+    "on_screen": "true",
+    "confidence": 0.6,
+    "evidence": "audio+visual",
+    "notes": "final sung line of the song: p3 at the shared mic; p1 next to him and p2 at his own mic also have open mouths (harmony reviewer to judge)"
+   },
+   "reason": "missed vocal: the last sung phrase of the p3 song after s25 is not covered",
+   "evidence": [
+    "vocal stem jumps from -57 dB (116.9) to -22 dB (117.1), peaks at -16 dB (117.9), and falls below -35 dB at 118.7; gap from s25 (ends 114.8) is 2.2 s, so this is a separate segment",
+    "spectrogram work/review/beatles_03_tokyo1966/timing/spec_v_116.png 1.0-2.6 s offset: harmonic vocal stack with low fundamental, unlike the high-pitched crowd noise from 121 s (pyin median F0 about 660 Hz there)",
+    "frames work/review/beatles_03_tokyo1966/timing/tile_1165_4fps.jpg 116.5-118.25: p3 at the shared mic with mouth open, p1 beside him singing up, p2 at his mic with mouth open at 117.75-118.25; by 118.75 p1 has turned away"
+   ]
+  }
+ ]
+}

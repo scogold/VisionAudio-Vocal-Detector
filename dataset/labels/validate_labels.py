@@ -166,10 +166,11 @@ def validate(path, clip_ids):
             err(f"{where}: evidence must be one of {sorted(EVIDENCE)}")
         if "review" in sg and sg["review"] not in REVIEW:
             err(f"{where}: review must be one of {sorted(REVIEW)}")
-        if ok_range and person and label in LABELS:
+        if ok_range and person and label in LABELS and sg.get("review") != "rejected":
             valid.append((person, label, sg["start"], sg["end"], sid))
 
     # same person + same label: no overlaps, warn on small gaps
+    # (rejected segments stay in the file as an audit trail; like evaluation, they are ignored here)
     valid.sort()
     for a, b in zip(valid, valid[1:]):
         if a[:2] != b[:2]:

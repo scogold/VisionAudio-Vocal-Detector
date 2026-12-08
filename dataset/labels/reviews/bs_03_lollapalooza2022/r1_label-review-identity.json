@@ -1,0 +1,14 @@
+{
+  "clip_id": "bs_03_lollapalooza2022",
+  "reviewer": "label-review-identity",
+  "round": 1,
+  "accept": ["s1", "s2", "s3", "s4", "s5", "s6", "s7", "s8", "s9", "s10", "s11", "s12", "s13", "s14", "s15", "s16", "s17", "s18", "s19", "s20", "s21", "s22"],
+  "changes": [
+    {"cid": "identity-1", "action": "modify", "segment_id": "s23",
+     "set": {"on_screen": "partial"},
+     "reason": "on_screen is 'unknown' but visibility can be determined: the 291.1-300.0 shot is a side-stage camera in which p1 (white embroidered shirt, acoustic guitar) is visible small behind the bass player for the first few seconds, then is hidden behind p2/p3 or out of frame as the camera moves in on the mandolin player.",
+     "evidence": ["frames 291.2-293.0 s: p1 visible as third figure from camera (behind mandolin player p2 and bass player p3), white shirt and guitar",
+                  "frames 295.7-299.7 s: framing tightens on p2 and p3; p1 occluded/out of frame",
+                  "work/review/bs_03_lollapalooza2022/identity/f_291.jpg"]}
+  ]
+}

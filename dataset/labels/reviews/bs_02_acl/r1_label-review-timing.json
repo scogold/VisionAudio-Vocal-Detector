@@ -1,0 +1,32 @@
+{
+  "clip_id": "bs_02_acl",
+  "reviewer": "label-review-timing",
+  "round": 1,
+  "accept": ["s1","s2","s3","s4","s5","s6","s7","s8","s9","s10","s13","s14","s15","s16","s17","s18","s19","s20","s21","s22","s23","s24","s25","s26","s29"],
+  "changes": [
+    {"cid": "timing-1", "action": "modify", "segment_id": "s11", "set": {"end": 60.3},
+     "reason": "p1 lead vocal stops at ~60.3 and doesn't resume until ~63.5. s11 bridges a 3.2 s gap with no lead singing, so it should end at 60.3 (continuation added in timing-2).",
+     "evidence": ["vocal-stem spectrogram 60-64 s (work/review/bs_02_acl/timing/specz_60.png): lead voice harmonics (F0 ~170 Hz with stripes at 170/340/510 Hz) end at 60.3 and return sharply at 63.5; between them only a grainy 600-2200 Hz band with no low fundamental (instrument bleed / fill)",
+                  "frames 62.3, 62.7, 63.1 (tile5.jpg): p1 looking down and smiling with mouth closed; p1 mouth opens at the mic from 63.4",
+                  "vocal-stem RMS 63.1-63.4 drops to -28 to -38 dB re ref, then jumps to 0 dB at 63.6-63.7"]},
+    {"cid": "timing-2", "action": "add", "segment": {"start": 63.5, "end": 71.1, "person": "p1", "label": "sing", "role": "lead", "on_screen": "true", "confidence": 0.85, "evidence": "audio+visual", "notes": "second half of original s11 after the 60.3-63.5 instrumental gap"},
+     "reason": "the rest of the original s11 after the instrumental gap (pairs with timing-1)",
+     "evidence": ["vocal-stem onset at 63.5 (-12.7 dB), 63.7 (+0.7 dB); clear lead harmonics 63.5+ in specz_60.png",
+                  "frames 63.4-67.0 (tile5.jpg): p1 mouth open at mic, shot 62.2-72.0 frames p1 and p5",
+                  "end 71.1 kept: stem falls to -30.7 dB at 71.1"]},
+    {"cid": "timing-3", "action": "delete", "segment_id": "s27",
+     "reason": "crowd whistles and whoops after the song, not p1 speech",
+     "evidence": ["vocal-stem spectrogram 292.5-296.5 s (specz_2925.png): isolated pure-tone arcs at 700-1100 Hz (whistle/whoop) with no low-F0 harmonic stack; p1's actual speech at 287.1 and 298.0 shows F0 ~110-130 Hz with dense harmonics",
+                  "segment median level -24 dB re ref, vs ~0 dB for p1 speaking at the mic",
+                  "frames 294.0 and 295.8: crowd shots (woman clapping and cheering), shot 293.6-297.0"]},
+    {"cid": "timing-4", "action": "delete", "segment_id": "s28",
+     "reason": "crowd whoop, 0.3 s, not p1 speech",
+     "evidence": ["specz_2925.png at 295.7-296.0: a single ~600 Hz tone with no low fundamental, typical of a crowd whoop",
+                  "frame 295.8: crowd shot; level -20 dB re ref, far below p1's at-mic speech"]},
+    {"cid": "timing-5", "action": "add", "segment": {"start": 287.1, "end": 288.0, "person": "p1", "label": "speech", "on_screen": "true", "confidence": 0.6, "evidence": "audio+visual", "notes": "short words at mic after song (likely 'thank you'), over crowd cheering"},
+     "reason": "missed speech: p1 says a few words into the mic during the applause. The generator's notes dropped 276-293 s as crowd cheering, but this burst is a close-mic male voice.",
+     "evidence": ["vocal-stem RMS 287.1-287.8 reaches -0.3 to +1.4 dB re ref (singing level), while the surrounding cheering is -10 to -17 dB",
+                  "specz_286.png (286-290 s): choppy 2-3 syllable voiced bursts with F0 ~110-130 Hz and gliding pitch, speech-like rather than sustained sung vowels",
+                  "frames 286.6-288.3 (tile2.jpg): p1 close-up, mouth at the mic, smiling, hand to hair; no singing posture or guitar playing"]}
+  ]
+}

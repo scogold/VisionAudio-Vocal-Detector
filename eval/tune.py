@@ -33,7 +33,7 @@ LAB = {"none": 0, "sing": 1, "speech": 2}
 def load(feat_dir, ref_dir, prefixes):
     clips = {}
     for f in sorted(Path(feat_dir).glob("*.npz")):
-        if not any(f.stem.startswith(p) for p in prefixes):
+        if f.stem.endswith("_faces") or not any(f.stem.startswith(p) for p in prefixes):
             continue
         ref = Path(ref_dir) / f"{f.stem}.json"
         if ref.exists():

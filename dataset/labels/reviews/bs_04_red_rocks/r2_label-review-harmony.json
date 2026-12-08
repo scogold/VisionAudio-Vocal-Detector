@@ -1,0 +1,25 @@
+{
+  "clip_id": "bs_04_red_rocks",
+  "reviewer": "label-review-harmony",
+  "round": 2,
+  "votes": {
+    "identity-1": "agree",
+    "identity-2": "agree",
+    "identity-3": "agree",
+    "identity-4": "agree",
+    "identity-5": "agree",
+    "identity-6": "agree",
+    "identity-7": "agree",
+    "timing-1": "agree"
+  },
+  "comments": {
+    "identity-1": "Same finding and timing as harmony-2 (p3 chorus harmony). Agree on substance. My p3z_grid_173 frames show his mouth open at the mic, so I'd put confidence nearer 0.7 than 0.45. apply_consensus skips an add that overlaps the same person/label, so only one of the pair will land.",
+    "identity-2": "Duplicates harmony-3; see identity-1 comment.",
+    "identity-3": "Duplicates harmony-4; see identity-1 comment.",
+    "identity-4": "Duplicates harmony-5; see identity-1 comment.",
+    "identity-5": "Duplicates harmony-6; see identity-1 comment.",
+    "identity-6": "Same as harmony-1.",
+    "identity-7": "Verified: harmony/s33_273.6.jpg shows a banjo close-up of p2 with only p1's guitar neck at the left edge; s33_275.5.jpg shows p1's face at the mic. Partial is correct.",
+    "timing-1": "Same as harmony-13. Independent spectral evidence agrees there's no speech, only crowd noise and a whoop."
+  }
+}

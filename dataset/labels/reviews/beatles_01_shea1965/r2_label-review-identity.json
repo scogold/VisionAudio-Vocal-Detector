@@ -1,0 +1,35 @@
+{
+  "clip_id": "beatles_01_shea1965",
+  "reviewer": "label-review-identity",
+  "round": 2,
+  "votes": {
+    "timing-1": "agree",
+    "timing-2": "agree",
+    "timing-3": "agree",
+    "timing-4": "agree",
+    "timing-5": "agree",
+    "timing-6": "agree",
+    "harmony-1": "agree",
+    "harmony-2": "agree",
+    "harmony-3": "agree",
+    "harmony-4": "agree",
+    "harmony-5": "agree",
+    "harmony-6": "agree",
+    "harmony-7": "agree",
+    "harmony-8": "agree",
+    "identity-2": "disagree",
+    "identity-3": "disagree",
+    "identity-4": "disagree"
+  },
+  "comments": {
+    "harmony-1": "Verified hspec_0.png: strong two-voice stack only 0.2-1.7 s, stem near-silent ~1.8-3.9 s. Attributing to p3 (and p1 via harmony-2) at 0.1-1.7 matches the frames I saw (p1+p3 singing at shared mic 0.0-1.25 s).",
+    "harmony-3": "Verified tile2_89.jpg: 91-93.5 s drummer, 94-98 s p3 playing away from mic with mouth closed; no visible second singer.",
+    "harmony-4": "Same frames as harmony-3; p3 not singing 96-98 s; hspec_89 offset 7-8.6 s looks like one harmonic series. I accepted s13 in r1 without checking the stem; withdrawing that.",
+    "harmony-5": "Verified tile1_156.jpg: crowd/police footage, blurred p1 close-up, wide shot, drummer; nobody identifiable as a second singer.",
+    "harmony-7": "Verified tile_205.jpg: 214-216 s is a p2-only close-up, 217-218 s drummer; no visual support for p1/p3 backing at 216-217.1 and H is below threshold.",
+    "harmony-8": "Same as harmony-7.",
+    "identity-2": "Withdrawn in favor of harmony-1/2: the stem is silent ~1.8-3.9 s, so extending s3 back to 0.1 would bridge a >2 s gap. The 0.1-1.7 p1/p3 vocal is better represented as separate segments.",
+    "identity-3": "Withdrawn in favor of harmony-1 (same reason as identity-2).",
+    "identity-4": "Withdrawn: conflicts with harmony-1, which repurposes s2 as p3 at 0.1-1.7 s with correct timing."
+  }
+}

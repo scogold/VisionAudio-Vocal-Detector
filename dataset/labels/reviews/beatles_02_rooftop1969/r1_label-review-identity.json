@@ -1,0 +1,172 @@
+{
+ "clip_id": "beatles_02_rooftop1969",
+ "reviewer": "label-review-identity",
+ "round": 1,
+ "accept": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7",
+  "s8",
+  "s9",
+  "s10",
+  "s11",
+  "s12",
+  "s13",
+  "s14",
+  "s15",
+  "s16",
+  "s17",
+  "s18",
+  "s19",
+  "s20",
+  "s21",
+  "s22",
+  "s23",
+  "s24",
+  "s25",
+  "s26",
+  "s27",
+  "s28",
+  "s29",
+  "s30",
+  "s31",
+  "s32",
+  "s33",
+  "s34",
+  "s35",
+  "s36",
+  "s37",
+  "s38",
+  "s39",
+  "s40",
+  "s41",
+  "s42",
+  "s43",
+  "s44",
+  "s45",
+  "s46",
+  "s47",
+  "s48",
+  "s49",
+  "s50",
+  "s51",
+  "s52",
+  "s53",
+  "s54",
+  "s55",
+  "s56",
+  "s57",
+  "s58",
+  "s59",
+  "s60",
+  "s61",
+  "s62",
+  "s64",
+  "s65",
+  "s69",
+  "s70",
+  "s71",
+  "s72",
+  "s73",
+  "s74",
+  "s75"
+ ],
+ "changes": [
+  {
+   "cid": "identity-1",
+   "action": "modify",
+   "segment_id": "s66",
+   "set": {
+    "on_screen": "false"
+   },
+   "reason": "Camera is on the drummer (p4) close-up for the whole segment; p1 is not in frame.",
+   "evidence": [
+    "frames 240-249 s (1 fps sheet t_09) and 242.5 s: tight close-up of the drummer's face/hair against sky, no other performer visible",
+    "shot detector puts 240.2-252.7 as one shot; the drummer close-up covers it"
+   ]
+  },
+  {
+   "cid": "identity-2",
+   "action": "modify",
+   "segment_id": "s67",
+   "set": {
+    "on_screen": "false"
+   },
+   "reason": "Same drummer close-up shot continues through 247.6-250.0; p1 not visible at any point.",
+   "evidence": [
+    "frames 247, 248.5, 249.5, 251.0 s: drummer (red raincoat, moustache) close-up behind cymbal; next cut at ~253 s goes to p2 close-up"
+   ]
+  },
+  {
+   "cid": "identity-3",
+   "action": "modify",
+   "segment_id": "s63",
+   "set": {
+    "person": "p2",
+    "on_screen": "true"
+   },
+   "reason": "The second voice in this chorus line is attributable: p2 is framed singing at his mic next to p1. The 217-240 shot shows both p1 and p2 at their mics, as in the 85-105 chorus where both were labeled.",
+   "evidence": [
+    "frames 231.0 and 232.0 s: p2 (round glasses, brown fur coat, cream hollow-body) mouth open at his mic; p1 also mouth open at his mic",
+    "two-voice detector H=0.33 on this line"
+   ]
+  },
+  {
+   "cid": "identity-4",
+   "action": "modify",
+   "segment_id": "s68",
+   "set": {
+    "person": "p2",
+    "on_screen": "false"
+   },
+   "reason": "Same repeated chorus line as 218/224/230/236 s, where p2 is seen singing alongside p1 every time, so the second voice is most plausibly p2. The camera is on the drummer close-up, so on_screen is false.",
+   "evidence": [
+    "frames 222.6, 225.3, 231.0, 236.5, 237.5 s: p2 singing at mic on each chorus line of this section",
+    "248-250 s: drummer close-up, neither singer visible",
+    "H=0.31"
+   ]
+  },
+  {
+   "cid": "identity-5",
+   "action": "add",
+   "segment": {
+    "start": 222.1,
+    "end": 223.5,
+    "person": "p2",
+    "label": "sing",
+    "role": "harmony",
+    "on_screen": "true",
+    "confidence": 0.55,
+    "evidence": "visual"
+   },
+   "reason": "p2 is visibly singing on this chorus line together with p1 (s60), but only p1 is labeled.",
+   "evidence": [
+    "frame 222.6 s: p2 mouth wide open at his mic, head tilted up; p1 also at his mic",
+    "role set to harmony to match the file's convention for this section (s58/s65); role choice deferred to harmony reviewer"
+   ]
+  },
+  {
+   "cid": "identity-6",
+   "action": "add",
+   "segment": {
+    "start": 224.8,
+    "end": 226.3,
+    "person": "p2",
+    "label": "sing",
+    "role": "harmony",
+    "on_screen": "true",
+    "confidence": 0.6,
+    "evidence": "audio+visual"
+   },
+   "reason": "Strongest two-voice line in this section (s61 H=0.79) but only p1 is labeled; p2 is framed singing at his mic.",
+   "evidence": [
+    "frame 225.3 s: p2 mouth open at mic, p1 beside him at his mic",
+    "s61 notes H=0.79 (two simultaneous voices)"
+   ]
+  }
+ ]
+}

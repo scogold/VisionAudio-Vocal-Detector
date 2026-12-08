@@ -1,0 +1,18 @@
+{
+  "clip_id": "bs_01_tiny_desk",
+  "reviewer": "label-review-timing",
+  "round": 1,
+  "accept": ["s1", "s2", "s3", "s5", "s6", "s7", "s8", "s9", "s10", "s12", "s13", "s14", "s15",
+             "s17", "s18", "s19", "s21", "s22", "s23", "s24", "s25", "s26",
+             "s27", "s28", "s29", "s30", "s31", "s32", "s33", "s34", "s35"],
+  "changes": [
+    {"cid": "timing-1", "action": "modify", "segment_id": "s20",
+     "set": {"end": 163.3},
+     "reason": "p1's speech ends at ~163.3 s. The rest of s20 (163.4-165.0) is a quiet, off-mic reaction with several simultaneous pitch contours (audience laughter or 'aww'), not p1 talking. Uncovered time is correct for it, because there is no label for laughter.",
+     "evidence": [
+       "work/review/bs_01_tiny_desk/timing/spec_voc_161.png: the choppy single-voice speech harmonics stop at ~163.3 s. From 163.4 to 164.9 s there are 3+ independent gliding contours (~600, ~850, ~1700 Hz) at the same time, which is a multi-voice reaction rather than one speaker",
+       "vocal stem RMS: the speech burst peaks at -24.7 dB at 161.3-162.8, then the 163.6-164.9 part is quieter (peak -29.6, mean -32.9), consistent with being off-mic",
+       "frames 163.8, 164.4 and 165.0 s (work/review/bs_01_tiny_desk/timing/laugh_sheet.jpg): p1 is framed in close-up, smiling with his mouth closed, and is not talking"
+     ]}
+  ]
+}

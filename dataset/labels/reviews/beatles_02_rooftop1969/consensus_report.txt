@@ -1,0 +1,20 @@
+clip beatles_02_rooftop1969: reviewers r1=['label-review-harmony', 'label-review-identity', 'label-review-timing'] r2=['label-review-harmony', 'label-review-identity', 'label-review-timing']
+  harmony-1      delete            votes=3 PASS  (No second singer. p2 (the only other vocalist in frame) is turned away from his mic looking down at his guitar for the whole shot 58-65.5 s while p1 sings alone. H=0.29-0.30 is below the generator's own H_thr=0.3 and far below the confirmed two-voice stretches (0.54-0.82). This is Paul's solo-lead song 0-72 s; the other two-voice hits in it (s4, s6) are equally weak.)
+  harmony-2      delete            votes=3 PASS  (The two-voice hit is below the generator's own threshold (notes say detector H=0.26; segment H=0.27 < H_thr 0.3), and there's no visual sign of a second singer. The shot 14.7-27.2 s shows the drummer (non-vocalist), then p1 singing, with p2 next to him head-down and not visibly singing. In the 0-72 s song only p1 is seen singing (52-64 s).)
+  harmony-3      delete            votes=3 PASS  (The two-voice evidence is below threshold (H=0.19 on the segment, 0.26 in the notes; H_thr=0.3), and no second singer is visible. Same reasoning as harmony-2: 0.8 s of p1's solo lead.)
+  harmony-4      modify            votes=3 PASS  (The second voice can be attributed. In the wide shot 217-240 s, p2 is at his own mic with his mouth open during 230.0-232.5 s while p1 sings. p3 is bent over his guitar away from his mic, so p2 is the only candidate. This matches the file's own s58/s65 (p2 harmony in the same section).)
+  harmony-5      add               votes=3 PASS  (A simultaneous singer is missing. s61 has the highest H in this section (0.79), but only p1 is labeled. Frames show p2 singing at his own mic at the same moment. Role is harmony to match the file's convention in this section (s58, s65); p1 is the visibly dominant singer.)
+  harmony-6      add               votes=3 PASS  (A simultaneous singer is missing on s60. p2 is framed at his mic with his mouth open at 222.5-223.5 s. The vocal stem shows two non-octave pitch tracks (~172 Hz and ~314 Hz), like 224.8-226.3 s. s60's H=0.14 is low, so confidence is lower.)
+  harmony-7      modify            votes=3 PASS  (The whole shot 240.2-252.7 s is a close-up of p4 (the drummer); p1 isn't visible at 241.8-244.2 s.)
+  harmony-8      modify            votes=3 PASS  (Same drummer close-up shot (240.2-252.7 s) covers all of 247.6-250.0 s; p1 isn't visible, so 'partial' is wrong.)
+  identity-1     modify            votes=3 PASS  (Camera is on the drummer (p4) close-up for the whole segment; p1 is not in frame.)
+  identity-2     modify            votes=3 PASS  (Same drummer close-up shot continues through 247.6-250.0; p1 not visible at any point.)
+  identity-3     modify            votes=3 PASS  (The second voice in this chorus line is attributable: p2 is framed singing at his mic next to p1. The 217-240 shot shows both p1 and p2 at their mics, as in the 85-105 chorus where both were labeled.)
+  identity-4     modify            votes=3 PASS  (Same repeated chorus line as 218/224/230/236 s, where p2 is seen singing alongside p1 every time, so the second voice is most plausibly p2. The camera is on the drummer close-up, so on_screen is false.)
+  identity-5     add               votes=3 PASS  (p2 is visibly singing on this chorus line together with p1 (s60), but only p1 is labeled.)
+  identity-6     add               votes=3 PASS  (Strongest two-voice line in this section (s61 H=0.79) but only p1 is labeled; p2 is framed singing at his mic.)
+  timing-1       delete            votes=3 PASS  (Not a voice: the 185.8-186.7 s event is a guitar/keyboard fill bled into the Demucs vocal stem. Its partials do not form one harmonic series.)
+  timing-2       delete            votes=3 PASS  (Guitar slide during the instrumental solo bled into the vocal stem, not singing.)
+SKIP identity-5: add overlaps s77 for same person/label
+SKIP identity-6: add overlaps s76 for same person/label
+result: accepted=64, corrected=6, rejected=5, unreviewed=2

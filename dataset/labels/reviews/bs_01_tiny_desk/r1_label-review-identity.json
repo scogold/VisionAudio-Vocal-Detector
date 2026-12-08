@@ -1,0 +1,29 @@
+{
+  "clip_id": "bs_01_tiny_desk",
+  "reviewer": "label-review-identity",
+  "round": 1,
+  "accept": ["s1", "s2", "s3", "s4", "s5", "s6", "s7", "s8", "s9", "s10", "s11", "s12", "s13", "s14",
+             "s17", "s18", "s19", "s20", "s21", "s22", "s23", "s24", "s25", "s26",
+             "s27", "s28", "s29", "s30", "s31", "s32", "s33", "s34", "s35"],
+  "changes": [
+    {"cid": "identity-1", "action": "delete", "segment_id": "s15",
+     "reason": "Not singing. The song's last sung note ends ~132.4 s. 133.5-138.1 is cheering/whooping/laughter after the song: p1 is visibly laughing/smiling, not singing, and the bandmates are all grinning.",
+     "evidence": ["Wide-shot face crops 133.5-138.0 s (work/review/bs_01_tiny_desk/identity/wide_133_138.jpg): p1 broad smile/laugh, head tilted down at 135.5-138 s. p2, p3, p4 and p5 are smiling with no mic posture",
+                  "Vocal-stem spectrogram 131-139 s (spec_131.png): clean harmonic stack only at 131.0-132.4 s, then broadband noise with no harmonic series at 133.6-138.2 s (applause/cheers). One short ~700 Hz whoop arc at ~136 s"]},
+    {"cid": "identity-2", "action": "delete", "segment_id": "s16",
+     "reason": "Same span as s15. The 'second voice' is applause/cheering noise after the song ends, not a harmony singer. Nobody in frame is singing.",
+     "evidence": ["wide_133_138.jpg: all five performers smiling/laughing, none at a mic singing",
+                  "spec_131.png: no parallel harmonic series in 133.6-138.2 s, only broadband noise"]},
+    {"cid": "identity-3", "action": "add",
+     "segment": {"start": 56.3, "end": 60.1, "person": "p3", "label": "sing", "role": "harmony", "on_screen": "true", "confidence": 0.5, "evidence": "audio+visual"},
+     "reason": "p3 (banjo, black jacket) is framed beside p1 during s8 and is visibly singing: mouth opening and closing in sync, head raised, eyes squinted. This is the same posture labeled as harmony at 94-98 s (s11). The vocal stem shows an extra partial track that doesn't belong to p1's harmonic series.",
+     "evidence": ["Shot 55.6-60.4 face crops at 2.5 fps (p3_56_60.jpg): p3 mouth open at 55.7, 56.1, 56.9, 57.3, 58.1, 58.5, 58.9 and 59.3 s, closed between. The pattern matches sung syllables",
+                  "High-res stem spectrogram 53-61 s (hspec_53.png): at ~59.2-60.0 s there's a steady partial between p1's 2nd and 3rd harmonics, the same signature as the labeled two-voice chorus at 14-18 s (hspec_12.png)",
+                  "Detector H=0.11 for this span is low, so confidence is kept at 0.5"]},
+    {"cid": "identity-4", "action": "modify_performer", "performer_id": "p2",
+     "set": {"desc": "medium-length wavy brown hair and beard, cream short-sleeve shirt with grey/black abstract print, mandolin"},
+     "reason": "p2's hair is chin-length and wavy, not short. The shirt is cream with a dark abstract print. The corrected description separates him from p4 (also brown hair and beard) in close-ups.",
+     "evidence": ["Frames 102-110 s (mandolin close-up) and 161-180 s (p1/p2 medium shot): p2's wavy hair reaches about the jaw/collar"]}
+  ],
+  "notes": "Roster verified from the wide shot at 15 s (full15.png), audience view, left to right: p5 bass (sunglasses, pearl necklace), p2 mandolin, p1 guitar at centre mic, p3 banjo, p4 fiddle. There are 5 performers with no duplicates or merges, and the stage positions are consistent. on_screen checked against the shot list: s6 (42.6-47.9, bass then banjo/fiddle close-ups), s12 (fiddle close-up) and s14 (bass close-up) are correctly false, s32 is correctly partial (banjo/fiddle shot 247-252, then p1). In the speech section, p1 is the only performer visibly talking (161-165 and 179-181 s), bandmates look at p1 during 154-160, and p2's mouth stays closed, so the p1 attribution is accepted. Not proposed: p3 looks like he's mouthing along at 7-9.5 s, but the stem spectrogram for 5-13 s (hspec_5.png) shows only one harmonic series, so I found no audible second voice there."
+}

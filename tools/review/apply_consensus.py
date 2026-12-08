@@ -168,6 +168,8 @@ def main():
         for sid in d.get("accept", []):
             accept_counts[sid] = accept_counts.get(sid, 0) + 1
     for sid, s in segs.items():
+        if s.get("label") != "sing":
+            s.pop("role", None)  # e.g. a sing segment relabelled as speech
         if sid in rejected:
             s["review"] = "rejected"
         elif sid in corrected:

@@ -1,0 +1,33 @@
+clip bs_04_red_rocks: reviewers r1=['label-review-harmony', 'label-review-identity', 'label-review-timing'] r2=['label-review-harmony', 'label-review-identity', 'label-review-timing']
+WITHDRAWN by author: identity-1
+WITHDRAWN by author: identity-2
+WITHDRAWN by author: identity-3
+WITHDRAWN by author: identity-4
+WITHDRAWN by author: identity-5
+  harmony-1      modify_performer  votes=3 PASS  (Bass player sings harmony on both visible choruses (see harmony-2..6); he has his own mic and works it during choruses.)
+  harmony-10     modify            votes=3 PASS  (p2 confirmed singing at his mic with mouth open, not just standing at it.)
+  harmony-11     modify            votes=3 PASS  (p2 confirmed singing at his mic.)
+  harmony-12     modify            votes=3 PASS  (p2 is confirmed singing from ~37 s (raise confidence), but at 35-36 s he is standing back from his mic, so the harmony start should not be 36.2.)
+  harmony-13     delete            votes=3 PASS  (No speech here. p1 is away from his mic, wiping his face and adjusting his guitar between songs; nobody is at a mic. The vocal stem holds broadband crowd cheer and a whistle, with no speech formant structure.)
+  harmony-2      add               votes=3 PASS  (Chorus is a three-part bluegrass trio, not two voices: p3 (bass) is at his mic singing alongside p1 and p2. Timing mirrors the p1/p2 chorus segments s16/s17.)
+  harmony-3      add               votes=3 PASS  (Same chorus continued; p3 singing harmony at his mic. Mirrors s18/s19.)
+  harmony-4      add               votes=3 PASS  (Second chorus: p3 clearly singing at his mic (mouth open). Mirrors s25/s26.)
+  harmony-5      add               votes=3 PASS  (p3 singing harmony at his mic. Mirrors s27/s28.)
+  harmony-6      add               votes=3 PASS  (p3 singing harmony at his mic. Mirrors s29/s30.)
+  harmony-7      modify            votes=3 PASS  (Label note says p2 was only seen at his mic 223-227 s, but he is at his mic singing throughout 216-227 s.)
+  harmony-8      modify            votes=3 PASS  (p2 visibly singing at his mic during this line.)
+  harmony-9      modify            votes=3 PASS  (p2 visibly singing at his mic.)
+  identity-1     add               votes=2 PASS  (The bass player (p3) sings chorus harmony with p2. Visually he moves to his mic for choruses only. The label lists only p1 and p2 for these choruses.)
+  identity-2     add               votes=2 PASS  (The bass player (p3) sings chorus harmony with p2. Visually he moves to his mic for choruses only. The label lists only p1 and p2 for these choruses.)
+  identity-3     add               votes=2 PASS  (The bass player (p3) sings chorus harmony with p2. Visually he moves to his mic for choruses only. The label lists only p1 and p2 for these choruses.)
+  identity-4     add               votes=2 PASS  (The bass player (p3) sings chorus harmony with p2. Visually he moves to his mic for choruses only. The label lists only p1 and p2 for these choruses.)
+  identity-5     add               votes=2 PASS  (The bass player (p3) sings chorus harmony with p2. Visually he moves to his mic for choruses only. The label lists only p1 and p2 for these choruses.)
+  identity-6     modify_performer  votes=3 PASS  (p3 sings chorus harmony at his own mic (see identity-1..5))
+  identity-7     modify            votes=3 PASS  (s33 says on_screen false, but its note says 'p1 framed'. Neither is right. p1 is off-screen for the first ~1 s and visible for the last ~1.4 s.)
+  timing-1       delete            votes=3 PASS  (No speech in 51.8-58.1 s. The vocal stem holds a flat broadband crowd-cheer wash (about -45 dBFS per 0.1 s across the whole span, with no syllable structure) plus one short high whoop. p1 is not talking to the audience: he wipes his face with his hand away from the mic.)
+SKIP identity-1: add overlaps s44 for same person/label
+SKIP identity-2: add overlaps s45 for same person/label
+SKIP identity-3: add overlaps s46 for same person/label
+SKIP identity-4: add overlaps s47 for same person/label
+SKIP identity-5: add overlaps s48 for same person/label
+result: accepted=35, corrected=12, rejected=1

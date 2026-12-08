@@ -4,9 +4,9 @@ Given a video of a musical performance, find **when someone is singing** and **w
 Output follows the label schema in [`dataset/labels/schema.md`](dataset/labels/schema.md): segments with
 `start`, `end`, `person`, `label` (`sing` / `speech` / `crowd_sing`), `role`, `on_screen`, and `confidence`.
 
-> Status: **milestone 1** — audio-only WHEN detection (singing vs speech vs nothing) with a learned
-> combiner, evaluation harness, and Modal async API. WHO (face tracks + active-singer model + voice
-> re-ID) is next; until then every segment's `person` is `"unknown"`.
+> Status: **milestone 2 (in progress)**. WHEN is audio-only (milestone 1). WHO now attributes each sing
+> window to face-identity clusters (`p1..pN` with a bounding box and stage position), including a second
+> simultaneous singer as `harmony`. The Modal image does not include the face models yet.
 
 ## How it works (current)
 
@@ -18,6 +18,49 @@ Output follows the label schema in [`dataset/labels/schema.md`](dataset/labels/s
    - a DSP two-voice (harmony) score
 3. **Combiner**: a logistic regression trained on the dev clips scores each 0.1 s window as none, sing or speech. Hysteresis and smoothing are applied, then the schema rules (merge gaps < 0.5 s, minimum length 0.3 s), then boundaries are snapped to the 20 ms gate edges.
 4. **Confidence** is calibrated with isotonic regression on the dev clips.
+
+### WHO (stage B: `video.py`, `who.py`)
+
+1. **Shots and faces**: PySceneDetect cuts; InsightFace `buffalo_l` (SCRFD detector, ArcFace identity,
+   68-point landmarks) on frames sampled at 10 fps. Detections are linked into tracks within a shot. The
+   mouth opening (inner-lip gap ÷ mouth width) is recorded per face.
+2. **"Is this face singing?" score** per track per 0.1 s: mouth opening, mouth motion, correlation of mouth
+   opening with the **separated vocal stem's** loudness, face size, and mouth relative to the other faces.
+   A logistic regression is fitted on dev (`eval/tune_who.py`). Reference labels don't say which face
+   track is which performer, so face clusters are matched to reference performers by on-screen dominance
+   while they sing (weak labels).
+3. **Identities**: tracks are clustered across shots by ArcFace similarity.
+4. **Attribution**: within each run of sing segments, a Viterbi pass over {persons, unknown} picks the lead
+   per window with a switching cost. A per-clip prior (how much each person has been *seen* singing) lets
+   off-screen windows go to a known singer instead of `unknown`. Where the two-voice score is high, the best
+   other visible singer is added as `harmony`.
+
+## Results (WHO)
+
+Predicted persons are mapped 1:1 to reference performers by Hungarian matching on co-sung time (as in
+diarization scoring). **attr**: on frames with exactly one known reference singer, the share where the
+mapped predicted person is singing. **base**: the same frames if you always name the clip's main singer,
+an oracle baseline that can't do simultaneous singers. **multiF1**: person-set F1 on frames with ≥ 2
+reference singers.
+
+| variant | split | attr | unknown | base | multiF1 | #pred / #ref persons |
+|---|---|---|---|---|---|---|
+| hand-set face score | test | 0.627 | 0.061 | 0.844 | 0.615 | 83 / 21 |
+| fitted score, no prior (v1) | test | 0.633 | 0.244 | 0.844 | 0.633 | 25 / 21 |
+| **fitted + prior + tuned** | dev | 0.773 | 0.000 | 0.754 | 0.716 | 91 / 33 |
+| **fitted + prior + tuned** | test | **0.842** | 0.000 | 0.844 | **0.784** | 46 / 21 |
+
+What this means:
+- **Single singer**: about level with the main-singer baseline on test (0.842 vs 0.844); ahead on 4 of 8
+  test clips and behind on gd_01 (one singer split into 2 clusters) and gd_04.
+- **Simultaneous singers**: 0.78 set-F1, which the baseline can't do at all.
+- **Wide shots are weak.** Faces are tiny and mouth opening is unreliable; most good attributions come from
+  close-ups. The fitted face score leans almost entirely on mouth opening.
+- **Too many persons** (46 predicted vs 21 real on test): low-threshold harmony picks up extra face clusters.
+- **Boxes**: `bbox` is the segment's median face box; for `on_screen: partial` segments it shows where the
+  singer was when visible, not in every frame.
+- WHEN moved slightly with stage B on (test F1 0.927 → 0.929), because the merge-gaps-under-0.5 s rule is
+  re-applied per person.
 
 ## Results (WHEN, 10 ms frames)
 
@@ -44,6 +87,9 @@ python -m venv .venv && .venv/Scripts/pip install -e .[deploy]     # Windows pat
 .venv/Scripts/python -I -m vocaldetector.cli video.mp4 -o out/ [--features feat/]
 .venv/Scripts/python -I eval/evaluate.py out/ dataset/labels
 .venv/Scripts/python -I eval/tune.py [--write]                       # needs cached --features
+.venv/Scripts/python -I tools/extract_faces.py dataset/videos/*.mp4 -o work/feat   # cache face tracks
+.venv/Scripts/python -I eval/tune_who.py [--write]                   # fit/tune WHO on dev, report test
+.venv/Scripts/python -I eval/predict_cached.py -o work/pred_who      # rebuild output from caches
 ```
 
 ### Modal API

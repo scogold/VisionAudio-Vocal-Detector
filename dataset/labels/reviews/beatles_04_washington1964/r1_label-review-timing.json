@@ -1,0 +1,44 @@
+{
+  "clip_id": "beatles_04_washington1964",
+  "reviewer": "label-review-timing",
+  "round": 1,
+  "accept": ["s1", "s4", "s5", "s6", "s7", "s8", "s9", "s10", "s11", "s12", "s13", "s14", "s15", "s16", "s17", "s18", "s19", "s20", "s21", "s22", "s23", "s24", "s25", "s26", "s28", "s29", "s30", "s31"],
+  "changes": [
+    {
+      "cid": "timing-1",
+      "action": "delete",
+      "segment_id": "s3",
+      "reason": "Crowd screaming over the end of the song, not singing. No one is at a mic.",
+      "evidence": [
+        "vocals.wav spectrogram 22-30 s (work/review/beatles_04_washington1964/timing/specg_22.png): from about 23.6 s on, the stem energy is a broadband noise band at 1.5-2.5 kHz with no harmonic stripes in the 100-600 Hz vocal f0 range. This is the classic crowd-scream signature. Sung lines earlier in the song (spec_2.png) show clear harmonic stacks.",
+        "analysis.json candidate 23.1-28.6 has flat=1.0 (fully flat spectrum) and voc_rel_db -13.4, much weaker than s1/s2 (-6.7/-6.8)",
+        "frames 23 s, 25 s, 27 s (timing/s3_frames.jpg): wide shots. p3 is moving away from the mic at the right, and no performer has their face at a mic stand at any of the three times. The 25 s frame has a flashbulb flare."
+      ]
+    },
+    {
+      "cid": "timing-2",
+      "action": "modify",
+      "segment_id": "s2",
+      "set": {"end": 21.6},
+      "reason": "The last sung note ends about 0.4 s before the labelled end.",
+      "evidence": [
+        "vocal stem RMS in 0.1 s steps: -21 dB at 21.1-21.3, -29.8 at 21.5, -37.1 at 21.6, then -44 to -51 dB from 21.7 to 22.0",
+        "specz_20.png: the harmonic stripes stop at about 21.45 s, and only a faint noise smear follows"
+      ]
+    },
+    {
+      "cid": "timing-3",
+      "action": "modify",
+      "segment_id": "s27",
+      "set": {"start": 224.2, "end": 253.8},
+      "reason": "Speech starts at 224.2 s. From 222.3 to 224.1 s there is only a rising crowd-noise ramp. The last spoken syllable ends at 253.7 s, about 1.1 s before the labelled end.",
+      "evidence": [
+        "vocal stem RMS: rises smoothly from -45 dB at 222.3 s to -32 dB at 224.1 s (no syllable structure), then jumps to -21 dB at 224.2 s",
+        "specz_224.png: the first voiced, harmonic syllable (f0 about 150-250 Hz with gliding speech intonation) is at 224.25-224.6 s. spec_222.png 222-224 s shows only diffuse 0.8-1.6 kHz crowd noise.",
+        "vocal stem RMS 253.3-254.3 s: -33 to -43 dB except a short blip at 253.6-253.7 s, falling to -45.5 dB at 253.8 s. spec_238.png shows no harmonic content after about 253.7 s.",
+        "label type speech is confirmed: the 224-253 s spectrograms show short irregular syllables with falling pitch contours (e.g. 229.8-231 s), not sustained sung vowels, and the accompaniment stem is silent (-50 to -57 dB) while the band moves amps (sheet_05 frames 241.5-253.5)"
+      ]
+    }
+  ],
+  "notes": "Not proposed, could not determine: (a) s12 103.1-104.0: a weak harmonic tone at about 270/540 Hz, -35 dB, with p1 and p2 at the centre mic (frame 103.5 s). It could be a count-in or a pickup note, so I left it. (b) 99.5-100.7 s: a very faint tone at 480 Hz in the stem, too weak to call vocals, so no add. (c) 212-218 s and 263.5-266 s are crowd-scream bands without harmonics. I left these uncovered and left s28 unsplit. (d) s29 start 276.4: there are weak vocal-like stripes at 276.8-277.6 s before the clear vocal at 278.6 s. The current start is plausible. (e) s30/s31 harmony attribution is for the harmony reviewer; the singing is continuous across 280-300 s (spec_280.png)."
+}

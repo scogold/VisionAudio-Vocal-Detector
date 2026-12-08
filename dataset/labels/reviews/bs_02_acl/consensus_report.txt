@@ -1,0 +1,19 @@
+clip bs_02_acl: reviewers r1=['label-review-harmony', 'label-review-identity', 'label-review-timing'] r2=['label-review-harmony', 'label-review-identity', 'label-review-timing']
+WITHDRAWN by author: harmony-3
+WITHDRAWN by author: timing-2
+  harmony-1      delete            votes=3 PASS  (No second singer at 60-64 s. The vocal stem has a single harmonic stack (p1) up to about 60.3 s. From 60.3 to 63.6 s there is only a diffuse, decaying smear at about 800-2000 Hz with no harmonic lines, which looks like reverb tail or crowd noise, not a voice. The two-voice detector fired on that smear. No band member is seen singing: 59.6-62.2 is a distant hall/crowd wide shot, and 62.2-72.0 shows p5 (bass) with his own vocal mic, mouth closed or still, while p1 sings.)
+  harmony-2      modify            votes=3 PASS  (s11 (56.7-71.1) spans a 3.3 s gap (60.3-63.6 s) with no singing, well above the 0.5 s merge rule. Cut s11 at the end of the phrase. The second phrase is added in harmony-3.)
+  harmony-3      add               votes=2 PASS  (Second half of the old s11 after the gap. Only p1 sings, shown in the 62.2-72.0 shot with p5.)
+  harmony-4      delete            votes=3 PASS  (Skeptic pass (conf 0.34). 293.5-295.0 is crowd noise, not p1 speech. The vocal stem shows arch-shaped whoop/whistle chirps at about 900-1400 Hz with no formant stack. The video at 289-296 is the hall wide shot and then the crowd clapping. p1 isn't on screen.)
+  harmony-5      delete            votes=3 PASS  (Skeptic pass (conf 0.34). The 0.3 s blip at 295.7-296.0 falls in the crowd-clapping shot. In the stem there is only a weak band at about 900 Hz with crowd chirps around it and no voiced stack. p1's speech starts only at about 297.9 s.)
+  harmony-6      modify            votes=3 PASS  (Skeptic pass confirms s29 as p1 speech. The stem shows a clear voiced formant stack in short, syllable-like bursts at 297.9-299.8 with the accompaniment silent. p1 is framed alone at his mic after the song.)
+  identity-1     modify_performer  votes=3 PASS  (p1 sits in the middle of the five-piece arc, not at stage left. Viewed from the audience, the order left to right is mandolin (p4), bass (p5), p1, banjo (p2), fiddle (p3). The opening shots (0-36 s, 205-236 s) frame only p1, p2 and p3, so p1 looks like he is on the left, but that is a framing effect.)
+  identity-2     modify_performer  votes=3 PASS  (The 'dark sunglasses' in the current description are a mistake. The black shape over his eyes in the 62-72 s profile shot is the foam windscreen of his vocal mic, seen side-on. In frames where his head moves off the mic, he is wearing clear glasses.)
+  identity-3     modify_performer  votes=3 PASS  (No cap is visible in any shot of the mandolin player. He has long wavy brown hair falling over his face.)
+  timing-1       modify            votes=3 PASS  (p1 lead vocal stops at ~60.3 and doesn't resume until ~63.5. s11 bridges a 3.2 s gap with no lead singing, so it should end at 60.3 (continuation added in timing-2).)
+  timing-2       add               votes=2 PASS  (the rest of the original s11 after the instrumental gap (pairs with timing-1))
+  timing-3       delete            votes=3 PASS  (crowd whistles and whoops after the song, not p1 speech)
+  timing-4       delete            votes=3 PASS  (crowd whoop, 0.3 s, not p1 speech)
+  timing-5       add               votes=3 PASS  (missed speech: p1 says a few words into the mic during the applause. The generator's notes dropped 276-293 s as crowd cheering, but this burst is a close-mic male voice.)
+SKIP timing-2: add overlaps s31 for same person/label
+result: accepted=24, corrected=4, rejected=3

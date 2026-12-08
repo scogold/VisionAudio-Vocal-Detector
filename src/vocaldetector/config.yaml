@@ -336,3 +336,61 @@ crepe:
   fmin: 65
   fmax: 1000
   hop_s: 0.01
+faces:
+  model: buffalo_l
+  fps: 10
+  max_height: 720
+  det_size: 640
+  det_thresh: 0.5
+  min_face_px: 24
+  shot_threshold: 27.0
+  track_iou: 0.3
+  track_cos: 0.5
+  track_gap_s: 0.5
+  min_track_s: 0.5
+who:
+  motion_win_s: 0.5
+  corr_win_s: 1.0
+  cluster_min_obs: 5
+  cluster_dist: 0.8
+  chain_gap_s: 4.0
+  offscreen_p: 0.5
+  unknown_p: 0.05
+  switch_penalty: 16.0
+  lead_min: 0.3
+  two_voice_min: 0.3
+  harmony_min: 0.4
+  merge_gap_s: 0.5
+  min_seg_s: 0.3
+  score:
+    features:
+    - mouth
+    - mouth_std
+    - corr
+    - size
+    - mouth_rel
+    - nvis_inv
+    mean:
+    - 0.15412112525205582
+    - 0.060739595681082746
+    - 0.04902222465237075
+    - 0.16240347942926764
+    - 0.6241629878419688
+    - 0.37996326236146666
+    scale:
+    - 0.4566105396550455
+    - 0.3657094269376397
+    - 0.4132449720230066
+    - 0.17819788000673284
+    - 0.3605154712508905
+    - 0.320079708592365
+    coef:
+    - 0.34768762567101913
+    - -0.03830640865254101
+    - 0.06751533016572345
+    - 0.17926301655889257
+    - 0.06615914254358948
+    - 0.032769627292159036
+    intercept: -0.1771600728533282
+  prior_weight: 3.0
+  prior_min: 0.3

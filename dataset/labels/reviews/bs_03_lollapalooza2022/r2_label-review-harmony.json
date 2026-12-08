@@ -1,0 +1,21 @@
+{
+  "clip_id": "bs_03_lollapalooza2022",
+  "reviewer": "label-review-harmony",
+  "round": 2,
+  "votes": {
+    "timing-1": "agree",
+    "timing-2": "agree",
+    "timing-3": "agree",
+    "timing-4": "agree",
+    "timing-5": "agree",
+    "identity-1": "agree"
+  },
+  "comments": {
+    "timing-1": "Verified: vocals.wav 0.1 s RMS jumps -59 to -27 dB at 67.6 s, stays -21..-30 dB with short gaps to 74.6 s, then sits at -41..-48 dB from 75.0 s on (crowd floor). spec_vocals_64.png shows choppy formant bursts with glides, which is speech, not cheering.",
+    "timing-2": "Verified RMS: onset 84.7 s (-46 to -28 dB), drops below -35 dB at 87.1 s.",
+    "timing-3": "Verified RMS: onset 89.2 s (-41 to -28 dB), drops to -37 dB at 92.2 s and -41 dB at 92.3 s.",
+    "timing-4": "Verified RMS: onset 96.2 s (-45 to -36 dB), drops to -40 dB at 97.1 s.",
+    "timing-5": "Same finding as my harmony-4 (no sung voice during the mandolin solo).",
+    "identity-1": "f_291.jpg: first frames show a third, distant figure behind p2/p3, later frames tighten on p2/p3 with p1 out of frame. 'partial' fits better than 'unknown'."
+  }
+}

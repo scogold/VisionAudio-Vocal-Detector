@@ -1,0 +1,180 @@
+{
+ "clip_id": "bs_04_red_rocks",
+ "reviewer": "label-review-identity",
+ "round": 1,
+ "accept": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s8",
+  "s9",
+  "s10",
+  "s11",
+  "s12",
+  "s13",
+  "s14",
+  "s15",
+  "s16",
+  "s17",
+  "s18",
+  "s19",
+  "s20",
+  "s21",
+  "s22",
+  "s23",
+  "s24",
+  "s25",
+  "s26",
+  "s27",
+  "s28",
+  "s29",
+  "s30",
+  "s31",
+  "s32",
+  "s34",
+  "s35",
+  "s36",
+  "s37",
+  "s38",
+  "s39",
+  "s40",
+  "s41",
+  "s42",
+  "s43"
+ ],
+ "changes": [
+  {
+   "cid": "identity-1",
+   "action": "add",
+   "segment": {
+    "start": 173.4,
+    "end": 176.4,
+    "person": "p3",
+    "label": "sing",
+    "role": "harmony",
+    "on_screen": "true",
+    "confidence": 0.45,
+    "evidence": "visual",
+    "notes": "bass player at own mic singing chorus harmony (third voice, with p2)"
+   },
+   "reason": "The bass player (p3) sings chorus harmony with p2. Visually he moves to his mic for choruses only. The label lists only p1 and p2 for these choruses.",
+   "evidence": [
+    "face_174.jpg (crop 174-184 s, 2 fps): bass player (p3) keeps his mouth at his own mic through the chorus, mouth visibly open at 174.5, 176, 177, 180 s",
+    "z_186.jpg (verse 186-190 s, p1 singing alone): p3 head tilted up/away from the mic, mouth closed, so he goes to the mic only for the chorus",
+    "z_178.jpg: p2 and p3 both at their mics singing while p1 sings lead"
+   ]
+  },
+  {
+   "cid": "identity-2",
+   "action": "add",
+   "segment": {
+    "start": 177.0,
+    "end": 183.9,
+    "person": "p3",
+    "label": "sing",
+    "role": "harmony",
+    "on_screen": "true",
+    "confidence": 0.45,
+    "evidence": "visual",
+    "notes": "bass player at own mic singing chorus harmony (third voice, with p2)"
+   },
+   "reason": "The bass player (p3) sings chorus harmony with p2. Visually he moves to his mic for choruses only. The label lists only p1 and p2 for these choruses.",
+   "evidence": [
+    "face_174.jpg (crop 174-184 s, 2 fps): bass player (p3) keeps his mouth at his own mic through the chorus, mouth visibly open at 174.5, 176, 177, 180 s",
+    "z_186.jpg (verse 186-190 s, p1 singing alone): p3 head tilted up/away from the mic, mouth closed, so he goes to the mic only for the chorus",
+    "z_178.jpg: p2 and p3 both at their mics singing while p1 sings lead"
+   ]
+  },
+  {
+   "cid": "identity-3",
+   "action": "add",
+   "segment": {
+    "start": 216.4,
+    "end": 219.4,
+    "person": "p3",
+    "label": "sing",
+    "role": "harmony",
+    "on_screen": "true",
+    "confidence": 0.45,
+    "evidence": "visual",
+    "notes": "bass player at own mic singing chorus harmony (third voice, with p2)"
+   },
+   "reason": "The bass player (p3) sings chorus harmony with p2. Visually he moves to his mic for choruses only. The label lists only p1 and p2 for these choruses.",
+   "evidence": [
+    "face_209.jpg (1 fps crop 209-226 s): during verse 209-214 s p3 stands back from his mic looking away; from 216 s on he is at the mic with mouth open, the same moment p2 steps to his mic",
+    "wide shot 202.5-227.5 s keeps p3 in frame for the whole chorus"
+   ]
+  },
+  {
+   "cid": "identity-4",
+   "action": "add",
+   "segment": {
+    "start": 220.0,
+    "end": 222.8,
+    "person": "p3",
+    "label": "sing",
+    "role": "harmony",
+    "on_screen": "true",
+    "confidence": 0.45,
+    "evidence": "visual",
+    "notes": "bass player at own mic singing chorus harmony (third voice, with p2)"
+   },
+   "reason": "The bass player (p3) sings chorus harmony with p2. Visually he moves to his mic for choruses only. The label lists only p1 and p2 for these choruses.",
+   "evidence": [
+    "face_209.jpg (1 fps crop 209-226 s): during verse 209-214 s p3 stands back from his mic looking away; from 216 s on he is at the mic with mouth open, the same moment p2 steps to his mic",
+    "wide shot 202.5-227.5 s keeps p3 in frame for the whole chorus"
+   ]
+  },
+  {
+   "cid": "identity-5",
+   "action": "add",
+   "segment": {
+    "start": 223.7,
+    "end": 226.8,
+    "person": "p3",
+    "label": "sing",
+    "role": "harmony",
+    "on_screen": "true",
+    "confidence": 0.45,
+    "evidence": "visual",
+    "notes": "bass player at own mic singing chorus harmony (third voice, with p2)"
+   },
+   "reason": "The bass player (p3) sings chorus harmony with p2. Visually he moves to his mic for choruses only. The label lists only p1 and p2 for these choruses.",
+   "evidence": [
+    "face_209.jpg (1 fps crop 209-226 s): during verse 209-214 s p3 stands back from his mic looking away; from 216 s on he is at the mic with mouth open, the same moment p2 steps to his mic",
+    "wide shot 202.5-227.5 s keeps p3 in frame for the whole chorus"
+   ]
+  },
+  {
+   "cid": "identity-6",
+   "action": "modify_performer",
+   "performer_id": "p3",
+   "set": {
+    "is_vocalist": true
+   },
+   "reason": "p3 sings chorus harmony at his own mic (see identity-1..5)",
+   "evidence": [
+    "face_174.jpg (crop 174-184 s, 2 fps): bass player (p3) keeps his mouth at his own mic through the chorus, mouth visibly open at 174.5, 176, 177, 180 s",
+    "face_209.jpg (1 fps crop 209-226 s): during verse 209-214 s p3 stands back from his mic looking away; from 216 s on he is at the mic with mouth open, the same moment p2 steps to his mic"
+   ]
+  },
+  {
+   "cid": "identity-7",
+   "action": "modify",
+   "segment_id": "s33",
+   "set": {
+    "on_screen": "partial",
+    "notes": "camera zooms out from p2 (banjo) close-up; p1 enters frame ~274.5 s, face visible from ~275 s"
+   },
+   "reason": "s33 says on_screen false, but its note says 'p1 framed'. Neither is right. p1 is off-screen for the first ~1 s and visible for the last ~1.4 s.",
+   "evidence": [
+    "t_266.jpg (2 fps 266-278 s): 273.5-274.0 s tight banjo close-up of p2, p1 not in frame",
+    "274.5 s p1 guitar enters left edge; 275.0-275.5 s p1 face at mic singing; 276.0 s+ both p1 and p2 fully framed"
+   ]
+  }
+ ],
+ "notes": "Roster of 4 checked: no duplicates or merges. Order from audience view is mandolin (p4), bass (p3), guitar/lead (p1), banjo (p2), consistent across the building-backdrop and rock-backdrop angles. s7 (51.8-58.1 speech) not accepted and not changed: vocal stem ~= mix (crowd noise), p1 wipes his face 52-54 s and is at the mic only around 54.5-55.5 s, so the attribution can't be confirmed. Unknown chorus voices s2/s4/s38/s40/s42 accepted as unknown: in the visible choruses both p2 and p3 sing harmony, so the off-screen second voice can't be pinned to one of them. p2 open mouth at 270-272 s has no vocal-stem energy (-77 dBFS), so it's correctly unlabeled."
+}

@@ -1,0 +1,14 @@
+clip bs_01_tiny_desk: reviewers r1=['label-review-harmony', 'label-review-identity', 'label-review-timing'] r2=['label-review-harmony', 'label-review-identity', 'label-review-timing']
+  harmony-1      add               votes=3 PASS  (Missed harmony. This chorus line repeats the 14.0-18.0 s chorus where p3 harmony (s4) is already labeled, and p3 is visibly singing in this shot.)
+  harmony-2      add               votes=3 PASS  (Missed harmony in the third pass of the same chorus line (s12 is lead only). The two-voice signature matches s4 and harmony-1. Attributed to p3, who is seen singing harmony on this line twice and was at the mic at 94-98 s. p3 is off-screen (the shot 98.0-103.1 is a fiddle close-up), so confidence is lower.)
+  harmony-3      delete            votes=3 PASS  (Not sung harmony. 133.5-138 s is crowd cheering and applause right after song 1 ends at ~132.3 s. The 'two-voice' detector fired on the many overlapping whoops.)
+  harmony-4      delete            votes=3 PASS  (Same window as s16. It is post-song cheering and applause, not p1 singing. Song 1's last sung note (sustained 246 Hz) ends at ~132.2 s, inside s14.)
+  harmony-5      modify            votes=3 PASS  (Skeptic pass confirmed the second voice in audio (with visual support), so confidence can go up from 0.55.)
+  harmony-6      modify            votes=3 PASS  (Skeptic pass confirmed it: p3 is visibly singing and the audio shows two simultaneous voices, so confidence can go up from 0.6.)
+  identity-1     delete            votes=3 PASS  (Not singing. The song's last sung note ends ~132.4 s. 133.5-138.1 is cheering/whooping/laughter after the song: p1 is visibly laughing/smiling, not singing, and the bandmates are all grinning.)
+  identity-2     delete            votes=3 PASS  (Same span as s15. The 'second voice' is applause/cheering noise after the song ends, not a harmony singer. Nobody in frame is singing.)
+  identity-3     add               votes=2 PASS  (p3 (banjo, black jacket) is framed beside p1 during s8 and is visibly singing: mouth opening and closing in sync, head raised, eyes squinted. This is the same posture labeled as harmony at 94-98 s (s11). The vocal stem shows an extra partial track that doesn't belong to p1's harmonic series.)
+  identity-4     modify_performer  votes=3 PASS  (p2's hair is chin-length and wavy, not short. The shirt is cream with a dark abstract print. The corrected description separates him from p4 (also brown hair and beard) in close-ups.)
+  timing-1       modify            votes=3 PASS  (p1's speech ends at ~163.3 s. The rest of s20 (163.4-165.0) is a quiet, off-mic reaction with several simultaneous pitch contours (audience laughter or 'aww'), not p1 talking. Uncovered time is correct for it, because there is no label for laughter.)
+SKIP identity-3: add overlaps s36 for same person/label
+result: accepted=30, corrected=5, rejected=2

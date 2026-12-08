@@ -1,0 +1,21 @@
+{
+  "clip_id": "bs_02_acl",
+  "reviewer": "label-review-identity",
+  "round": 1,
+  "accept": ["s1","s2","s3","s4","s5","s6","s7","s8","s9","s10","s11","s12","s13","s14","s15","s16","s17","s18","s19","s20","s21","s22","s23","s24","s25","s26","s27","s28","s29"],
+  "changes": [
+    {"cid": "identity-1", "action": "modify_performer", "performer_id": "p1",
+     "set": {"stage_position": "center"},
+     "reason": "p1 sits in the middle of the five-piece arc, not at stage left. Viewed from the audience, the order left to right is mandolin (p4), bass (p5), p1, banjo (p2), fiddle (p3). The opening shots (0-36 s, 205-236 s) frame only p1, p2 and p3, so p1 looks like he is on the left, but that is a framing effect.",
+     "evidence": ["290.5 s wide house shot (work/review/bs_02_acl/identity/wide290b.jpg): left to right are mandolin player, bassist, p1 with guitar, banjo player, fiddler", "133.5 s and 163.5/187.5 s wide shots from the side (sheets 02/03) show the same order", "225.3 s side shot (f225.jpg): mandolin in front, then bass, then p1, banjo and fiddle", "62-72 s shot: bassist sits directly to p1's audience-left"]},
+    {"cid": "identity-2", "action": "modify_performer", "performer_id": "p5",
+     "set": {"desc": "slicked-back dark hair, short beard, clear eyeglasses, in-ear monitor, dark paisley/floral long-sleeve shirt, jeans, upright bass; has his own vocal mic"},
+     "reason": "The 'dark sunglasses' in the current description are a mistake. The black shape over his eyes in the 62-72 s profile shot is the foam windscreen of his vocal mic, seen side-on. In frames where his head moves off the mic, he is wearing clear glasses.",
+     "evidence": ["62.3-63.0 s zoom (bass_mouth_62_65.jpg, first row): clear-lensed glasses with his eyes visible, and the black foam mic sits separately in front of his mouth", "225.3 s (f225.jpg): clear glasses, no sunglasses"]},
+    {"cid": "identity-3", "action": "modify_performer", "performer_id": "p4",
+     "set": {"desc": "long wavy brown hair, beard, blue 'Texas' graphic t-shirt, mandolin; at far audience-left"},
+     "reason": "No cap is visible in any shot of the mandolin player. He has long wavy brown hair falling over his face.",
+     "evidence": ["49.8-56.1 s shot (t50_56.jpg, mando52.jpg): bare head with long wavy brown hair", "225.3 s (f225.jpg): same, no cap"]}
+  ],
+  "notes": "I checked every sing and speech segment's attribution and on_screen against frames, including the frames just after each cut. p1 is the only performer seen vocalizing. Off-p1 shots during vocals: 49.8-56.1 s (mandolin/bass shot with p1 visible in the background, so on_screen true is fine); 72.0-75.0 s (fiddler close-up, mouth closed and not at the mic, so s13 stays p1 with on_screen false); 191.0-194.0 s and 293.6-297.0 s (crowd shots, so on_screen false is right for s14, s27 and s28). For s12 (60-64 s harmony), 60-62.2 s is a distant house shot. At 62.2-63.3 s the bassist is leaning into his own mic, but his mouth is hidden by the windscreen, so I can't confirm he is singing. Keeping person unknown is correct, and the bassist is a plausible candidate."
+}

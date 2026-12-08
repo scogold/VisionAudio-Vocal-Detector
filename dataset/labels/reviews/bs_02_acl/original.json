@@ -1,0 +1,619 @@
+{
+  "schema_version": "1.0",
+  "clip_id": "bs_02_acl",
+  "video": {
+    "file": "videos/bs_02_acl.mp4",
+    "duration_s": 300.01,
+    "fps": 23.976,
+    "width": 1280,
+    "height": 720
+  },
+  "generator": {
+    "kind": "ai",
+    "name": "autolabel-v1",
+    "models": [
+      "htdemucs (demucs 4, vocal stem separation, CUDA)",
+      "PySceneDetect ContentDetector (shots)",
+      "two-harmonic-series poly detector (adapted from review harmony_poly2.py)",
+      "autocorrelation voicing check",
+      "claude-opus-5-5 (visual attribution from 3 s frame contact sheets + dense frames at hand-offs)"
+    ],
+    "created_at": "2026-12-03T19:42:13Z",
+    "params": {
+      "vad": "RMS energy on Demucs vocal stem with hysteresis",
+      "ref_percentile": 99.5,
+      "on_db_below_ref": 20.0,
+      "off_db_below_ref": 27.0,
+      "abs_floor_dbfs": -48.0,
+      "median_smooth_s": 0.3,
+      "merge_gap_s": 0.5,
+      "min_seg_s": 0.3,
+      "min_band_ratio": 0.5,
+      "ref_db": -16.5,
+      "voicing_gate": {
+        "min_voiced": 0.35,
+        "max_flat": 0.95,
+        "flat_rule_only_below_voiced": 0.6
+      },
+      "harmony": {
+        "H_thr": 0.3,
+        "window_s": 1.0,
+        "auto_unknown_conf": 0.35
+      },
+      "on_screen": {
+        "rule": "share framed >=0.9 true, <=0.1 false, else partial",
+        "snap_to_shot_s": 1.5
+      },
+      "shot_detector": {
+        "threshold": 27.0,
+        "min_scene_len_frames": 8
+      },
+      "frame_sample_every_s": 3.0,
+      "weak_audio_db": -17.0,
+      "weak_audio_conf_factor": 0.85,
+      "stage_position": "audience view",
+      "dropped_by_voicing_gate_s": 0,
+      "attribution_notes": "Austin City Limits TV, seated acoustic set, good lighting. p1 is the only singer seen at a mic in this clip. 72-191 s instrumental. 256-260 s and 276-293 s vocal-stem activity is crowd cheering at song ends (crowd shots, p1 smiling, not singing) and is dropped. 293-300 s short words from p1 at the mic after the song (speech, low confidence). Two-voice detector fires at 60-64 s during a wide shot; second voice left as unknown.",
+      "scripts": "tools/autolabel/{prep,segment,analyze,build2}.py"
+    }
+  },
+  "performers": [
+    {
+      "id": "p1",
+      "desc": "long light-brown hair, light-blue denim jacket over dark t-shirt, acoustic guitar, seated at mic",
+      "instrument": "guitar",
+      "stage_position": "left",
+      "is_vocalist": true
+    },
+    {
+      "id": "p2",
+      "desc": "curly dark hair, light short-sleeve shirt, jeans, banjo, seated",
+      "instrument": "banjo",
+      "stage_position": "center",
+      "is_vocalist": false
+    },
+    {
+      "id": "p3",
+      "desc": "dark hair, maroon/brown short-sleeve shirt, fiddle, seated",
+      "instrument": "fiddle",
+      "stage_position": "right",
+      "is_vocalist": false
+    },
+    {
+      "id": "p4",
+      "desc": "beard, cap, blue 'Texas' t-shirt, mandolin",
+      "instrument": "mandolin",
+      "stage_position": "left",
+      "is_vocalist": false
+    },
+    {
+      "id": "p5",
+      "desc": "dark sunglasses, beard, paisley shirt, upright bass",
+      "instrument": "bass",
+      "stage_position": "left",
+      "is_vocalist": false
+    }
+  ],
+  "shots": [
+    {
+      "start": 0.0,
+      "end": 8.0
+    },
+    {
+      "start": 8.0,
+      "end": 16.6
+    },
+    {
+      "start": 16.6,
+      "end": 22.4
+    },
+    {
+      "start": 22.4,
+      "end": 28.0
+    },
+    {
+      "start": 28.0,
+      "end": 36.1
+    },
+    {
+      "start": 36.1,
+      "end": 49.8
+    },
+    {
+      "start": 49.8,
+      "end": 56.1
+    },
+    {
+      "start": 56.1,
+      "end": 59.6
+    },
+    {
+      "start": 59.6,
+      "end": 62.2
+    },
+    {
+      "start": 62.2,
+      "end": 72.0
+    },
+    {
+      "start": 72.0,
+      "end": 75.0
+    },
+    {
+      "start": 75.0,
+      "end": 89.5
+    },
+    {
+      "start": 89.5,
+      "end": 110.9
+    },
+    {
+      "start": 110.9,
+      "end": 122.3
+    },
+    {
+      "start": 122.3,
+      "end": 127.9
+    },
+    {
+      "start": 127.9,
+      "end": 133.2
+    },
+    {
+      "start": 133.2,
+      "end": 139.4
+    },
+    {
+      "start": 139.4,
+      "end": 162.9
+    },
+    {
+      "start": 162.9,
+      "end": 168.9
+    },
+    {
+      "start": 168.9,
+      "end": 185.1
+    },
+    {
+      "start": 185.1,
+      "end": 191.0
+    },
+    {
+      "start": 191.0,
+      "end": 194.0
+    },
+    {
+      "start": 194.0,
+      "end": 202.7
+    },
+    {
+      "start": 202.7,
+      "end": 205.2
+    },
+    {
+      "start": 205.2,
+      "end": 208.7
+    },
+    {
+      "start": 208.7,
+      "end": 220.0
+    },
+    {
+      "start": 220.0,
+      "end": 225.0
+    },
+    {
+      "start": 225.0,
+      "end": 226.9
+    },
+    {
+      "start": 226.9,
+      "end": 231.6
+    },
+    {
+      "start": 231.6,
+      "end": 238.1
+    },
+    {
+      "start": 238.1,
+      "end": 251.5
+    },
+    {
+      "start": 251.5,
+      "end": 259.4
+    },
+    {
+      "start": 259.4,
+      "end": 289.0
+    },
+    {
+      "start": 289.0,
+      "end": 293.6
+    },
+    {
+      "start": 293.6,
+      "end": 297.0
+    },
+    {
+      "start": 297.0,
+      "end": 300.01
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "start": 0.0,
+      "end": 0.8,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.00"
+    },
+    {
+      "id": "s2",
+      "start": 2.7,
+      "end": 5.7,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.12"
+    },
+    {
+      "id": "s3",
+      "start": 9.1,
+      "end": 12.3,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.08"
+    },
+    {
+      "id": "s4",
+      "start": 13.0,
+      "end": 15.9,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.11"
+    },
+    {
+      "id": "s5",
+      "start": 22.8,
+      "end": 28.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.07"
+    },
+    {
+      "id": "s6",
+      "start": 29.3,
+      "end": 33.2,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.13"
+    },
+    {
+      "id": "s7",
+      "start": 36.4,
+      "end": 41.7,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.09"
+    },
+    {
+      "id": "s8",
+      "start": 43.1,
+      "end": 47.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.11"
+    },
+    {
+      "id": "s9",
+      "start": 50.0,
+      "end": 51.9,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.11"
+    },
+    {
+      "id": "s10",
+      "start": 53.4,
+      "end": 55.5,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.14"
+    },
+    {
+      "id": "s11",
+      "start": 56.7,
+      "end": 71.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.21"
+    },
+    {
+      "id": "s12",
+      "start": 60.0,
+      "end": 64.0,
+      "person": "unknown",
+      "label": "sing",
+      "role": "harmony",
+      "on_screen": "unknown",
+      "confidence": 0.35,
+      "evidence": "audio",
+      "review": "unreviewed",
+      "notes": "two-voice detector H=0.42; second voice not visibly attributable; H=0.43"
+    },
+    {
+      "id": "s13",
+      "start": 72.2,
+      "end": 73.3,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "false",
+      "confidence": 0.77,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.05"
+    },
+    {
+      "id": "s14",
+      "start": 191.7,
+      "end": 194.2,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "false",
+      "confidence": 0.77,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.08"
+    },
+    {
+      "id": "s15",
+      "start": 195.0,
+      "end": 197.3,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.04"
+    },
+    {
+      "id": "s16",
+      "start": 198.4,
+      "end": 202.5,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.09"
+    },
+    {
+      "id": "s17",
+      "start": 205.8,
+      "end": 211.5,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.09"
+    },
+    {
+      "id": "s18",
+      "start": 213.1,
+      "end": 217.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.08"
+    },
+    {
+      "id": "s19",
+      "start": 220.2,
+      "end": 222.3,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.10"
+    },
+    {
+      "id": "s20",
+      "start": 223.5,
+      "end": 225.6,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.17"
+    },
+    {
+      "id": "s21",
+      "start": 227.1,
+      "end": 231.8,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.13"
+    },
+    {
+      "id": "s22",
+      "start": 234.5,
+      "end": 237.2,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.25"
+    },
+    {
+      "id": "s23",
+      "start": 238.6,
+      "end": 242.2,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.05"
+    },
+    {
+      "id": "s24",
+      "start": 248.5,
+      "end": 251.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.72,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.05"
+    },
+    {
+      "id": "s25",
+      "start": 263.3,
+      "end": 266.2,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.07"
+    },
+    {
+      "id": "s26",
+      "start": 267.0,
+      "end": 271.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at mic; H=0.09"
+    },
+    {
+      "id": "s27",
+      "start": 293.5,
+      "end": 295.0,
+      "person": "p1",
+      "label": "speech",
+      "on_screen": "false",
+      "confidence": 0.34,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "after the song, accompaniment silent; crowd shots then p1 at mic; may include crowd noise; H=0.30"
+    },
+    {
+      "id": "s28",
+      "start": 295.7,
+      "end": 296.0,
+      "person": "p1",
+      "label": "speech",
+      "on_screen": "false",
+      "confidence": 0.34,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "after the song, accompaniment silent; crowd shots then p1 at mic; may include crowd noise; H=0.17"
+    },
+    {
+      "id": "s29",
+      "start": 297.9,
+      "end": 299.8,
+      "person": "p1",
+      "label": "speech",
+      "on_screen": "true",
+      "confidence": 0.4,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "after the song, accompaniment silent; crowd shots then p1 at mic; may include crowd noise; H=0.22"
+    }
+  ]
+}
