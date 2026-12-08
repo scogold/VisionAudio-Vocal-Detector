@@ -16,7 +16,7 @@ Output follows the label schema in [`dataset/labels/schema.md`](dataset/labels/s
    - CREPE pitch periodicity and stability (sung notes are sustained and pitched; noise and bleed are not)
    - AST (AudioSet) probabilities for singing, speech, crowd, harmonica, music and more, on both the stem and the mix
    - a DSP two-voice (harmony) score
-3. **Combiner**: a logistic regression trained on the dev clips scores each 0.1 s window as none, sing or speech. Hysteresis and smoothing are applied, then the schema rules (merge gaps < 0.5 s, minimum length 0.3 s), then boundaries are snapped to the 20 ms gate edges.
+3. **Combiner**: a logistic regression trained on the dev clips scores each 0.1 s window as none, sing or speech. Hysteresis and smoothing are applied, then merge gaps < 0.3 s (tuned on dev) and drop segments < 0.3 s; stage B re-applies the schema's 0.5 s merge rule per person to sing segments, then boundaries are snapped to the 20 ms gate edges.
 4. **Confidence** is calibrated with isotonic regression on the dev clips.
 
 ### WHO (stage B: `video.py`, `who.py`)
