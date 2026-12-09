@@ -116,10 +116,27 @@ curl -X POST "$URL/jobs" -H "Modal-Key: $KEY" -H "Modal-Secret: $SECRET" \
      -H "Content-Type: application/json" -d '{"url":"https://.../video.mp4"}'
 ```
 
+### Web interface
+
+Live at **https://scottgoldin.com/vocaldetector/**: upload a video (or open a bundled example), and the
+result plays back on your own file with the singer's box drawn over it, a lane per performer, and a
+clickable segment list.
+
+- `web/site/`: the static page (plain HTML/CSS/JS, no build). `config.js` holds the backend URL.
+  Run locally with `python -m http.server 8765 -d web/site` (the backend allows `localhost` origins).
+- `web/modal_web.py`: the public backend, a separate Modal app (`vocaldetector-web`) that stores the upload
+  in the `vocaldetector-inputs` volume and calls the deployed `VocalDetector.detect`. No auth, so it has
+  caps at the top of the file: 300 MB uploads, 5 min clips (ffprobe-checked), 3 jobs at once, 40 jobs a day,
+  5 per IP a day, CORS limited to scottgoldin.com and localhost; uploads are deleted when the job ends.
+  Deploy with `modal deploy web/modal_web.py`.
+- `web/publish.sh <scottgoldin.com checkout>`: copies `web/site/` into that Pages repo's `vocaldetector/`
+  folder; commit and push there.
+
 ## Repo map
 
 - `src/vocaldetector/`: the detector (`pipeline.py`, `features.py`, `when.py`, `models.py`, `config.yaml`)
 - `modal_app.py`: GPU deployment and async job API
+- `web/`: public web interface and its backend
 - `eval/`: scoring and tuning
 - `dataset/`: clip manifest, download script, label schema, validator, AI-generated labels and review records (videos not committed)
 - `tools/autolabel/`: the pipeline that produced the reference labels
