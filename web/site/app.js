@@ -296,13 +296,13 @@
   async function loadDemos() {
     const ul = $("demos");
     try {
-      const list = await (await fetch("demos/index.json")).json();
+      const list = await (await fetch("demos/index.json", { cache: "no-cache" })).json();
       for (const d of list) {
         const b = el("button", {}, d.title, el("span", {}, "5 min"));
         b.addEventListener("click", async () => {
           b.disabled = true;
           try {
-            const res = await (await fetch(`demos/${d.id}.json`)).json();
+            const res = await (await fetch(`demos/${d.id}.json`, { cache: "no-cache" })).json();
             await show(res, `Example: ${d.title}`, () => youtubePlayer(d.youtube_id, d.start));
           } catch (e) {
             setStatus(`<span class="err">Couldn't load that example: ${esc(e.message)}</span>`);
