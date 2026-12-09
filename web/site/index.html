@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Vocal Detector: who is singing, and when</title>
+<meta name="description" content="Upload a video of a musical performance and see when someone is singing and who it is. Open-weight audio and face models, run on a GPU.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c2a8a'/%3E%3Cpath d='M14 40v-16M22 46V18M30 38V26M38 50V14M46 42V22M54 36v-8' stroke='%239cc9ff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="home" href="https://scottgoldin.com/">Scott Goldin</a>
+    <b>Vocal Detector</b>
+    <a href="https://github.com/scogold/VisionAudio-Vocal-Detector">Source on GitHub</a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header class="intro">
+    <h1>Who is singing, and when?</h1>
+    <p class="lede">Give it a video of a live performance. It finds the stretches where someone is singing,
+      says which on-screen performer it is (lead or harmony), and marks talking between songs as speech.</p>
+  </header>
+
+  <section class="cards" aria-label="Choose an input">
+    <div class="card" id="upload-card">
+      <h2>Analyze your video</h2>
+      <p class="hint">Up to <span data-limit="max_clip_s">5 minutes</span> of video, <span data-limit="max_upload_mb">300</span> MB max.
+        Your file is played from your own computer; only the uploaded copy is processed on the server, and it is deleted when the job ends.</p>
+      <label class="drop" id="drop">
+        <input type="file" id="file" accept="video/*,.mp4,.mov,.m4v,.webm,.mkv">
+        <span id="drop-text"><strong>Choose a video</strong> or drop it here</span>
+      </label>
+      <div class="trim" id="trim" hidden>
+        <label>Start (s) <input type="number" id="start" min="0" step="0.1" value="0"></label>
+        <label>End (s) <input type="number" id="end" min="0" step="0.1"></label>
+        <span class="trim-note" id="trim-note"></span>
+      </div>
+      <button class="primary" id="run" disabled>Run detector</button>
+      <p class="hint small">Usually 1–2 minutes for a 5-minute clip, plus up to a minute if the GPU has to start.
+        Free demo with daily limits: <span id="quota">checking…</span></p>
+      <div class="status" id="status" role="status" aria-live="polite"></div>
+    </div>
+
+    <div class="card" id="demo-card">
+      <h2>Or browse an example</h2>
+      <p class="hint">Saved results from the project's test set, played against the original YouTube video. No GPU time used.</p>
+      <ul class="demos" id="demos"></ul>
+    </div>
+  </section>
+
+  <section id="results" hidden>
+    <div class="results-head">
+      <h2 id="result-title">Result</h2>
+      <div class="actions">
+        <button id="download">Download JSON</button>
+      </div>
+    </div>
+    <div class="player-grid">
+      <div class="stage" id="stage">
+        <video id="video" controls playsinline hidden></video>
+        <div id="yt" hidden></div>
+        <canvas id="overlay" aria-hidden="true"></canvas>
+      </div>
+      <aside class="now" aria-live="off">
+        <h3>Now</h3>
+        <p id="now-time" class="mono">0:00.0</p>
+        <ul id="now-list"><li class="muted">No vocals</li></ul>
+        <h3>Summary</h3>
+        <p id="summary" class="small"></p>
+      </aside>
+    </div>
+
+    <div class="timeline-wrap">
+      <div class="legend">
+        <span><i class="sw lead"></i>sing, lead</span>
+        <span><i class="sw harmony"></i>sing, harmony</span>
+        <span><i class="sw speech"></i>speech</span>
+        <span class="muted">Click a lane to jump there.</span>
+      </div>
+      <div class="timeline" id="timeline"></div>
+    </div>
+
+    <details class="segments" open>
+      <summary>Segments (<span id="seg-count">0</span>) — click a row to play it</summary>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Start</th><th>End</th><th>Who</th><th>What</th><th>Confidence</th><th>On screen</th></tr></thead>
+          <tbody id="seg-body"></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <section class="about">
+    <h2>How it works</h2>
+    <div class="cols">
+      <div>
+        <h3>When (audio)</h3>
+        <p>Demucs separates the vocals from the band. Every 0.1 s, a small classifier combines vocal loudness,
+          CREPE pitch stability and AudioSet (AST) tags to decide: singing, speech, or neither.</p>
+      </div>
+      <div>
+        <h3>Who (video)</h3>
+        <p>InsightFace finds faces 10 times a second, tracks them within each camera shot and groups them into
+          performers (<span class="mono">p1</span>, <span class="mono">p2</span>, …). The face whose mouth moves
+          with the separated vocals is the singer; when two voices are heard, a second singer is added as harmony.</p>
+      </div>
+      <div>
+        <h3>Known limits</h3>
+        <ul class="limits">
+          <li>Wide stage shots are weak: faces are tiny and mouths hard to read.</li>
+          <li>Crowd faces and the same person seen from different angles can show up as extra performers.</li>
+          <li>Off-screen singing is credited to whoever was seen singing most, or marked <span class="mono">unknown</span>.</li>
+          <li>No lip-sync model yet; boxes are the median face position over each segment, not a frame-by-frame track.</li>
+          <li>Tested on rock, bluegrass and pop concert footage; other genres may do worse.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="small muted">Open-weight models only: Demucs htdemucs, torchcrepe, MIT AST, InsightFace buffalo_l.
+      Runs on a Modal L4 GPU. Output format: <a href="https://github.com/scogold/VisionAudio-Vocal-Detector/blob/main/dataset/labels/schema.md">label schema v1</a>.</p>
+  </section>
+</main>
+
+<footer class="wrap small muted">
+  A project by <a href="https://scottgoldin.com/">Scott Goldin</a> ·
+  <a href="https://github.com/scogold/VisionAudio-Vocal-Detector">GitHub</a>
+</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
