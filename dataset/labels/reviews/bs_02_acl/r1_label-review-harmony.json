@@ -1,0 +1,27 @@
+{
+  "clip_id": "bs_02_acl",
+  "reviewer": "label-review-harmony",
+  "round": 1,
+  "accept": ["s1","s2","s3","s4","s5","s6","s7","s8","s9","s10","s13","s14","s15","s16","s17","s18","s19","s20","s21","s22","s23","s24","s25","s26"],
+  "changes": [
+    {"cid": "harmony-1", "action": "delete", "segment_id": "s12",
+     "reason": "No second singer at 60-64 s. The vocal stem has a single harmonic stack (p1) up to about 60.3 s. From 60.3 to 63.6 s there is only a diffuse, decaying smear at about 800-2000 Hz with no harmonic lines, which looks like reverb tail or crowd noise, not a voice. The two-voice detector fired on that smear. No band member is seen singing: 59.6-62.2 is a distant hall/crowd wide shot, and 62.2-72.0 shows p5 (bass) with his own vocal mic, mouth closed or still, while p1 sings.",
+     "evidence": ["work/review/bs_02_acl/harmony/wide_vocals_58.png: clean single harmonic stack 58.0-60.3 and 63.6-66; 60.3-63.6 has no harmonic lines", "work/review/bs_02_acl/harmony/spec_56.png (56-72 s, 80-1600 Hz): no parallel second stack anywhere", "curves.npz voc_db: -25 to -56 dB from 60.25 to 63.5 s, back to -14.6 at 63.75", "frames f_63.jpg, f_66.jpg: p5 at his mic, not singing; p1 at mic"]},
+    {"cid": "harmony-2", "action": "modify", "segment_id": "s11", "set": {"end": 60.3},
+     "reason": "s11 (56.7-71.1) spans a 3.3 s gap (60.3-63.6 s) with no singing, well above the 0.5 s merge rule. Cut s11 at the end of the phrase. The second phrase is added in harmony-3.",
+     "evidence": ["wide_vocals_58.png: voiced stack ends at about 60.3 s and restarts at about 63.6 s", "curves.npz voc_db 60.25-63.5 s at -25 to -56 dB (singing elsewhere is about -15)"]},
+    {"cid": "harmony-3", "action": "add",
+     "segment": {"start": 63.6, "end": 71.1, "person": "p1", "label": "sing", "role": "lead", "on_screen": "true", "confidence": 0.85, "evidence": "audio+visual"},
+     "reason": "Second half of the old s11 after the gap. Only p1 sings, shown in the 62.2-72.0 shot with p5.",
+     "evidence": ["wide_vocals_58.png: strong single voice from 63.6 s", "f_66.jpg: p1 mouth open at mic; p5 not singing"]},
+    {"cid": "harmony-4", "action": "delete", "segment_id": "s27",
+     "reason": "Skeptic pass (conf 0.34). 293.5-295.0 is crowd noise, not p1 speech. The vocal stem shows arch-shaped whoop/whistle chirps at about 900-1400 Hz with no formant stack. The video at 289-296 is the hall wide shot and then the crowd clapping. p1 isn't on screen.",
+     "evidence": ["work/review/bs_02_acl/harmony/spec_289.png (289-300 s): offsets 4.5-6.0 show only whoop chirps", "work/review/bs_02_acl/harmony/tile_289.jpg: 289-293 hall wide shot, 294-296 crowd clapping"]},
+    {"cid": "harmony-5", "action": "delete", "segment_id": "s28",
+     "reason": "Skeptic pass (conf 0.34). The 0.3 s blip at 295.7-296.0 falls in the crowd-clapping shot. In the stem there is only a weak band at about 900 Hz with crowd chirps around it and no voiced stack. p1's speech starts only at about 297.9 s.",
+     "evidence": ["spec_289.png offsets 6.7-7.0: no harmonic speech stack", "tile_289.jpg: 295-296 s crowd shot"]},
+    {"cid": "harmony-6", "action": "modify", "segment_id": "s29", "set": {"confidence": 0.7},
+     "reason": "Skeptic pass confirms s29 as p1 speech. The stem shows a clear voiced formant stack in short, syllable-like bursts at 297.9-299.8 with the accompaniment silent. p1 is framed alone at his mic after the song.",
+     "evidence": ["spec_289.png offsets 8.9-10.8: strong voiced bursts, speech-like", "tile_289.jpg 297-299 s: p1 at mic"]}
+  ]
+}

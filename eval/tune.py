@@ -25,7 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from evaluate import fmt, score, total  # noqa: E402
 
 from vocaldetector.features import feature_names  # noqa: E402
-from vocaldetector.pipeline import CONFIG, label_from_features, load_config  # noqa: E402
+from vocaldetector.pipeline import CONFIG, label_from_features, load_config, write_config_blocks  # noqa: E402
 
 LAB = {"none": 0, "sing": 1, "speech": 2}
 
@@ -33,7 +33,7 @@ LAB = {"none": 0, "sing": 1, "speech": 2}
 def load(feat_dir, ref_dir, prefixes):
     clips = {}
     for f in sorted(Path(feat_dir).glob("*.npz")):
-        if not any(f.stem.startswith(p) for p in prefixes):
+        if f.stem.endswith("_faces") or not any(f.stem.startswith(p) for p in prefixes):
             continue
         ref = Path(ref_dir) / f"{f.stem}.json"
         if ref.exists():
@@ -64,10 +64,13 @@ def metrics(clips, cfg):
     return total([score(preds[k], ref) for k, (_, ref) in clips.items()]), preds
 
 
+BND_WEIGHT = 0.5  # boundary precision is priority 2 in the brief; at 0.1 the grid traded it for frame F1
+
+
 def objective(m):
     sp = 0 if np.isnan(m["sp2sing"]) else m["sp2sing"]
     bnd = 0 if np.isnan(m["bnd"]) else m["bnd"]
-    return m["F1c"] + 0.1 * bnd - 0.5 * sp
+    return m["F1c"] + BND_WEIGHT * bnd - 0.5 * sp
 
 
 def fit_combiner(clips):
@@ -107,16 +110,20 @@ def calibrate(clips, preds):
 
 
 def main():
+    global BND_WEIGHT
     ap = argparse.ArgumentParser()
     ap.add_argument("--feat", default="work/feat")
     ap.add_argument("--ref", default="dataset/labels")
     ap.add_argument("--dev", default="bs_,beatles_,abba_")
     ap.add_argument("--test", default="kglw_,gd_")
+    ap.add_argument("--bnd-weight", type=float, default=BND_WEIGHT, help="boundary-hit weight in the dev objective")
     ap.add_argument("--write", action="store_true")
+    ap.add_argument("--profile", default="accurate", help="tune and write this config profile")
     a = ap.parse_args()
+    BND_WEIGHT = a.bnd_weight
     dev, test = load(a.feat, a.ref, a.dev.split(",")), load(a.feat, a.ref, a.test.split(","))
     print(f"dev: {len(dev)} clips   test: {len(test)} clips")
-    base = load_config()
+    base = load_config(profile=a.profile)
     base["when"]["combiner"] = None
     base["when"]["calibration"] = None
 
@@ -160,11 +167,10 @@ def main():
             print(f"  {k:28s} {fmt(score(tp[k], ref))}")
 
     if a.write:
-        cfg = load_config()
+        cfg = load_config(profile=a.profile)
         cfg["when"].update({k: tuned["when"][k] for k in
                             ("combiner", "on_threshold", "off_threshold", "label_smooth_s", "merge_gap_s", "calibration")})
-        Path(CONFIG).write_text(yaml.safe_dump(cfg, sort_keys=False, width=200))
-        print(f"\nwrote {CONFIG}")
+        print(f"\nwrote {write_config_blocks({'when': cfg['when']}, a.profile)} (profile {a.profile})")
 
 
 if __name__ == "__main__":

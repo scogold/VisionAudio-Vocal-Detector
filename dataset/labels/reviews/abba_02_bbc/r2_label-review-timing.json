@@ -1,0 +1,24 @@
+{
+  "clip_id": "abba_02_bbc",
+  "reviewer": "label-review-timing",
+  "round": 2,
+  "votes": {
+    "harmony-1": "agree", "harmony-2": "agree", "harmony-3": "agree", "harmony-4": "agree",
+    "harmony-5": "agree", "harmony-6": "agree", "harmony-7": "agree", "harmony-8": "agree",
+    "harmony-9": "agree", "harmony-10": "agree", "harmony-11": "agree", "harmony-12": "agree",
+    "harmony-13": "agree",
+    "identity-1": "agree", "identity-2": "agree", "identity-3": "agree", "identity-4": "agree",
+    "identity-5": "disagree", "identity-6": "agree", "identity-7": "disagree", "identity-8": "agree",
+    "identity-9": "disagree"
+  },
+  "comments": {
+    "harmony-1": "Verified: sheet_44_51_2fps both women mouths open at mics; vocal-stem envelope 44-50 s continuous at -14.6 to -19.6 dB.",
+    "harmony-2": "Verified c_74_78: p2 enters frame ~75 s with mic at mouth, mouth moving with p1. Start 73.9 slightly precedes p2 being on screen but on_screen=partial covers it.",
+    "harmony-13": "Agree as the better-bounded version of identity-9. Note p2 is visibly singing in close-up 295.5-296.5 (identity h_290.jpg), so the 295.6 end may be ~1 s short; still preferable to running to 300.",
+    "identity-5": "Prefer harmony-4 + harmony-5. This single span 219.5-225.0 bridges a ~1 s vocal gap (stem -31 dB at 222.1-223.1, see timing/env.txt); schema says gaps >= 0.5 s are not merged.",
+    "identity-6": "Identical to harmony-6; verified two-shot 229-231 s.",
+    "identity-7": "Prefer harmony-10 + harmony-11. 279.4-284.3 bridges the 281.6-282.7 vocal gap (env.txt: stem drops out 281.7-282.6), so it violates the merge-gap rule; p2 singing itself is confirmed in h_278.jpg.",
+    "identity-8": "Identical to harmony-12; h_290.jpg 288-290.5 p2 close-up singing.",
+    "identity-9": "End at 300.0 not supported: h_290.jpg 297.0-298.5 shows p2 in profile with lips closed facing Bjorn, and the stem is weaker there (-20 to -22.7 dB). Prefer harmony-13's bounds."
+  }
+}

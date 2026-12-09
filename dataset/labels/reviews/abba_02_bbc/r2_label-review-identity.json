@@ -1,0 +1,33 @@
+{
+  "clip_id": "abba_02_bbc",
+  "reviewer": "label-review-identity",
+  "round": 2,
+  "votes": {
+    "harmony-1": "agree",
+    "harmony-2": "agree",
+    "harmony-3": "agree",
+    "harmony-4": "agree",
+    "harmony-5": "agree",
+    "harmony-6": "agree",
+    "harmony-7": "agree",
+    "harmony-8": "agree",
+    "harmony-9": "agree",
+    "harmony-10": "agree",
+    "harmony-11": "agree",
+    "harmony-12": "agree",
+    "harmony-13": "agree",
+    "identity-5": "disagree",
+    "identity-7": "disagree"
+  },
+  "comments": {
+    "harmony-1": "sheet_44_51_2fps confirms both women at hand mics, mouths open throughout 44-51 s",
+    "harmony-2": "faces_76_86_2fps / c_74_78: p2 at mic with mouth open in sync with p1",
+    "harmony-3": "faces_76_86_2fps: both women singing at their mics in most frames 78-86 s",
+    "harmony-7": "sheet_262_280_1fps: background blonde p2 mouth open and moving from 262 s, not only from 266 s",
+    "harmony-8": "sheet_262_280_1fps: p2 mouth open each frame 270-274 s",
+    "harmony-9": "sheet_262_280_1fps: p2 still mouthing in background 275-277 s",
+    "harmony-13": "Agree with the span, but p2 keeps singing after 295.6: work/review/abba_02_bbc/identity/r2_293_300.jpg shows a p2 close-up with mouth open at 295.5, 296.0 and 296.5 s and open again at 297.0 and 299.0 s. identity-9 (291.6-300) covers that; if harmony-13 is applied first and identity-9 is skipped as an overlap, the end should be extended to about 300.",
+    "identity-5": "Withdrawn in favour of harmony-4 + harmony-5, which cover the same p2 harmony but respect p1's 222.1-223.2 gap.",
+    "identity-7": "Withdrawn in favour of harmony-10 + harmony-11, which cover the same p2 harmony but respect p1's 281.6-282.7 gap."
+  }
+}

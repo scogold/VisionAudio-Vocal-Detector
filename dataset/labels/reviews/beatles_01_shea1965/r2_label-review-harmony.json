@@ -1,0 +1,32 @@
+{
+  "clip_id": "beatles_01_shea1965",
+  "reviewer": "label-review-harmony",
+  "round": 2,
+  "votes": {
+    "identity-1": "agree",
+    "identity-2": "disagree",
+    "identity-3": "disagree",
+    "identity-4": "disagree",
+    "identity-5": "agree",
+    "identity-6": "agree",
+    "identity-7": "agree",
+    "identity-8": "agree",
+    "identity-9": "agree",
+    "identity-10": "agree",
+    "identity-11": "agree",
+    "identity-12": "agree",
+    "timing-1": "agree",
+    "timing-2": "agree",
+    "timing-3": "agree",
+    "timing-4": "agree",
+    "timing-5": "agree",
+    "timing-6": "agree"
+  },
+  "comments": {
+    "identity-2": "I agree p1 sings at 0.0-1.0 s, but the vocal stem (timing/spec_voc_0.png, harmony/hspec_0.png) has the multi-voice block only from 0.3 to 1.7 s, then nothing sung from 1.7 to about 3.6 s. A 0.1-8.1 span would bridge a gap of about 2 s and break schema rule 3 (merge only gaps under 0.5 s). The 0.1-1.7 part is covered by harmony-2 as a separate segment.",
+    "identity-3": "Same as identity-2 for p3: the shared-mic singing at the start ends around 1.7 s, and there is a gap of about 2 s before 5.2 s. harmony-1 re-attributes s2 to p3 over 0.1-1.7 s instead.",
+    "identity-4": "harmony-1 modifies s2 rather than deleting it, so p3 gets the 0.1-1.7 s part without merging across the gap. Deleting s2 would also conflict with harmony-1 on the same segment.",
+    "identity-6": "Agree as a compromise: two orange-lit figures at the centre mic in f_146.jpg are probably p1 and p3, but they can't be identified.",
+    "identity-7": "See identity-6."
+  }
+}

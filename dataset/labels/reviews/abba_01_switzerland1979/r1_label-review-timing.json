@@ -1,0 +1,44 @@
+{
+  "clip_id": "abba_01_switzerland1979",
+  "reviewer": "label-review-timing",
+  "round": 1,
+  "accept": ["s5", "s6", "s7", "s8", "s9", "s10", "s11", "s13", "s15", "s18", "s22", "s23", "s24", "s25", "s26", "s27", "s28", "s29", "s31", "s33"],
+  "changes": [
+    {
+      "cid": "timing-1",
+      "action": "modify",
+      "segment_id": "s35",
+      "set": {"end": 280.7},
+      "reason": "Last sung note ends about 280.6 s. From 280.8 to 282.4 the vocal stem holds only broadband applause with no harmonic stripes, so the segment's tail is crowd noise, not singing.",
+      "evidence": [
+        "work/review/abba_01_switzerland1979/timing/spec_voc_278z.png: harmonic notes at 750/1000/1500 Hz stop about 280.6 s, then a diffuse broadband smear from 280.9 to 282.4 s",
+        "spec_mix_276.png: the mix turns into dense broadband applause from about 281 s",
+        "Autocorrelation voicing on the vocal stem (0.25 s steps): 0.5-0.9 during 276-280.5 s, 0.2-0.4 during 280.75-282.5 s, which matches the post-song applause level and is far below sung lead (0.8-0.9 at 115-121 s)",
+        "tile_278.jpg: at 280.5-282 s the women lower their mics and wave to the audience"
+      ]
+    },
+    {
+      "cid": "timing-2",
+      "action": "add",
+      "segment": {"start": 292.8, "end": 297.7, "person": "p3", "label": "speech", "on_screen": "true", "confidence": 0.75, "evidence": "audio+visual"},
+      "reason": "Missed speech: a male voice talks to the audience after the song. Nothing covers this span.",
+      "evidence": [
+        "spec_voc_292.png: choppy syllables with gliding, irregular pitch contours (f0 about 120-150 Hz, male) from 292.8 to 297.7 s; pauses of 0.4-0.6 s between phrases; broadband applause after 298 s",
+        "Vocal stem RMS: energy region 292.5-300 s peaks +1.4 dB re the clip's 99.5th percentile; voicing 0.7-0.9 during the syllables",
+        "tile_292.jpg and tile_faces_294.jpg: all four members stand at the front mics; the bearded man (p3, long light-brown hair and beard, black leather jacket) has the mic at his mouth with his mouth open at 294.3 and 294.8 s, while p1 is smiling with her mouth closed",
+        "No band is playing during this span (accompaniment stem is quiet), so this is banter, not a sung intro"
+      ]
+    },
+    {
+      "cid": "timing-3",
+      "action": "add",
+      "segment": {"start": 32.3, "end": 35.4, "person": "unknown", "label": "speech", "on_screen": "false", "confidence": 0.7, "evidence": "audio"},
+      "reason": "Missed speech: an off-screen announcer talks over the audience shots between the dance number and the ABBA song. The labeling run dropped this span as crowd noise, but it's clearly voiced speech.",
+      "evidence": [
+        "spec_voc_26.png: strong harmonic stacks with fast pitch glides and syllable-rate chopping from 32.3 to 35.4 s; a short break about 34.4-34.6 s; only faint broadband (applause) after 35.5 s",
+        "Vocal stem RMS: region 32.3-36.8 s reaches +0.8 dB re the 99.5th percentile, the loudest stem level in the clip; voicing 0.6-0.9",
+        "tile_31.jpg: 31.5-34.5 s shows audience close-ups (no one at a mic), then from 34.5 s a wide shot of an empty stage with a white piano. The speaker is not visible, so person is unknown and on_screen is false"
+      ]
+    }
+  ]
+}

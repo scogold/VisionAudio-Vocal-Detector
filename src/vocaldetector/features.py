@@ -8,6 +8,7 @@ from scipy.ndimage import median_filter, uniform_filter1d
 from scipy.signal import find_peaks, resample_poly, stft
 
 from .models import SING_GROUP, SPEECH_GROUP
+from .timing import Timer
 
 HOP20 = 0.02
 
@@ -121,22 +122,26 @@ def _to_grid(t_src, values, t_grid, ctx_s):
     return out
 
 
-def extract(mix, voc, acc, sr, models, cfg):
-    """All per-window features. Returns dict of arrays (length = n grid windows) + metadata."""
+def extract(mix, voc, acc, sr, models, cfg, timer=None, defer_two_voice=False):
+    """All per-window features. Returns dict of arrays (length = n grid windows) + metadata.
+    With defer_two_voice: returns (F, job); job() -> the two_voice grid feature (F has zeros until then)."""
+    T = timer or Timer()
     g = cfg["grid_s"]
     vm, am, mm = voc.mean(1), acc.mean(1), mix.mean(1)
     dur = len(mm) / sr
     t = np.arange(0, dur, g) + g / 2
     # 20 ms curves
-    vdb, adb = rms_db(vm, sr), rms_db(am, sr)
-    act, vrel = gate(vdb, band_ratio(vm, sr), cfg["when"]["gate"])
+    with T("gate"):
+        vdb, adb = rms_db(vm, sr), rms_db(am, sr)
+        act, vrel = gate(vdb, band_ratio(vm, sr), cfg["when"]["gate"])
     t20 = np.arange(len(vdb)) * HOP20 + 0.02
     F = {"t": t,
          "gate": _to_grid(t20, act.astype(float), t, g / 2),
          "voc_rel_db": _to_grid(t20, vrel, t, g / 2),
          "acc_rel_db": _to_grid(t20, adb - np.percentile(adb, 75), t, g / 2)}
     # CREPE
-    f0, per = models.pitch(vm, sr)
+    with T("crepe"):
+        f0, per = models.pitch(vm, sr)
     tc = np.arange(len(per)) * cfg["crepe"]["hop_s"]
     thr = cfg["when"]["heuristic"]["pitched_periodicity"]
     rms_c = np.interp(tc, t20, vdb)
@@ -147,8 +152,10 @@ def extract(mix, voc, acc, sr, models, cfg):
     dc = np.abs(np.diff(cents, prepend=np.nan))
     F["pitch_jump"] = _to_grid(tc, np.where(dc < 600, dc, np.nan), t, 0.25)   # small = stable/sustained
     # AST on stem and mix
-    ta, ps = models.tagger(vm, sr)
-    _, pm = models.tagger(mm, sr)
+    with T("ast_stem"):
+        ta, ps = models.tagger(vm, sr)
+    with T("ast_mix"):
+        _, pm = models.tagger(mm, sr)
     names = models.tagger.names
     for src, P in (("stem", ps), ("mix", pm)):
         G = _to_grid(ta, P, t, cfg["ast"]["hop_s"])
@@ -156,11 +163,18 @@ def extract(mix, voc, acc, sr, models, cfg):
             F[f"ast_{src}_{n.split(',')[0].lower().replace(' ', '_')}"] = G[:, j]
         F[f"ast_{src}_sing"] = G[:, [names.index(n) for n in SING_GROUP if n in names]].max(1)
         F[f"ast_{src}_speech"] = G[:, [names.index(n) for n in SPEECH_GROUP if n in names]].max(1)
-    # two-voice H
+    # two-voice H (CPU only; can be deferred so it runs alongside the face models)
     act_t = lambda tt: np.interp(tt, t20, act.astype(float)) > 0.5
-    th, good = two_voice(vm, sr, act_t)
-    F["two_voice"] = _to_grid(th, good, t, 0.5)
+
+    def two_voice_job():
+        th, good = two_voice(vm, sr, act_t)
+        return _to_grid(th, good, t, 0.5)
     F["_gate20"] = act            # kept for boundary refinement, not a model feature
+    if defer_two_voice:
+        F["two_voice"] = np.zeros(len(t), np.float32)  # placeholder until the job runs
+        return F, two_voice_job
+    with T("two_voice"):
+        F["two_voice"] = two_voice_job()
     return F
 
 

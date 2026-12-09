@@ -1,0 +1,666 @@
+{
+  "schema_version": "1.0",
+  "clip_id": "bs_01_tiny_desk",
+  "video": {
+    "file": "videos/bs_01_tiny_desk.mp4",
+    "duration_s": 300.05,
+    "fps": 23.976,
+    "width": 1280,
+    "height": 720
+  },
+  "generator": {
+    "kind": "ai",
+    "name": "autolabel-v1",
+    "models": [
+      "htdemucs (demucs 4, vocal stem separation, CUDA)",
+      "PySceneDetect ContentDetector (shots)",
+      "two-harmonic-series poly detector (adapted from review harmony_poly2.py)",
+      "autocorrelation voicing check",
+      "claude-opus-5-5 (visual attribution from 3 s frame contact sheets + dense frames at hand-offs)"
+    ],
+    "created_at": "2026-12-03T19:42:13Z",
+    "params": {
+      "vad": "RMS energy on Demucs vocal stem with hysteresis",
+      "ref_percentile": 99.5,
+      "on_db_below_ref": 20.0,
+      "off_db_below_ref": 27.0,
+      "abs_floor_dbfs": -48.0,
+      "median_smooth_s": 0.3,
+      "merge_gap_s": 0.5,
+      "min_seg_s": 0.3,
+      "min_band_ratio": 0.5,
+      "ref_db": -17.1,
+      "voicing_gate": {
+        "min_voiced": 0.35,
+        "max_flat": 0.95,
+        "flat_rule_only_below_voiced": 0.6
+      },
+      "harmony": {
+        "H_thr": 0.3,
+        "window_s": 1.0,
+        "auto_unknown_conf": 0.35
+      },
+      "on_screen": {
+        "rule": "share framed >=0.9 true, <=0.1 false, else partial",
+        "snap_to_shot_s": 1.5
+      },
+      "shot_detector": {
+        "threshold": 27.0,
+        "min_scene_len_frames": 8
+      },
+      "frame_sample_every_s": 3.0,
+      "weak_audio_db": -17.0,
+      "weak_audio_conf_factor": 0.85,
+      "stage_position": "audience view",
+      "dropped_by_voicing_gate_s": 0,
+      "attribution_notes": "NPR Tiny Desk, acoustic bluegrass quintet, bright and clear. p1 sings lead on both songs (song 2 captioned 'My Alice' ~202 s). p3 (banjo) is seen singing next to p1 at ~7 s and ~94-98 s; the two-voice detector fires at 15-18 s and 95-97 s, so those are entered as p3 harmony. 145-199 s is talk/tuning between songs with accompaniment silent; p1 is framed talking/smiling at 163-167 s.",
+      "scripts": "tools/autolabel/{prep,segment,analyze,build2}.py"
+    }
+  },
+  "performers": [
+    {
+      "id": "p1",
+      "desc": "long reddish-brown hair, pink/blue plaid flannel shirt, acoustic guitar, centre mic",
+      "instrument": "guitar",
+      "stage_position": "center",
+      "is_vocalist": true
+    },
+    {
+      "id": "p2",
+      "desc": "short brown hair and beard, grey/white patterned short-sleeve shirt, mandolin",
+      "instrument": "mandolin",
+      "stage_position": "left",
+      "is_vocalist": false
+    },
+    {
+      "id": "p3",
+      "desc": "long dark hair and beard, black jacket over pink t-shirt, banjo",
+      "instrument": "banjo",
+      "stage_position": "right",
+      "is_vocalist": true
+    },
+    {
+      "id": "p4",
+      "desc": "dark hair, olive-green shirt, fiddle",
+      "instrument": "fiddle",
+      "stage_position": "right",
+      "is_vocalist": false
+    },
+    {
+      "id": "p5",
+      "desc": "beard, sunglasses, brown plaid cardigan, pearl necklace, upright bass",
+      "instrument": "bass",
+      "stage_position": "left",
+      "is_vocalist": false
+    }
+  ],
+  "shots": [
+    {
+      "start": 0.0,
+      "end": 0.5
+    },
+    {
+      "start": 0.5,
+      "end": 9.8
+    },
+    {
+      "start": 9.8,
+      "end": 18.1
+    },
+    {
+      "start": 18.1,
+      "end": 41.3
+    },
+    {
+      "start": 41.3,
+      "end": 44.7
+    },
+    {
+      "start": 44.7,
+      "end": 48.9
+    },
+    {
+      "start": 48.9,
+      "end": 55.6
+    },
+    {
+      "start": 55.6,
+      "end": 60.4
+    },
+    {
+      "start": 60.4,
+      "end": 79.9
+    },
+    {
+      "start": 79.9,
+      "end": 86.0
+    },
+    {
+      "start": 86.0,
+      "end": 98.0
+    },
+    {
+      "start": 98.0,
+      "end": 103.1
+    },
+    {
+      "start": 103.1,
+      "end": 112.2
+    },
+    {
+      "start": 112.2,
+      "end": 117.9
+    },
+    {
+      "start": 117.9,
+      "end": 126.9
+    },
+    {
+      "start": 126.9,
+      "end": 132.3
+    },
+    {
+      "start": 132.3,
+      "end": 160.8
+    },
+    {
+      "start": 160.8,
+      "end": 193.9
+    },
+    {
+      "start": 193.9,
+      "end": 207.3
+    },
+    {
+      "start": 207.3,
+      "end": 215.2
+    },
+    {
+      "start": 215.2,
+      "end": 218.5
+    },
+    {
+      "start": 218.5,
+      "end": 234.3
+    },
+    {
+      "start": 234.3,
+      "end": 242.7
+    },
+    {
+      "start": 242.7,
+      "end": 247.0
+    },
+    {
+      "start": 247.0,
+      "end": 252.0
+    },
+    {
+      "start": 252.0,
+      "end": 258.6
+    },
+    {
+      "start": 258.6,
+      "end": 264.8
+    },
+    {
+      "start": 264.8,
+      "end": 272.8
+    },
+    {
+      "start": 272.8,
+      "end": 299.5
+    },
+    {
+      "start": 299.5,
+      "end": 300.05
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "start": 0.6,
+      "end": 5.6,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at centre mic; H=0.08"
+    },
+    {
+      "id": "s2",
+      "start": 6.6,
+      "end": 13.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at centre mic; H=0.04"
+    },
+    {
+      "id": "s3",
+      "start": 14.0,
+      "end": 18.0,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at centre mic; H=0.35"
+    },
+    {
+      "id": "s4",
+      "start": 14.0,
+      "end": 18.0,
+      "person": "p3",
+      "label": "sing",
+      "role": "harmony",
+      "on_screen": "true",
+      "confidence": 0.55,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "two-voice detector; p3 seen singing with p1 earlier in this chorus; H=0.35"
+    },
+    {
+      "id": "s5",
+      "start": 37.2,
+      "end": 41.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at centre mic; H=0.04"
+    },
+    {
+      "id": "s6",
+      "start": 42.6,
+      "end": 47.9,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "false",
+      "confidence": 0.77,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at centre mic; H=0.05"
+    },
+    {
+      "id": "s7",
+      "start": 48.9,
+      "end": 55.4,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at centre mic; H=0.09"
+    },
+    {
+      "id": "s8",
+      "start": 56.3,
+      "end": 60.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at centre mic; H=0.11"
+    },
+    {
+      "id": "s9",
+      "start": 80.3,
+      "end": 83.2,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at centre mic; H=0.10"
+    },
+    {
+      "id": "s10",
+      "start": 85.5,
+      "end": 98.3,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at centre mic; H=0.10"
+    },
+    {
+      "id": "s11",
+      "start": 94,
+      "end": 98.3,
+      "person": "p3",
+      "label": "sing",
+      "role": "harmony",
+      "on_screen": "true",
+      "confidence": 0.6,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p3 at mic with mouth open 94-98 s; two-voice detector agrees; H=0.20"
+    },
+    {
+      "id": "s12",
+      "start": 99.1,
+      "end": 103.0,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "false",
+      "confidence": 0.77,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at centre mic; H=0.25"
+    },
+    {
+      "id": "s13",
+      "start": 122.7,
+      "end": 125.9,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at centre mic; H=0.16"
+    },
+    {
+      "id": "s14",
+      "start": 128.5,
+      "end": 132.3,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "false",
+      "confidence": 0.77,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at centre mic; H=0.17"
+    },
+    {
+      "id": "s15",
+      "start": 133.5,
+      "end": 138.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing at centre mic; H=0.54"
+    },
+    {
+      "id": "s16",
+      "start": 133.5,
+      "end": 138.0,
+      "person": "unknown",
+      "label": "sing",
+      "role": "harmony",
+      "on_screen": "unknown",
+      "confidence": 0.35,
+      "evidence": "audio",
+      "review": "unreviewed",
+      "notes": "two-voice detector H=0.57; second voice not visibly attributable; H=0.54"
+    },
+    {
+      "id": "s17",
+      "start": 148.7,
+      "end": 149.5,
+      "person": "p1",
+      "label": "speech",
+      "on_screen": "true",
+      "confidence": 0.51,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "talk between songs, accompaniment silent; p1 talking at 163-167 s, wide shots otherwise; H=0.31"
+    },
+    {
+      "id": "s18",
+      "start": 151.8,
+      "end": 153.7,
+      "person": "p1",
+      "label": "speech",
+      "on_screen": "true",
+      "confidence": 0.6,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "talk between songs, accompaniment silent; p1 talking at 163-167 s, wide shots otherwise; H=0.21"
+    },
+    {
+      "id": "s19",
+      "start": 154.6,
+      "end": 160.5,
+      "person": "p1",
+      "label": "speech",
+      "on_screen": "true",
+      "confidence": 0.6,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "talk between songs, accompaniment silent; p1 talking at 163-167 s, wide shots otherwise; H=0.23"
+    },
+    {
+      "id": "s20",
+      "start": 161.3,
+      "end": 165.0,
+      "person": "p1",
+      "label": "speech",
+      "on_screen": "true",
+      "confidence": 0.51,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "talk between songs, accompaniment silent; p1 talking at 163-167 s, wide shots otherwise; H=0.37"
+    },
+    {
+      "id": "s21",
+      "start": 169.9,
+      "end": 171.3,
+      "person": "p1",
+      "label": "speech",
+      "on_screen": "true",
+      "confidence": 0.6,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "talk between songs, accompaniment silent; p1 talking at 163-167 s, wide shots otherwise; H=0.07"
+    },
+    {
+      "id": "s22",
+      "start": 173.1,
+      "end": 175.3,
+      "person": "p1",
+      "label": "speech",
+      "on_screen": "true",
+      "confidence": 0.51,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "talk between songs, accompaniment silent; p1 talking at 163-167 s, wide shots otherwise; H=0.15"
+    },
+    {
+      "id": "s23",
+      "start": 179.8,
+      "end": 180.8,
+      "person": "p1",
+      "label": "speech",
+      "on_screen": "true",
+      "confidence": 0.6,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "talk between songs, accompaniment silent; p1 talking at 163-167 s, wide shots otherwise; H=0.24"
+    },
+    {
+      "id": "s24",
+      "start": 192.8,
+      "end": 193.7,
+      "person": "p1",
+      "label": "speech",
+      "on_screen": "true",
+      "confidence": 0.51,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "talk between songs, accompaniment silent; p1 talking at 163-167 s, wide shots otherwise; H=0.13"
+    },
+    {
+      "id": "s25",
+      "start": 194.9,
+      "end": 196.1,
+      "person": "p1",
+      "label": "speech",
+      "on_screen": "true",
+      "confidence": 0.6,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "talk between songs, accompaniment silent; p1 talking at 163-167 s, wide shots otherwise; H=0.27"
+    },
+    {
+      "id": "s26",
+      "start": 198.1,
+      "end": 198.4,
+      "person": "p1",
+      "label": "speech",
+      "on_screen": "true",
+      "confidence": 0.6,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "talk between songs, accompaniment silent; p1 talking at 163-167 s, wide shots otherwise; H=0.33"
+    },
+    {
+      "id": "s27",
+      "start": 218.7,
+      "end": 222.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing 'My Alice'; H=0.09"
+    },
+    {
+      "id": "s28",
+      "start": 222.7,
+      "end": 225.4,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing 'My Alice'; H=0.06"
+    },
+    {
+      "id": "s29",
+      "start": 226.4,
+      "end": 229.5,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing 'My Alice'; H=0.07"
+    },
+    {
+      "id": "s30",
+      "start": 230.4,
+      "end": 233.5,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing 'My Alice'; H=0.17"
+    },
+    {
+      "id": "s31",
+      "start": 238.7,
+      "end": 246.7,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing 'My Alice'; H=0.07"
+    },
+    {
+      "id": "s32",
+      "start": 247.9,
+      "end": 255.2,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "partial",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing 'My Alice'; H=0.13"
+    },
+    {
+      "id": "s33",
+      "start": 274.5,
+      "end": 281.8,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing 'My Alice'; H=0.11"
+    },
+    {
+      "id": "s34",
+      "start": 282.9,
+      "end": 290.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing 'My Alice'; H=0.13"
+    },
+    {
+      "id": "s35",
+      "start": 291.0,
+      "end": 299.1,
+      "person": "p1",
+      "label": "sing",
+      "role": "lead",
+      "on_screen": "true",
+      "confidence": 0.85,
+      "evidence": "audio+visual",
+      "review": "unreviewed",
+      "notes": "p1 framed singing 'My Alice'; H=0.10"
+    }
+  ]
+}

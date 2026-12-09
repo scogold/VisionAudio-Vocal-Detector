@@ -1,0 +1,25 @@
+{
+  "clip_id": "bs_02_acl",
+  "reviewer": "label-review-harmony",
+  "round": 2,
+  "votes": {
+    "identity-1": "agree",
+    "identity-2": "agree",
+    "identity-3": "agree",
+    "timing-1": "agree",
+    "timing-2": "agree",
+    "timing-3": "agree",
+    "timing-4": "agree",
+    "timing-5": "agree",
+    "harmony-3": "disagree"
+  },
+  "comments": {
+    "identity-1": "Verified in wide290b.jpg. Left to right: mandolin, bass, p1, banjo, fiddle. p1 is center.",
+    "identity-2": "Verified in bass_mouth_62_65.jpg. Clear-lensed glasses are visible in the top-row frames, and the black shape is the mic windscreen.",
+    "identity-3": "Verified in mando52.jpg and wide290b.jpg. Long wavy hair, no cap, at far audience-left.",
+    "timing-1": "Same edit as my harmony-2 (end 60.3).",
+    "timing-2": "Duplicates my harmony-3. I prefer start 63.5, which tile5's 63.4 s mouth-open frame supports. I'm withdrawing harmony-3 so that only one segment is added.",
+    "timing-5": "Verified in specz_286.png. There is a voiced burst with gliding F0 at about 287.07-288.2 s, and tile2 shows p1 at the mic, smiling, not playing. It's speech.",
+    "harmony-3": "Withdrawn in favor of timing-2, which adds the same span. If both passed, the segment would be duplicated."
+  }
+}

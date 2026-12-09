@@ -1,0 +1,25 @@
+{
+  "clip_id": "beatles_02_rooftop1969",
+  "reviewer": "label-review-harmony",
+  "round": 2,
+  "votes": {
+    "identity-1": "agree",
+    "identity-2": "agree",
+    "identity-3": "agree",
+    "identity-4": "agree",
+    "identity-5": "agree",
+    "identity-6": "agree",
+    "timing-1": "agree",
+    "timing-2": "agree"
+  },
+  "comments": {
+    "identity-1": "Matches harmony-7: grid_241.jpg shows a drummer close-up for the whole 240.2-252.7 shot.",
+    "identity-2": "Matches harmony-8.",
+    "identity-3": "Matches harmony-4 (p2 mouth open in grid_225 at 229-232.5 s). Sets the same person and on_screen values, so no conflict.",
+    "identity-4": "Can't be checked visually (drummer close-up), but p2 sings on every repeat of this chorus line in 217-240 s, so p2 is the best attribution. Confidence stays low at 0.35, which is right.",
+    "identity-5": "Duplicates harmony-6; the apply script skips the overlapping second add. Two-pitch evidence on the stem supports it.",
+    "identity-6": "Duplicates harmony-5; same as above.",
+    "timing-1": "Verified spec_184_189_vocals.png: the flat ~720 Hz line and the wavy upper partials don't share a vibrato, so they aren't one harmonic voice. Compare the real entry at 187.4 s.",
+    "timing-2": "Verified spec_42_49_vocals.png: 44.5-45.7 s shows a few parallel lines in a linear glide with no formant energy above about 1.7 kHz, in the middle of the guitar solo. That reads as a slide, not a voice."
+  }
+}

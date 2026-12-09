@@ -1,0 +1,23 @@
+{
+  "clip_id": "bs_01_tiny_desk",
+  "reviewer": "label-review-timing",
+  "round": 2,
+  "votes": {
+    "identity-1": "agree",
+    "identity-2": "agree",
+    "identity-3": "disagree",
+    "identity-4": "agree",
+    "harmony-1": "agree",
+    "harmony-2": "agree",
+    "harmony-3": "agree",
+    "harmony-4": "agree",
+    "harmony-5": "agree",
+    "harmony-6": "agree"
+  },
+  "comments": {
+    "identity-1": "Verified. spec_131.png shows the last harmonic stack ending at ~132.4 s and only broadband cheer noise with whoop glides after 133.5 s. wide_133_138.jpg shows p1 laughing with his head down. My r1 accept of s15 was wrong.",
+    "identity-2": "Verified with the same evidence as identity-1. This is cheering, not a second singer.",
+    "identity-3": "I agree on substance: face_56.jpg shows p3 singing, and the stem has extra non-harmonic lines at 56.3-60 s. But this adds the same segment as harmony-1 (p3 harmony 56.3-60.1). I'm voting for harmony-1 alone so the segment isn't added twice. harmony-1 also has stronger audio evidence for its higher confidence.",
+    "harmony-2": "lspec_80.png shows the 99-103 s line pattern matching 95-98 s (s11) and 56-60 s. Attributing it to p3 off-screen is an inference, but the confidence of 0.55 reflects that."
+  }
+}

@@ -1,0 +1,33 @@
+{
+ "clip_id": "beatles_03_tokyo1966",
+ "reviewer": "label-review-timing",
+ "round": 2,
+ "votes": {
+  "harmony-1": "agree",
+  "harmony-2": "agree",
+  "harmony-3": "agree",
+  "harmony-4": "agree",
+  "harmony-5": "agree",
+  "harmony-6": "agree",
+  "harmony-7": "agree",
+  "harmony-8": "agree",
+  "harmony-9": "agree",
+  "harmony-10": "agree",
+  "identity-1": "disagree",
+  "identity-2": "agree",
+  "identity-3": "agree",
+  "identity-4": "agree",
+  "identity-5": "disagree",
+  "identity-6": "disagree"
+ },
+ "comments": {
+  "harmony-1": "Verified in identity/dense_8_15.jpg: p2 mouth open at his mic 8.0-9.25 s, closed 9.5-11 s. The audio is one voice (H 0.15), and p1 is off screen with no visual support, so reassigning s4 to p2 is the right fix.",
+  "harmony-3": "Confirmed in pg_105.jpg and my timing/tile_1165_4fps.jpg: p1 at p3's mic, head up, mouth open.",
+  "harmony-6": "t140.jpg: p2 mouth open at the shared mic through 145 s. The vocal stem is continuous.",
+  "harmony-10": "Off screen, so this rests on audio, but this song is a two-voice duet everywhere else, so I accept it at conf 0.4.",
+  "identity-1": "Same phrase as harmony-1. If both pass, p2 is labeled twice at 8.1-9.8 while off-screen p1 stays on a solo-voice line (H 0.15). Prefer harmony-1, which reassigns s4.",
+  "identity-2": "identity/p2crop_16_30.jpg: p2 mouth open at his mic in most frames 15.6-21 s. The start of 11.8 matches harmony-2.",
+  "identity-5": "The mic-sharing part is right, but the guitar cue is contradicted by your own p2crop_16_30.jpg, which shows a bright orange sunburst with a white pickguard at p2's mic. In timing/tile_1165_4fps.jpg (116.5-118 s), p2 at his own mic also holds the bright orange guitar, while p3 at the shared mic has the darker one. Guitar colour looks lighting- or shot-dependent and would mislead attribution.",
+  "identity-6": "Same problem as identity-5. In tile_1165_4fps.jpg, p3 (center, shared mic with p1) plays the darker guitar and p2 (right) plays the bright orange one with the white pickguard. The hair cues are fine, but the guitar descriptor is unreliable."
+ }
+}

@@ -1,0 +1,15 @@
+clip abba_01_switzerland1979: reviewers r1=['label-review-harmony', 'label-review-identity', 'label-review-timing'] r2=['label-review-harmony', 'label-review-identity', 'label-review-timing']
+  harmony-1      add               votes=3 PASS  (s6 gives this phrase to p2 alone, but p1 is clearly singing at her mic in the same three-shot. The two-voice detector is low here, so this is most likely unison: one pitch line, two singers. The pitch also suggests p1 sings it. Role is unknown because I can't tell who leads a unison line.)
+  harmony-2      modify            votes=3 PASS  (p2 keeps singing after s21 ends at 171.0 and through the 173.5-175.8 s stretch where only she sings. The 164-167 gap between s19 and s21 is also two-voice: the detector there is as high as in the labelled chorus. Extending s21 to 164.0-179.2 joins it to s19 with no gap.)
+  harmony-3      modify            votes=3 PASS  (p1 stops singing at about 173.5 s and only comes back at about 175.9 s (see harmony-4). From 173.5-175.8 only p2 sings, so s18 should not cover that stretch.)
+  harmony-4      add               votes=3 PASS  (The rest of s18 after the split in harmony-3: p1 comes back in at about 176 s and sings with p2 until the chorus ends.)
+  harmony-5      add               votes=3 PASS  (s27 has p2 singing alone, but p1 is singing at her mic over the same span in the two-shot. She is also visibly singing at 211.0-211.5 s, which may be a short answer phrase not covered here.)
+  identity-1     add               votes=3 PASS  (Spoken address after the song ends: a male voice is heard while the four members stand in a line at the front mics. The bearded keyboard player (p3) is the one talking at his mic. No segment covers this time.)
+  identity-2     add               votes=3 PASS  (The guitarist (p4) sings into his own mic during the shot framed on him and the blonde woman. No p4 segment exists here, but s37 labels the same kind of backing at 268-278.)
+  identity-3     modify            votes=3 PASS  (During s1 (50.7-83.1) the auburn-haired woman (p1) is out of frame for about 4 s while the camera holds a close-up of the keyboard player.)
+  identity-4     modify            votes=3 PASS  (p3 is visible for all of s17 (153.7-155.5): first small at the piano in the wide shot, then in a close-up from about 153.9 s.)
+  timing-1       modify            votes=3 PASS  (Last sung note ends about 280.6 s. From 280.8 to 282.4 the vocal stem holds only broadband applause with no harmonic stripes, so the segment's tail is crowd noise, not singing.)
+  timing-2       add               votes=3 PASS  (Missed speech: a male voice talks to the audience after the song. Nothing covers this span.)
+  timing-3       add               votes=3 PASS  (Missed speech: an off-screen announcer talks over the audience shots between the dance number and the ABBA song. The labeling run dropped this span as crowd noise, but it's clearly voiced speech.)
+SKIP timing-2: add overlaps s41 for same person/label
+result: accepted=30, corrected=11, unreviewed=2

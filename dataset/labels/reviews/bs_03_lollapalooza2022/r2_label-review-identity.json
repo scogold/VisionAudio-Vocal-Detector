@@ -1,0 +1,25 @@
+{
+  "clip_id": "bs_03_lollapalooza2022",
+  "reviewer": "label-review-identity",
+  "round": 2,
+  "votes": {
+    "timing-1": "agree",
+    "timing-2": "agree",
+    "timing-3": "agree",
+    "timing-4": "agree",
+    "timing-5": "agree",
+    "harmony-1": "agree",
+    "harmony-2": "agree",
+    "harmony-3": "agree",
+    "harmony-4": "agree",
+    "identity-1": "agree"
+  },
+  "comments": {
+    "timing-1": "Verified spec_vocals_64.png: clear syllabic speech stacks from ~67.6 s; tile_64_98 shows crowd shots then p1 close-up at mic 74-75 s, so person p1 and on_screen partial (p1 small in wide stage shots) fit.",
+    "harmony-1": "lin50_65.png 52-54 s shows one gliding harmonic series only; p1 is the sole singer.",
+    "harmony-2": "lin58_68.png 61.7-63.9 s is a narrow jittery 720-800 Hz band without a clean harmonic stack (crowd woo); f60_65.jpg rear shot shows no second band member at a mic. I accepted s7/s8 in r1 on visual framing only; the audio evidence changes my view.",
+    "harmony-3": "Same evidence as harmony-2; p1's last sung line ends ~60.3 s.",
+    "timing-5": "tile_255_267.jpg: mandolin solo, nobody at a vocal mic; lin258_266.png shows weak unstructured energy. Withdraws my r1 accept of s21.",
+    "harmony-4": "Same as timing-5; both delete s21, no conflict."
+  }
+}

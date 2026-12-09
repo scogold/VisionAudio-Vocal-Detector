@@ -12,3 +12,4 @@ __pycache__/
 .claude/settings.local.json
 Scott _ JamCut Vocal Detector - Project.md
 *.egg-info/
+ModalSecrets*

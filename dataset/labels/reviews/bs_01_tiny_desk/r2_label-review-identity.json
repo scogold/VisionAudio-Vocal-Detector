@@ -1,0 +1,25 @@
+{
+  "clip_id": "bs_01_tiny_desk",
+  "reviewer": "label-review-identity",
+  "round": 2,
+  "votes": {
+    "timing-1": "agree",
+    "harmony-1": "agree",
+    "harmony-2": "agree",
+    "harmony-3": "agree",
+    "harmony-4": "agree",
+    "harmony-5": "agree",
+    "harmony-6": "agree",
+    "identity-1": "agree",
+    "identity-2": "agree",
+    "identity-3": "agree",
+    "identity-4": "agree"
+  },
+  "comments": {
+    "timing-1": "Verified: spec_voc_161.png shows single-voice speech ending ~163.3 s, then several simultaneous gliding contours (crowd reaction). laugh_sheet.jpg frames 163.8-165.0 s show p1 smiling with his mouth closed. This refines my r1 accept of s20.",
+    "harmony-1": "Same add as my identity-3 (same span, same person). harmony-1's confidence of 0.75 is fine. Its audio evidence is stronger than mine.",
+    "harmony-2": "Checked lspec_80.png: the line density and melodic shape at 99-103 s match the two-voice chorus at 14-18 s (lspec_0.png) and 95-98 s. p3 is the only other vocalist and sang this line on camera twice, so attributing it to him off-screen at 0.55 is reasonable.",
+    "harmony-3": "Matches my identity-2: post-song applause, and nobody is at a mic.",
+    "harmony-4": "Matches my identity-1."
+  }
+}

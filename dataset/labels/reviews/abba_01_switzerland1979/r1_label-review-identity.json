@@ -1,0 +1,25 @@
+{
+  "clip_id": "abba_01_switzerland1979",
+  "reviewer": "label-review-identity",
+  "round": 1,
+  "accept": ["s2","s3","s4","s5","s7","s8","s9","s10","s11","s12","s13","s14","s15","s16","s18","s19","s20","s21","s22","s23","s24","s25","s26","s27","s28","s29","s30","s31","s32","s33","s34","s35","s36","s37"],
+  "changes": [
+    {"cid": "identity-1", "action": "add",
+     "segment": {"start": 292.8, "end": 297.5, "person": "p3", "label": "speech", "on_screen": "true", "confidence": 0.8, "evidence": "audio+visual"},
+     "reason": "Spoken address after the song ends: a male voice is heard while the four members stand in a line at the front mics. The bearded keyboard player (p3) is the one talking at his mic. No segment covers this time.",
+     "evidence": ["vocals.wav f0 (torchcrepe) 293.0-297.4 s: voiced, 140-226 Hz, falling contour. Male speaking register, while the women's singing in this clip sits at 300-480 Hz",
+                  "frames 4 fps 292.6-298.0 (work/review/abba_01_switzerland1979/identity/z_speech.jpg): p3 at the far left of a four-shot with his mouth at the mic stand, and his mouth is open and changing shape across frames. p1 and p2 are smiling or touching their hair, and p4 is looking down. Crowd cutaway until about 292.6 s"]},
+    {"cid": "identity-2", "action": "add",
+     "segment": {"start": 169.5, "end": 172.0, "person": "p4", "label": "sing", "role": "backing", "on_screen": "true", "confidence": 0.45, "evidence": "visual"},
+     "reason": "The guitarist (p4) sings into his own mic during the shot framed on him and the blonde woman. No p4 segment exists here, but s37 labels the same kind of backing at 268-278.",
+     "evidence": ["frames 2 fps 167-172.5 (z_167.jpg): 170.0, 170.5, 171.0 and 171.5 s show p4 with his mouth wide open at his mic, and p2 singing beside him. At 172.5 s the shot crossfades to the two women",
+                  "the vocal stem is voiced the whole time (f0 258-331 Hz at 170-172 s), so there is singing to support"]},
+    {"cid": "identity-3", "action": "modify", "segment_id": "s1", "set": {"on_screen": "partial"},
+     "reason": "During s1 (50.7-83.1) the auburn-haired woman (p1) is out of frame for about 4 s while the camera holds a close-up of the keyboard player.",
+     "evidence": ["frames 69.0-72.0 s (z_68.jpg, t1s_03.jpg): tight close-ups of p3 at the piano and his mic with no women in frame. p1 re-enters at the right edge around 72.5 s"]},
+    {"cid": "identity-4", "action": "modify", "segment_id": "s17", "set": {"on_screen": "true"},
+     "reason": "p3 is visible for all of s17 (153.7-155.5): first small at the piano in the wide shot, then in a close-up from about 153.9 s.",
+     "evidence": ["frames 153.0/153.5 s: wide shot with p3 at the piano on the left of the frame. 154.0-155.5 s: p3 profile close-up at his mic (z_153.jpg)"]}
+  ],
+  "notes": "Roster checked: 4 performers. Stage layout seen from the audience is piano (p3) on the left, then p1, p2, and p4 with guitar on the right. The descriptions match and there are no duplicates or merged people. The dancers at 0-30 s do not vocalize. s6 (97.5-104.7, p2 lead) is not accepted or changed: in the three-shot at 97-104 s both women (and briefly p4 around 98 s) have open, moving mouths, and the voice register (240-285 Hz) fits either woman, so the attribution could not be confirmed. The repeated 120-126 Hz voiced blips at 52.8-54.7 s with p3 near his mic are inconclusive (possibly bass bleed), so no change was made."
+}

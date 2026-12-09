@@ -1,0 +1,38 @@
+{
+  "clip_id": "abba_04_london_arena1979",
+  "reviewer": "label-review-identity",
+  "round": 2,
+  "votes": {
+    "timing-1": "agree", "timing-2": "agree", "timing-3": "agree", "timing-4": "agree", "timing-5": "agree",
+    "timing-6": "agree", "timing-7": "agree", "timing-8": "agree", "timing-9": "agree", "timing-10": "agree",
+    "timing-11": "agree", "timing-12": "agree", "timing-13": "agree", "timing-14": "agree", "timing-15": "agree",
+    "timing-16": "agree", "timing-17": "agree", "timing-18": "agree", "timing-19": "agree", "timing-20": "disagree",
+    "timing-21": "agree", "timing-22": "agree",
+    "harmony-1": "disagree", "harmony-2": "disagree", "harmony-3": "agree", "harmony-4": "agree", "harmony-5": "agree",
+    "harmony-6": "agree", "harmony-7": "disagree", "harmony-8": "disagree", "harmony-9": "agree", "harmony-10": "agree",
+    "harmony-11": "agree", "harmony-12": "agree", "harmony-13": "disagree", "harmony-14": "agree", "harmony-15": "agree",
+    "identity-1": "disagree", "identity-2": "disagree", "identity-3": "disagree", "identity-5": "disagree",
+    "identity-6": "disagree", "identity-11": "disagree"
+  },
+  "comments": {
+    "timing-1": "Backing timing's version of the 29-33.5 s split (s3 end 29.4 plus s4 turned into p1 sing 30.0-33.5) as the single version, so we don't get a three-way tie on s3.end.",
+    "timing-2": "Agree on p1. Frames 29-33 show p1 (dark auburn hair, maroon top) singing at the hand mic. My own f0 check found female ~290-330 Hz from 30 s.",
+    "timing-7": "Verified: frames 52.5-54.5 s show p4 with his hand on his head and lips closed; 48.5-51.5 s show blue-sweater children singing.",
+    "timing-12": "On the harmony reviewer's flag: the man in the blue shirt at 100-104 s has p4's blond pageboy fringe and a light moustache. He is not p3, who has a centre parting and a full beard (frames 72-88 s). So p4 is right.",
+    "timing-19": "Checked the spectrum: at 205.8 s there is one clean series (155/309/464/620/772/927 Hz); 206.5-208.4 s is a single gliding male voice. Frames 204-207 s show p4 alone in the spotlight.",
+    "timing-20": "Same span as harmony-9/10, but I back the speech version. Frames 209-212 s show p4 laughing at the stand mic between songs with no accompaniment. f0 at 211.8-213.1 s drifts from 262 to 240 Hz and decays, which reads as a spoken or laughed utterance rather than a sung line.",
+    "harmony-1": "Same p1 span as timing-2 but would overlap it (same person and label). Backing timing-2 as the one version.",
+    "harmony-2": "Ties with timing-1 on s3.end. Backing timing-1 (29.4).",
+    "harmony-5": "Backing this over my own identity-5/6. The 153.5-157 s close-up shows p2's mouth opening and closing in singing shapes, so a merged partial-on-screen p2 harmony segment is defensible.",
+    "harmony-7": "From about 174.5 s p1 (dark hair, blue/white stripes) raises the red mic to her mouth and sings (frames 175-178 s); before that it's at chest height. The voice at 171-178 s is p1's, not p2's, and p2 isn't seen at all in 160-240 s. See identity-7.",
+    "harmony-8": "Spectral peaks at 205.8 s are a single 155 Hz harmonic series, and 206.5-208.4 s is one gliding male voice. I can't find three independent voices. p4 is alone in the frame until about 208 s.",
+    "harmony-13": "Peaks at 277.0 s are 348 Hz plus 774/1151 Hz (about 2x and 3x 385 Hz). The 348 Hz component is not in p2's series, so a second voice looks present. Frame 279 s shows p1 with the mic raised near her face. I keep identity-9.",
+    "harmony-14": "Plausible continuity: p1 has the mic at her face at 279 s and is singing again by 285-287 s. Note that she is off screen during the 280-284 s p2 close-ups, so on_screen=true on s42 is only approximate.",
+    "identity-1": "Withdrawn in favour of timing-1, to avoid a tie on s3.end.",
+    "identity-2": "Withdrawn. It duplicates timing-2, which covers the same p1 phrase.",
+    "identity-3": "Withdrawn. s10 is deleted by timing-7, which I agree with.",
+    "identity-5": "Withdrawn in favour of harmony-5.",
+    "identity-6": "Withdrawn in favour of harmony-6, which deletes s24 because harmony-5 absorbs it.",
+    "identity-11": "Withdrawn. The 100-104 s man is p4, but he has a light moustache, so the 'clean-shaven' wording in my proposed description is wrong."
+  }
+}

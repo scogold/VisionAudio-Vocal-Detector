@@ -1,0 +1,41 @@
+{
+  "clip_id": "beatles_04_washington1964",
+  "reviewer": "label-review-identity",
+  "round": 2,
+  "votes": {
+    "timing-1": "agree",
+    "timing-2": "agree",
+    "timing-3": "agree",
+    "harmony-1": "agree",
+    "harmony-2": "agree",
+    "harmony-3": "disagree",
+    "harmony-4": "agree",
+    "harmony-5": "agree",
+    "harmony-6": "agree",
+    "harmony-7": "agree",
+    "harmony-8": "agree",
+    "harmony-9": "agree",
+    "harmony-10": "agree",
+    "identity-1": "disagree",
+    "identity-2": "disagree",
+    "identity-4": "disagree",
+    "identity-5": "disagree",
+    "identity-6": "disagree",
+    "identity-7": "disagree",
+    "identity-8": "disagree",
+    "identity-10": "disagree"
+  },
+  "comments": {
+    "timing-1": "Verified: frames 22-27 s (identity/r2_s3_22_28.jpg) show all three front men away from their mic stands, p3 walking during the guitar break, then a crowd close-up at 28 s. Consistent with crowd scream, not singing.",
+    "harmony-3": "Agree p3 is the singer (same as identity-3), but on_screen should be partial, not true. Frames 56-59 s (identity/r2_s6_56_60.jpg) are a crowd shot and a drummer close-up with p3 not in frame. p3 only appears from about 60 s.",
+    "identity-1": "Withdrawn in favour of the identical harmony-1, so the two don't tie on confidence (0.55 vs 0.6).",
+    "identity-2": "Withdrawn in favour of the identical harmony-2 (only confidence differed).",
+    "identity-4": "Withdrawn in favour of the identical harmony-4 (only confidence differed).",
+    "identity-5": "Withdrawn in favour of the identical harmony-5 (only confidence differed).",
+    "identity-6": "Withdrawn in favour of the identical harmony-6 (only confidence differed).",
+    "identity-7": "Withdrawn in favour of harmony-7 (same person/on_screen; only the evidence and confidence fields differ).",
+    "identity-8": "Withdrawn in favour of harmony-8 (same person/on_screen; only the evidence and confidence fields differ).",
+    "identity-10": "Withdrawn in favour of the identical harmony-9 (only confidence differed: 0.5 vs 0.45).",
+    "harmony-10": "Same values as identity-11, which I keep. Both point p2 at the shared mic at 291-297 s."
+  }
+}

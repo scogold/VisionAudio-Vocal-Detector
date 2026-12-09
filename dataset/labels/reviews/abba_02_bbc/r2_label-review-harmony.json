@@ -1,0 +1,27 @@
+{
+  "clip_id": "abba_02_bbc",
+  "reviewer": "label-review-harmony",
+  "round": 2,
+  "votes": {
+    "identity-1": "agree",
+    "identity-2": "agree",
+    "identity-3": "agree",
+    "identity-4": "agree",
+    "identity-5": "disagree",
+    "identity-6": "agree",
+    "identity-7": "disagree",
+    "identity-8": "agree",
+    "identity-9": "agree",
+    "harmony-13": "disagree"
+  },
+  "comments": {
+    "identity-1": "Verified in work/review/abba_02_bbc/harmony/r2_87_92.jpg: at 88-89 s a dark-haired man in a white shirt plays the drum kit, and he is a different person from the seated white-shirted bassist/guitarist in the foreground at 89.5-91.5 s.",
+    "identity-3": "Verified in r2_87_92.jpg: after the 88 s dissolve the women are small figures behind the drummer and bassist, so partial is right.",
+    "identity-4": "Same shot as identity-3; p2 is only small in the background.",
+    "identity-2": "Verified in identity/h_278.jpg: p1's auburn hair is at the frame edge 282.7-283.5 s and there is a p1 close-up from 284.0 s.",
+    "identity-5": "p2 does sing here, but p1's line has a real breath gap at 222.1-223.2 s (s24/s25), and the stem in zoom_219.png has no second voice in that gap. harmony-4 (219.5-222.1) plus harmony-5 (223.2-225.0) cover the same singing with tighter boundaries (priority 2). I would rather this one not be applied first and block those.",
+    "identity-7": "Same issue as identity-5: p1's phrase gap at 281.6-282.7 s (s34/s35) is not covered by a second voice. harmony-10 (279.4-281.6) plus harmony-11 (282.7-284.3) cover p2 with phrase-accurate boundaries.",
+    "identity-9": "Verified in work/review/abba_02_bbc/harmony/r2_294_300.jpg: p2 has her mouth open, singing, in close-up at 295.5-296.5 s, which is after my harmony-13 end of 295.6. Her profile at 299-299.5 s is also consistent with singing. Extending to 300.0 is better supported than my version.",
+    "harmony-13": "Withdrawn in favour of identity-9: the new frames show p2 still singing at 295.5-296.5 s, so my 295.6 s end is too early."
+  }
+}

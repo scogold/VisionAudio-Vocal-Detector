@@ -1,0 +1,25 @@
+{
+  "clip_id": "beatles_03_tokyo1966",
+  "reviewer": "label-review-harmony",
+  "round": 2,
+  "votes": {
+    "identity-1": "disagree",
+    "identity-2": "agree",
+    "identity-3": "agree",
+    "identity-4": "agree",
+    "identity-5": "agree",
+    "identity-6": "agree",
+    "timing-1": "agree",
+    "timing-2": "agree",
+    "timing-3": "agree",
+    "timing-4": "agree",
+    "timing-5": "agree"
+  },
+  "comments": {
+    "identity-1": "Same visual evidence as harmony-1 (p2 singing in the 7.9-15.5 s close-up), but 8.1-9.8 s is a single voice (H 0.11-0.20, one harmonic series in spec_0.png). The fix is to reassign s4 to p2 (harmony-1), not to add a second p2 segment while keeping off-screen p1 as lead. If both passed, p2 would have two overlapping segments.",
+    "identity-2": "Verified p2crop_16_30.jpg: p2 mouth open at his mic in most frames 15.6-21 s. Start 11.8 matches harmony-2.",
+    "identity-4": "Verified d_225_234.jpg: only one back visible at the mic; the second player shows only as guitar neck/hand.",
+    "timing-4": "Verified spec_v_268.png: clear voiced harmonic stack at 13.6-14.6 s offset, separate from crowd noise.",
+    "timing-5": "Verified tile_1165_4fps.jpg: p3 at the shared mic with mouth open 116.5-118 s. p1 also looks to be singing with him, consistent with harmony-3..5, but I am not adding a new change in round 2."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "clip_id": "bs_01_tiny_desk",
+  "reviewer": "label-review-harmony",
+  "round": 2,
+  "votes": {
+    "identity-1": "agree",
+    "identity-2": "agree",
+    "identity-3": "agree",
+    "identity-4": "agree",
+    "timing-1": "agree"
+  },
+  "comments": {
+    "identity-1": "Matches my harmony-4: 133.5-138 s is post-song applause/whoops (flatness 0.88, no harmonic series).",
+    "identity-2": "Matches my harmony-3.",
+    "identity-3": "Same span and person as my harmony-1. Agree; I'd prefer my confidence 0.75 (619/621 Hz non-harmonic partial matches s4), but either works.",
+    "identity-4": "Verified frames 104 s and 170 s (work/review/bs_01_tiny_desk/harmony/r2/): chin-length wavy hair, cream shirt with grey/black tie-dye-like abstract print.",
+    "timing-1": "Verified spec_voc_161.png: single-voice speech harmonics end ~2.3 s into the window (163.3 s), then several independent gliding contours follow (crowd reaction). laugh_sheet.jpg shows p1 smiling with mouth closed."
+  }
+}

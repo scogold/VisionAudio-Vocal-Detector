@@ -1,0 +1,32 @@
+clip abba_02_bbc: reviewers r1=['label-review-harmony', 'label-review-identity', 'label-review-timing'] r2=['label-review-harmony', 'label-review-identity', 'label-review-timing']
+WITHDRAWN by author: harmony-13
+WITHDRAWN by author: identity-5
+WITHDRAWN by author: identity-7
+  harmony-1      modify            votes=3 PASS  (p2 keeps singing with p1 through 45-50 s; the 5 s hole between s5 (ends 45.0) and s6 (starts 50.0) is not real. Starting s6 at 45.0 makes p2 continuous 20-63 s without creating a same-person overlap.)
+  harmony-10     add               votes=3 PASS  (s34 lists p1 alone, but the camera is on a p2 close-up singing, and the stem has two voices.)
+  harmony-11     add               votes=3 PASS  (s35 (p1, off-screen) is sung over a p2 close-up, and the stem shows two simultaneous voices.)
+  harmony-12     add               votes=3 PASS  (s36 lists p1 alone, but p2 is in close-up singing, and the stem has two voices.)
+  harmony-13     add               votes=2 PASS  (The start of s37 has a second voice under p1. Ends at 295.6 s because after the cut the stem looks like one voice and p2's mouth is closed at 298.5 s.)
+  harmony-2      add               votes=3 PASS  (p1 (s8) is not singing alone: p2 sings into her hand mic at the same time. The audio shows one harmonic stack, so this is probably unison and can't be confirmed from the spectrum, but both mouths move in sync.)
+  harmony-3      add               votes=3 PASS  (Same as harmony-2: s9 is labelled p1 only, but p2 sings the whole phrase with her mic at her mouth in the wide three-shot.)
+  harmony-4      add               votes=3 PASS  (s24 lists p1 alone, but the shot is a face-to-camera two-shot with both women singing, and the vocal stem has two independent pitch lines.)
+  harmony-5      add               votes=3 PASS  (Same two-shot as harmony-4: p2 sings with p1 in s25.)
+  harmony-6      add               votes=3 PASS  (s26 lists p1 alone, but p2 is in the foreground of the two-shot singing, and the stem has two voices.)
+  harmony-7      modify            votes=3 PASS  (In this chorus p2 (blonde, double-exposed in the background) sings along with p1 from the first phrase at 261.2 s, not only from 266 s. The audio is mostly one stack (unison), so this rests on the visual.)
+  harmony-8      modify            votes=3 PASS  (Match p1's phrase s31 (270.3-274.4). p2 is visibly singing for the whole phrase, not just 271-273 s.)
+  harmony-9      add               votes=3 PASS  (Last chorus phrase (s33, p1): p2 is still singing in the background of the same double-exposure shot.)
+  identity-1     add_performer     votes=3 PASS  (drummer is clearly visible in the studio performance but missing from the roster)
+  identity-2     modify            votes=3 PASS  (p1 is on screen for the end of the segment, not absent throughout)
+  identity-3     modify            votes=3 PASS  (after the dissolve at ~88s the shot is on the drummer/bassist; the women are only tiny figures in the background or out of frame)
+  identity-4     modify            votes=3 PASS  (same shot as s10: p2 only visible in the dissolve / tiny in background)
+  identity-5     add               votes=0 fail  (promo film two-shot: blonde p2 lip-syncs together with p1 on this line; label only has p1 (labeler's own note says both women sing 220-236))
+  identity-6     add               votes=3 PASS  (two-shot resumes at 228.4s and p2 is mouthing with p1 again)
+  identity-7     add               votes=0 fail  (p2 is the one framed and visibly lip-syncing here; label credits only p1 (marked partial/false). Labeler note says both women sing 280-293)
+  identity-8     add               votes=3 PASS  (p2 close-up lip-syncing during p1 segment s36 (p1 only partly visible at frame edge))
+  identity-9     add               votes=2 PASS  (chorus continues with both women mouthing; p2 shown singing 295.5-296.5)
+SKIP identity-6: add overlaps s45 for same person/label
+SKIP identity-8: add overlaps s40 for same person/label
+SKIP identity-9: add overlaps s47 for same person/label
+result: accepted=31, corrected=16
+
+MANUAL EDIT (user-approved, after consensus): s47 (p2 harmony) end 295.6 -> 296.5. harmony-13 (291.6-295.6) and identity-9 (291.6-300) both passed 2-1; the apply step kept harmony-13 and skipped identity-9 as overlapping. Round-2 frames show p2 singing until ~296.5 s with lips closed from 297 s.

@@ -1,0 +1,19 @@
+{
+  "clip_id": "bs_03_lollapalooza2022",
+  "reviewer": "label-review-timing",
+  "round": 2,
+  "votes": {
+    "harmony-1": "agree",
+    "harmony-2": "agree",
+    "harmony-3": "agree",
+    "harmony-4": "agree",
+    "identity-1": "agree"
+  },
+  "comments": {
+    "harmony-1": "Verified lin50_65.png: 52-54.8 s is one parallel harmonic stack (p1 glide), no independent second contour; p1 lead is already covered by s4 (50.4-55.0).",
+    "harmony-2": "Verified lin50_65.png and my spec_vocals_60.png: after p1's line ends at 60.3 s, 61.6 s is a falling 'woo' sweep then a jittery 700-850 Hz band with no partials, which is crowd cheering. f60_65.jpg shows no band member singing.",
+    "harmony-3": "Same evidence as harmony-2: 61.5-63.9 s has no stable harmonic series, so it is crowd 'woo' and not p1 singing (priority 5).",
+    "harmony-4": "Matches my timing-5 (mandolin solo, vocal stem -37..-62 dB, nobody at a mic).",
+    "identity-1": "Checked f_291.jpg: p1 (white shirt) is visible small behind p2/p3 in the first frames and then out of frame. 'partial' fits."
+  }
+}
