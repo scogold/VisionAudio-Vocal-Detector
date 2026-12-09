@@ -24,7 +24,7 @@ sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "eval"))
 from evaluate import score, total  # noqa: E402
 from vocaldetector import who  # noqa: E402
-from vocaldetector.pipeline import CONFIG, label_from_features, load_config  # noqa: E402
+from vocaldetector.pipeline import CONFIG, label_from_features, load_config, write_config_blocks  # noqa: E402
 
 
 def load(feat_dir, ref_dir, prefixes):
@@ -126,10 +126,11 @@ def main():
     ap.add_argument("--test", default="kglw_,gd_")
     ap.add_argument("--min-cos", type=float, help="re-track cached detections with this track_min_cos")
     ap.add_argument("--write", action="store_true")
+    ap.add_argument("--profile", default="accurate", help="tune and write this config profile")
     a = ap.parse_args()
     dev, test = load(a.feat, a.ref, a.dev.split(",")), load(a.feat, a.ref, a.test.split(","))
     print(f"dev: {len(dev)} clips   test: {len(test)} clips")
-    base = load_config()
+    base = load_config(profile=a.profile)
     if a.min_cos is not None:
         from vocaldetector.video import retrack
         base["faces"]["track_min_cos"] = a.min_cos
@@ -173,11 +174,8 @@ def main():
         for k, r in zip(test, rows):
             print(f"  {k:28s} {fmt(r)}")
     if a.write:
-        cfg = load_config()
-        cfg["who"] = tuned["who"]
-        cfg["faces"] = tuned["faces"]
-        Path(CONFIG).write_text(yaml.safe_dump(cfg, sort_keys=False, width=200))
-        print(f"\nwrote {CONFIG}")
+        write_config_blocks({"who": tuned["who"]}, a.profile)
+        print(f"\nwrote {write_config_blocks({'faces': tuned['faces']})} (who -> profile {a.profile})")
 
 
 if __name__ == "__main__":

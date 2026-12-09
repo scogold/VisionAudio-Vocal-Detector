@@ -1,6 +1,6 @@
 """Run the detector locally.
 
-  python -I -m vocaldetector.cli VIDEO [VIDEO ...] -o OUT_DIR [--features DIR] [--config FILE]
+  python -I -m vocaldetector.cli VIDEO [VIDEO ...] -o OUT_DIR [--features DIR] [--config FILE] [--profile fast]
 
 Writes OUT_DIR/<stem>.json (schema v1) and, with --features, DIR/<stem>.npz (for eval/tune.py).
 Set PYTHONPATH=src (or pip install -e .) first.
@@ -18,13 +18,14 @@ def main():
     ap.add_argument("-o", "--out", required=True)
     ap.add_argument("--features")
     ap.add_argument("--config")
+    ap.add_argument("--profile", default="accurate", help="accurate (default) or fast; see config.yaml profiles")
     ap.add_argument("--skip-existing", action="store_true")
     a = ap.parse_args()
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     if a.features:
         Path(a.features).mkdir(parents=True, exist_ok=True)
-    det = Detector(load_config(a.config))
+    det = Detector(load_config(a.config, a.profile))
     for v in a.videos:
         stem = Path(v).stem
         dest = out / f"{stem}.json"

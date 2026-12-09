@@ -36,9 +36,10 @@ def main():
     ap.add_argument("--feat", default="work/feat")
     ap.add_argument("--ref", default="dataset/labels")
     ap.add_argument("--no-faces", action="store_true")
+    ap.add_argument("--profile", default="accurate")
     a = ap.parse_args()
     Path(a.out).mkdir(parents=True, exist_ok=True)
-    for k, res in predict(a.feat, a.ref, load_config(), not a.no_faces).items():
+    for k, res in predict(a.feat, a.ref, load_config(profile=a.profile), not a.no_faces).items():
         Path(a.out, f"{k}.json").write_text(json.dumps(res, indent=1))
         print(k, len(res["performers"]), "performers,", sum(s["label"] == "sing" for s in res["segments"]), "sing segs")
 

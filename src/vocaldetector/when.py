@@ -7,7 +7,16 @@ LABELS = ["none", "sing", "speech"]
 
 
 def window_probs(F, cfg):
-    """-> (n, 3) probabilities for none/sing/speech."""
+    """-> (n, 3) probabilities for none/sing/speech. With a `router` config, windows it routes off are none."""
+    P = _window_probs(F, cfg)
+    if cfg.get("router"):
+        from .router import route
+        P = P.copy()
+        P[~route(F, cfg["router"], cfg["grid_s"])] = [1.0, 0.0, 0.0]
+    return P
+
+
+def _window_probs(F, cfg):
     c = cfg["when"]
     comb = c.get("combiner")
     if comb:

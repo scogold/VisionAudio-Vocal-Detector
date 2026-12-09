@@ -7,6 +7,8 @@ Output follows the label schema in [`dataset/labels/schema.md`](dataset/labels/s
 > Status: **milestone 2 (in progress)**. WHEN is audio-only (milestone 1). WHO now attributes each sing
 > window to face-identity clusters (`p1..pN` with a bounding box and stage position), including a second
 > simultaneous singer as `harmony`. The Modal deployment runs both stages.
+> Milestone 3 (efficiency): **3.0x -> 6.8x realtime** at the same accuracy (9.6x with `--profile fast`);
+> see [Efficiency](#efficiency) and the full log in [`docs/efficiency.md`](docs/efficiency.md).
 
 ## How it works (current)
 
@@ -21,8 +23,10 @@ Output follows the label schema in [`dataset/labels/schema.md`](dataset/labels/s
 
 ### WHO (stage B: `video.py`, `who.py`)
 
-1. **Shots and faces**: PySceneDetect cuts; InsightFace `buffalo_l` (SCRFD detector, ArcFace identity,
-   68-point landmarks) on frames sampled at 10 fps. Detections are linked into tracks within a shot. The
+1. **Shots and faces**: PySceneDetect's content detector on 256 px frames (run in a background thread
+   during the audio stage); InsightFace `buffalo_l` (SCRFD detector, ArcFace identity, 68-point landmarks)
+   at 5 fps, **only inside stage-A sing segments ±1 s**. Detections are linked into tracks within a shot;
+   a face that overlaps the same face in the previous frame reuses its ArcFace embedding for up to 1 s. The
    mouth opening (inner-lip gap ÷ mouth width) is recorded per face.
 2. **"Is this face singing?" score** per track per 0.1 s: mouth opening, mouth motion, correlation of mouth
    opening with the **separated vocal stem's** loudness, face size, and mouth relative to the other faces.
@@ -93,11 +97,37 @@ That is why "gate only" scores best on the test set (F1 0.944): test WHEN partly
 gate. On the speech error, though, the gate fails badly: it calls nearly all speech singing (0.88 on dev,
 1.000 on test), which the combiner fixes.
 
+## Efficiency
+
+Profiled first (`eval/bench.py`, per-stage timing in every output under `generator.params.timing`): the
+face models were 59% of the time and Demucs only 3%. Changes, each checked against dev accuracy:
+
+| change | effect |
+|---|---|
+| cascade: faces analysed only where stage A heard singing, at 5 fps | face frames -72% |
+| batched landmarks/ArcFace, small faces dropped before the per-face models, ArcFace reused within a track | 51% of embeddings reused |
+| shot detection on ffmpeg-decoded 256 px frames, in a thread during the audio stage | 8.3 s -> hidden |
+| two-voice (CPU) in a thread during the face models; frame decode prefetched | 7.0 s -> hidden |
+| `fast` profile: AST on its native 2 s input (the HF extractor pads to 10.24 s) in fp16, models re-fitted | AST 14.5 -> 1.6 s |
+
+| profile | s / 5-min clip | x realtime | dev F1 | dev bnd | dev attr | test F1 | test bnd | test attr |
+|---|---|---|---|---|---|---|---|---|
+| milestone 2 | 99.0 | 3.0x | 0.964 | 0.849 | 0.762 | 0.922 | 0.828 | 0.838 |
+| **accurate** (default) | 43.9 | **6.8x** | 0.967 | 0.850 | 0.758 | 0.924 | 0.828 | 0.832 |
+| `--profile fast` | 31.2 | **9.6x** | 0.961 | 0.830 | 0.752 | 0.913 | 0.795 | 0.833 |
+
+Tried and rejected: a learned router that skips the audio models on chunks the mix-level tagger thinks have no
+vocals. It skipped ~30% of dev audio at no cost, but missed up to 10% of singing on the jam-band test clips,
+and could only save ~15 s/clip. Details, all numbers, and the remaining ideas: [`docs/efficiency.md`](docs/efficiency.md).
+
 ## Usage
 
 ```bash
 python -m venv .venv && .venv/Scripts/pip install -e .[deploy]     # Windows paths; use bin/ on Linux/macOS
-.venv/Scripts/python -I -m vocaldetector.cli video.mp4 -o out/ [--features feat/]
+.venv/Scripts/python -I -m vocaldetector.cli video.mp4 -o out/ [--features feat/] [--profile fast]
+.venv/Scripts/python -I eval/bench.py dataset/videos/*.mp4 -o work/bench/x [--profile fast] [--set faces.fps=10]
+.venv/Scripts/python -I eval/sim_faces.py                            # simulate face-sampling policies from cache
+.venv/Scripts/python -I eval/tune_router.py                          # simulate the (rejected) audio router
 .venv/Scripts/python -I eval/evaluate.py out/ dataset/labels
 .venv/Scripts/python -I eval/tune.py [--write]                       # needs cached --features
 .venv/Scripts/python -I tools/extract_faces.py dataset/videos/*.mp4 -o work/feat   # cache face tracks
