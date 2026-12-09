@@ -4,11 +4,11 @@ Given a video of a musical performance, find **when someone is singing** and **w
 Output follows the label schema in [`dataset/labels/schema.md`](dataset/labels/schema.md): segments with
 `start`, `end`, `person`, `label` (`sing` / `speech` / `crowd_sing`), `role`, `on_screen`, and `confidence`.
 
-> Status: **milestone 2 (in progress)**. WHEN is audio-only (milestone 1). WHO now attributes each sing
-> window to face-identity clusters (`p1..pN` with a bounding box and stage position), including a second
-> simultaneous singer as `harmony`. The Modal deployment runs both stages.
-> Milestone 3 (efficiency): **3.0x -> 6.8x realtime** at the same accuracy (9.6x with `--profile fast`);
-> see [Efficiency](#efficiency) and the full log in [`docs/efficiency.md`](docs/efficiency.md).
+> Status: **milestone 3 complete**. WHEN is audio-only. WHO attributes each sing window to face-identity
+> clusters (`p1..pN` with a bounding box and stage position), including a second simultaneous singer as
+> `harmony`. Milestone 3 (efficiency): **3.0x -> 6.8x realtime** locally at the same accuracy (9.6x with
+> `--profile fast`). See [Efficiency](#efficiency) and the full log in [`docs/efficiency.md`](docs/efficiency.md).
+> The Modal deployment (accurate profile) and the [web interface](https://scottgoldin.com/vocaldetector/) are live.
 
 ## How it works (current)
 
@@ -119,6 +119,10 @@ face models were 59% of the time and Demucs only 3%. Changes, each checked again
 Tried and rejected: a learned router that skips the audio models on chunks the mix-level tagger thinks have no
 vocals. It skipped ~30% of dev audio at no cost, but missed up to 10% of singing on the jam-band test clips,
 and could only save ~15 s/clip. Details, all numbers, and the remaining ideas: [`docs/efficiency.md`](docs/efficiency.md).
+
+On the Modal L4 the gain is smaller: 83 s for a 5-min clip warm, against 86 s for milestone 2. The face stage
+shrank to ~15 s, but there the fp32 audio models dominate (AST 44 s; the L4 has about half the 5080's fp32
+throughput). The `fast` profile's fp16 AST is the fix, so serving it on Modal is the next step.
 
 ## Usage
 

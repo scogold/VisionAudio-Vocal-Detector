@@ -173,11 +173,33 @@ is unchanged at 5.58 GiB; model load 3.7 s warm.
 face_detect 8.9, face_landmarks 6.0, face_embed 4.9 | ast 14.5 (1.6 in fast) | crepe 4.4 | demucs 3.2 |
 two_voice 7.0 and shots 5.1 run in background threads, fully hidden.
 
+## Deployed on Modal (L4), accurate profile
+
+kglw_01 (5 min), three runs: **82.5 / 83.0 / 91.4 s** (cold-container wall 113 s), against 85.8 s for
+milestone 2. So the local 2.3x did not carry over to the L4. Stage seconds on the L4 (warm):
+
+| stage | L4 | local RTX 5080 (6-clip mean) |
+|---|---|---|
+| ast_stem + ast_mix | 22.0 + 22.0 | 7.3 + 7.3 |
+| crepe | 12-20 | 4.4 |
+| demucs | 7.3-8.5 | 3.2 |
+| face_detect + landmarks + embed | 10.7 + 3.6 + 0.7 = 15 | 8.9 + 6.0 + 4.9 |
+| two_voice, shots (hidden in threads) | 10.3, 8.1 | 7.0, 5.1 |
+
+The face-stage work that milestone 3 cut is now about 15 s on the L4. What is left is the fp32 audio models: AST
+alone is 44 s, about 3x slower than on the 5080. Giving the container 4 CPU cores (`cpu=4.0`) changed nothing,
+so the limit is the L4's fp32 throughput, not CPU-side feature extraction. The setting was reverted.
+
+The fix is the one the `fast` profile already has. AST in fp16 at native length takes 1.6 s/clip locally,
+and the L4's fp16 tensor cores are about 4x its fp32 rate. **Next step:** let the API pick a profile, or
+validate fp16 alone in `accurate` on dev.
+
 ## Still open (ranked by expected payoff)
 
+0. On Modal, AST fp32 dominates (44 s of 83 s): see above.
 1. Face detector is now the largest single cost (8.9 s): lower `det_size` 640 -> 480 for close-up shots,
    or skip detection on frames inside a shot where nothing moved (track-and-verify).
 2. Landmark crops/alignment run in Python per face (skimage similarity transform): batch them in numpy.
 3. CREPE `full` -> `tiny`/`small`, hop 10 -> 20 ms (4.4 s).
-4. Modal: memory snapshots for cold start, try a cheaper GPU now the work is smaller, report $/hour.
+4. Modal: memory snapshots for cold start (cold wall 113 s vs 83 s warm), and $/hour.
 5. ONNX/TensorRT export only if one model still dominates after the above.
